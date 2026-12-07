@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#110d1d">
+  <meta name="description" content="다른 리듬게임에 익숙한 사람을 위한 첫 온게키 가이드. 필드와 입력, 판정과 점수, 탄막, 기본 설정을 한 페이지에서 확인합니다.">
+  <link rel="canonical" href="https://wise025.github.io/ongeki-playbook/system-guide/">
+  <link rel="stylesheet" href="../hub.css?v=3">
+  <link rel="stylesheet" href="./guide.css">
+  <title>온게키 시스템 가이드 · 온게키 플레이북</title>
+</head>
+<body class="guide-page">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="site-header page-width">
+    <a class="brand" href="../" aria-label="온게키 플레이북 홈">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      온게키 플레이북
+    </a>
+    <nav aria-label="플레이북"><a href="../#chapters">챕터 목록 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="guide-hero page-width">
+      <div>
+        <p class="guide-meta"><span>첫 문서</span><span lang="en">Re:Fresh Act.2</span></p>
+        <h1>온게키<br><em>시스템 가이드</em></h1>
+        <p class="guide-lede">츄니즘이나 마이마이에서 넘어왔다면 노트를 판정선에 맞춰 치는 건 익숙할 거예요. 온게키에서 새로 볼 건 <strong>노트를 칠 수 있는 위치</strong>, <strong>레버로 주워야 하는 벨</strong>, <strong>피해야 하는 탄</strong>입니다. 세 가지가 같은 구간에 겹치고, 판정이 좋아도 벨이나 피격 때문에 점수가 달라집니다.</p>
+      </div>
+      <figure class="score-feature">
+        <figcaption>테크니컬 스코어 이론치</figcaption>
+        <strong class="score-figure">1,010,000<span>점</span></strong>
+        <div class="score-strip" aria-hidden="true"><span></span><span></span></div>
+        <dl class="score-legend">
+          <div><dt><i></i>노트</dt><dd>950,000점</dd></div>
+          <div><dt><i></i>벨</dt><dd>60,000점</dd></div>
+        </dl>
+      </figure>
+    </header>
+
+    <div class="guide-layout page-width">
+      <nav class="guide-toc" aria-label="이 문서의 목차">
+        <h2>이 문서에서</h2>
+        <ol>
+          <li><a href="#field">필드와 입력</a></li>
+          <li><a href="#score">판정과 점수</a></li>
+          <li><a href="#barrage">탄막과 피격</a></li>
+          <li><a href="#settings">첫 판 설정</a></li>
+        </ol>
+      </nav>
+
+      <article class="guide-article" aria-label="온게키 시스템 가이드 본문">
+      <section class="guide-section" id="field" aria-labelledby="field-title">
+        <h2 id="field-title"><span class="section-number">1.</span> 방금 왜 MISS가 났을까</h2>
+        <p><strong>버튼을 누른 순간 캐릭터가 유효 필드 안에 있었는지부터 보세요.</strong> 필드 밖에 있으면 화면이 어두워지고, 타이밍을 맞춰 눌러도 버튼 노트가 MISS가 됩니다. 반대로 필드 안이라면 캐릭터를 개별 TAP이나 HOLD 바로 아래에 맞출 필요는 없어요. 채보가 이동할 때는 노트의 색 줄과 캐릭터가 머물 필드의 경계를 따로 봅니다. FLICK은 필드 밖에서도 레버 입력으로 처리할 수 있습니다. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 필드와 노트</a></p>
+        <table class="guide-table">
+          <thead>
+            <tr><th scope="col">입력</th><th scope="col">온게키에서 기억할 것</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>TAP</strong></th><td>같은 색 노트 하나는 좌우 어느 쪽 버튼으로도 칠 수 있어요. 같은 색 TAP 두 개가 한 박에 오면 양쪽을 함께 눌러야 합니다.</td></tr>
+            <tr><th scope="row"><strong>HOLD</strong></th><td>시작은 TAP 판정입니다. 몸통에는 여러 번의 유지 판정이 있고, 각 구간에서 버튼을 얼마나 오래 눌렀는지가 판정에 영향을 줍니다. 끝에 맞춰 뗄 필요는 없어요. 같은 색을 양쪽에서 잡은 뒤 몸통을 한쪽으로 유지하는 원리는 다음 장에서 실제 손배치로 봅니다.</td></tr>
+            <tr><th scope="row"><strong>SIDE</strong></th><td>벽 버튼은 노트가 오는 쪽을 따라갑니다. 짧게 누르는 SIDE와 누르고 있는 SIDE HOLD가 있고, 일반 SIDE의 타이밍은 일반 TAP보다 조금 넓습니다.</td></tr>
+            <tr><th scope="row"><strong>FLICK</strong></th><td>판정선에 올 때 화살표 방향으로 레버를 움직입니다. 화살표가 화면 오른쪽에 있다고 레버를 오른쪽 끝까지 밀 필요는 없어요. 시작 위치보다 그 순간 입력 방향과 움직임이 중요합니다.</td></tr>
+            <tr><th scope="row"><strong>BELL</strong></th><td>벨이 판정선에 닿을 때 캐릭터 위치를 벨에 맞춥니다. BELL은 LIFE를 회복하고 점수에도 들어갑니다. 여러 벨이 옆으로 이어지는 구간에서는 벨의 위치를 따라갑니다.</td></tr>
+          </tbody>
+        </table>
+        <p class="references"><a href="https://ongeki.sega.jp/how_to_play/">세가 기본 플레이 안내</a> · <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 노트 종류</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=9939">갤러리의 홀드 인계 사례</a></p>
+      </section>
+      <section class="guide-section" id="score" aria-labelledby="score-title">
+        <h2 id="score-title"><span class="section-number">2.</span> 판정과 점수는 리절트에서 구분해서 보세요</h2>
+        <table class="guide-table">
+          <thead>
+            <tr><th scope="col">점수</th><th scope="col">무엇을 보면 되나</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>테크니컬 스코어 (TS)</strong></th><td>다른 리듬게임의 일반 점수에 가장 가까워요. 이론치 <strong>1,010,000점</strong>은 노트 <strong>950,000점</strong>과 벨 <strong>60,000점</strong>으로 구성됩니다. 피격할 때마다 <strong>10점</strong>을 잃습니다.</td></tr>
+            <tr><th scope="row"><strong>플래티넘 스코어 (P 스코어)</strong></th><td>CRITICAL 안쪽의 정밀도를 한 번 더 봅니다. PLATINUM CRITICAL BREAK는 <strong>2점</strong>, 일반 CRITICAL BREAK는 <strong>1점</strong>, BREAK 이하는 <strong>0점</strong>입니다. 벨을 하나 놓치거나 한 번 피격하면 각각 <strong>2점</strong>을 잃습니다.</td></tr>
+            <tr><th scope="row"><strong>배틀 스코어</strong></th><td>상대와의 전투에서 나온 점수예요. 같은 채보를 비슷하게 쳐도 덱의 공격력과 스킬, 상대에 따라 달라집니다. 덱 성능을 볼 때 확인하세요.</td></tr>
+          </tbody>
+        </table>
+        <p class="references"><a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 스코어</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=9535">갤러리의 플래티넘 스코어 설명</a></p>
+        <h3 id="platinum">같은 CRITICAL이어도 P 스코어가 다른 이유</h3>
+        <p><strong>TAP을 PLATINUM으로 쳤을 때와 일반 CRITICAL로 쳤을 때 TS는 같고, P 스코어는 1점 차이</strong>가 납니다. 일반 CRITICAL을 TS 배점 100%로 보면 BREAK는 90%, HIT는 60%, MISS는 0%를 받아요. 그래서 같은 풀콤보라도 BREAK와 HIT가 얼마나 섞였는지에 따라 TS가 달라집니다. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 테크니컬 스코어와 플래티넘 스코어</a></p>
+        <table class="guide-table">
+          <thead>
+            <tr><th scope="col">판정 범위를 볼 때</th><th scope="col">자료에서 확인한 내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>일반 TAP의 PLATINUM</strong></th><td>국내 커뮤니티 자료는 <strong>약 ±16.7 ms</strong>로 설명합니다. 60프레임에서 한 프레임에 해당하는 시간으로, 공식 수치로 확인된 값은 아닙니다.</td></tr>
+            <tr><th scope="row"><strong>일반 SIDE</strong></th><td>위키는 일반 TAP보다 판정 범위가 조금 넓다고 설명합니다.</td></tr>
+            <tr><th scope="row"><strong>노란 테두리의 보정 노트</strong></th><td>노란 테두리의 CR-TAP·CR-SIDE·CR-FLICK은 유효 입력이 CRITICAL 또는 PLATINUM으로 들어갑니다. PLATINUM 판정 범위도 일반 노트보다 넓지만, 맞췄다고 PLATINUM이 확정되지는 않습니다.</td></tr>
+            <tr><th scope="row"><strong>HOLD 몸통·FLICK·BELL</strong></th><td>HOLD 몸통은 눌러 둔 시간의 비율, FLICK은 해당 시간의 레버 움직임, BELL은 판정선에서 캐릭터 위치를 봅니다.</td></tr>
+          </tbody>
+        </table>
+        <p>일반 TAP과 SIDE의 나머지 판정별 정확한 ms 경계는 자료에서 교차 확인하지 못해 표기하지 않았어요. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 노트 판정</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=9535">갤러리의 세부판정 측정치</a></p>
+        <h3 id="bell">벨 하나를 놓쳤을 때</h3>
+        <p>벨이 <strong>20개</strong> 있는 채보를 가정해 볼게요. 그중 하나를 놓치면 벨 배점 60,000점 중 <strong>3,000점</strong>을 잃습니다. 버튼과 플릭을 모두 최고 판정으로 처리하고 탄에 맞지 않았어도 <strong>1,007,000점</strong>이라 SSS+ 기준인 <strong>1,007,500점</strong>에 못 미쳐요. 벨이 적은 채보에서는 벨 하나의 비중이 특히 커집니다. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 벨 배점과 랭크</a></p>
+        <p>리절트에서 <strong>FULL COMBO</strong>는 벨을 제외한 노트를 모두 HIT 이상으로 처리했다는 뜻이에요. <strong>ALL BREAK</strong>는 그 노트들을 모두 BREAK 이상으로 처리했다는 뜻입니다. <strong>FULL BELL</strong>은 벨을 전부 모았는지 보여주는 별도 마크예요. 따라서 벨을 놓치거나 탄에 맞아도 FC나 AB가 뜰 수 있어요. <strong>ALL BREAK+</strong>는 TS 이론치 마크라 풀벨과 노데미지도 필요합니다. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 스코어 마크</a></p>
+      </section>
+      <section class="guide-section" id="barrage" aria-labelledby="barrage-title">
+        <h2 id="barrage-title"><span class="section-number">3.</span> 탄막을 피할 땐 캐릭터 그림보다 좌표선을 보세요</h2>
+        <p><strong>캐릭터의 좌표선이 판정선과 만나는 점</strong>을 기준으로 피격을 봅니다. 캐릭터의 머리나 몸이 탄과 겹쳐 보여도 그 점이 비어 있으면 피할 수 있어요. 일반 탄은 착탄 순간을 보고, 레이저는 켜져 있는 동안 그 범위를 피합니다. TEAM LIFE가 0이 되면 플레이가 끝납니다. <a href="https://ongeki.sega.jp/how_to_play/">세가 기본 플레이 안내</a> · <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 적의 공격</a></p>
+        <table class="guide-table">
+          <thead>
+            <tr><th scope="col">상황</th><th scope="col">화면에서 확인할 것</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>버튼을 눌렀는데 MISS</strong></th><td>필드가 어두웠는지 확인하세요. 필드 안이었다면 그다음 입력 색과 좌우 동시 입력, 타이밍을 봅니다.</td></tr>
+            <tr><th scope="row"><strong>노트를 잘 쳤는데 FULL BELL이 없음</strong></th><td>벨 카운트를 보세요. 벨을 놓쳐도 콤보는 이어질 수 있지만 TS와 P 스코어에는 영향이 있습니다.</td></tr>
+            <tr><th scope="row"><strong>콤보가 이어지는데 TEAM LIFE가 떨어짐</strong></th><td>적탄이나 레이저에 맞았는지 DAMAGE를 확인하세요. 판정을 잘 내는 것과 피격을 피하는 것은 동시에 해야 하는 별개의 조작입니다.</td></tr>
+          </tbody>
+        </table>
+        <p>위키 기준으로 가드 등의 효과를 적용하기 전 <strong>기본 탄은 LIFE 18%p</strong>, 강화탄은 <strong>36%p</strong>, 위험탄은 <strong>54%p</strong>를 깎습니다. 여러 번 맞고 남은 LIFE가 적다면 다음 벨은 점수 회수와 함께 생존에도 중요해져요. <strong>곡을 끝까지 플레이하는 것</strong>과 <strong>상대의 LIFE를 0으로 만들어 클리어하는 것</strong>도 따로 봅니다. 구체적인 탄막 회피 경로와 가드 덱은 탄막 장에서 다룹니다. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 탄막과 클리어</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=8722">갤러리의 탄막 완주 사례</a></p>
+      </section>
+      <section class="guide-section" id="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title"><span class="section-number">4.</span> 첫 판 설정은 읽기와 판정을 한 번에 바꾸지 마세요</h2>
+        <p>옵션은 곡과 난이도를 고른 뒤 최종 확인 화면에서 열 수 있어요. 아래 값과 순서는 초안을 위한 출발점입니다. 배속 숫자를 다른 게임에서 그대로 가져오기보다, 쉬운 곡에서 <strong>필드 이동을 보면서도 노트 간격을 읽을 수 있는지</strong> 먼저 확인하세요. <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">게임 시스템 위키 · 옵션</a></p>
+        <table class="guide-table">
+          <thead>
+            <tr><th scope="col">설정</th><th scope="col">처음 써볼 방법</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>배속</strong></th><td>가까이 붙은 노트의 순서가 안 보이면 조금 올려 보고, 노트를 읽느라 다음 필드 이동을 놓치면 낮춰 봅니다. 익숙한 BPM의 채보를 기준으로 한 번에 한 단계씩 바꾸세요.</td></tr>
+            <tr><th scope="row"><strong>노트 출현 위치</strong></th><td>Act.2에서 추가된 옵션이에요. 올리면 노트가 판정선에 더 가까운 곳에서 나타납니다. 일단 기본값으로 두고, 배속을 맞춘 뒤 시야를 더 좁히고 싶을 때 만져보세요. 화면의 노트 표시 시간(ms)도 비교할 수 있어요.</td></tr>
+            <tr><th scope="row"><strong>판정 타이밍 A / B</strong></th><td>처음에는 둘 다 <strong>0.0</strong>에서 시작해 보세요. <strong>A</strong>는 음악에 대한 채보의 타이밍을 옮기고, <strong>B</strong>는 화면에 보이는 노트 위치를 유지한 채 입력이 판정되는 타이밍을 옮깁니다. 여러 평범한 TAP에서 FAST나 LATE가 한쪽으로 반복될 때 하나만 조금 바꿔 같은 채보로 비교하세요.</td></tr>
+            <tr><th scope="row"><strong>판정 표시와 필드</strong></th><td>첫 판에는 <strong>스텔스 필드 OFF</strong>, <strong>캐릭터 좌표 표시 ON</strong>을 추천합니다. FAST/LATE가 보이도록 판정 상세를 켜두면 설정을 바꾼 뒤 결과를 비교하기 편해요. SIDE를 자주 놓치면 SIDE 레인 밝기도 확인해 보세요.</td></tr>
+          </tbody>
+        </table>
+        <p><strong>실제로 이렇게 비교해 보세요.</strong> 음악에 맞춰 눌렀는데 비슷한 TAP에서 계속 LATE가 나온다면 A를 <code>+</code> 쪽으로 한 단계만 움직여 같은 구간을 다시 쳐 봅니다. FAST가 계속 나오면 <code>−</code> 쪽이에요. 눈으로 판정선과 노트가 겹치는 순간을 기준으로 치는데 표시가 계속 치우치면 B를 따로 비교해 보세요. 양쪽이 골고루 섞이거나 복합 패턴에서만 틀린다면, 판정값을 계속 바꾸기보다 어떤 입력이나 손 이동부터 늦어졌는지 살펴보는 편이 낫습니다. <a href="https://keionkakimasen.hatenadiary.com/entry/2024/06/13/190000">교토 음악게임 동아리의 A/B 비교</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=8200">갤러리 판정 조절 가이드</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=14776">Act.2 노트 출현 위치 사례</a></p>
+      </section>
+      <section class="guide-section" id="next" aria-labelledby="next-title">
+        <h2 id="next-title">다음 장 · 온게키 채보와 손배치</h2>
+        <p>같은 색 TAP 하나는 어느 손으로든 처리할 수 있다는 규칙을 실제 채보에 적용하면, 벽 버튼에 더 가까운 손이나 레버를 다시 잡기 쉬운 손을 남길 수 있어요. 다음 장에서는 <strong>같은 짧은 구간을 두 가지 손배치로 쳤을 때 동선이 어떻게 달라지는지</strong> 비교합니다.</p>
+      </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer page-width">
+    <a href="../#chapters">← 챕터 목록</a>
+    <span>자료 확인 · 2026-12-07</span>
+  </footer>
+</body>
+</html>
