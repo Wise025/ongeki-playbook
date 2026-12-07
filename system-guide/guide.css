@@ -144,7 +144,6 @@
 .guide-section strong { color: var(--text); }
 .guide-section a { color: #f9b6dc; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .guide-section a:hover { color: var(--aqua); }
-.guide-section .references { color: var(--soft); font-size: .82rem; }
 .guide-section code { padding: .04em .38em; border-radius: 4px; background: #392a4b; color: var(--text); font: .92em var(--mono); }
 
 .guide-table {
@@ -176,9 +175,9 @@
 .guide-table tbody th strong { color: inherit; }
 .guide-table tbody tr:last-child > * { border-bottom: 0; }
 
-.guide-section#next { padding: 19px 20px; border: 1px solid #725074; border-radius: 12px; background: #2a1d37; }
-.guide-section#next h2 { font-size: 1.32rem; margin-bottom: 8px; }
-.guide-section#next p { margin-bottom: 0; }
+.guide-section#references h2 { font-size: 1.32rem; margin-bottom: 8px; }
+.guide-section#references ul { margin: 0; padding-inline-start: 1.2rem; color: var(--soft); font-size: .9rem; line-height: 1.75; }
+.guide-section#references li + li { margin-top: .25rem; }
 .guide-page .site-footer a { text-decoration: none; color: var(--muted); }
 .guide-page .site-footer a:hover { text-decoration: underline; color: var(--pink); text-underline-offset: 4px; }
 
