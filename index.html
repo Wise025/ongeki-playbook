@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100e1b">
+  <meta name="description" content="다른 리듬게임을 즐겨 온 사람을 위한 온게키 입문. 레버와 컬러 버튼, SIDE가 화면에서 어떻게 만나는지 한 장면씩 봅니다.">
+  <title>온게키 화면 읽기 · 온게키 플레이북</title>
+  <link rel="stylesheet" href="./playbook.css">
+  <script src="./playbook.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#deck">본문으로 이동</a>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#start" aria-label="온게키 플레이북 첫 장">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>온게키 플레이북</span>
+      </a>
+      <span class="topbar-divider" aria-hidden="true"></span>
+      <span class="chapter-label">입문 <span>01</span> <span class="chapter-name">화면 읽기</span></span>
+      <div class="topbar-actions">
+        <button class="button quiet js-only" type="button" id="open-contents"><span class="menu-icon" aria-hidden="true"></span>목차</button>
+      </div>
+    </header>
+
+    <main id="deck" class="deck" aria-label="온게키 화면 읽기 슬라이드" tabindex="-1">
+      <article class="slide slide-intro" id="start" data-title="온게키 화면 읽기" aria-labelledby="start-title">
+        <div class="slide-grid">
+          <div class="intro-copy">
+            <p class="eyebrow"><span></span> 온게키 입문 <span class="eyebrow-rule"></span></p>
+            <h1 id="start-title" tabindex="-1">온게키<br><em>화면 읽기<span>.</span></em></h1>
+            <p class="lede">버튼으로 박자를 치고,<br class="desktop-break"> 레버로 캐릭터를 움직입니다.</p>
+            <p class="intro-note">다른 리듬게임을 즐겨 왔다면 여기서 시작하세요.<br class="desktop-break"> 노트와 캐릭터 위치를 한 장면씩 짚어봅니다.</p>
+            <a class="button primary start-button" href="#controls">첫 장 시작하기 <span aria-hidden="true">→</span></a>
+          </div>
+
+          <figure class="hero-display" aria-labelledby="hero-caption">
+            <div class="display-top">
+              <span><i aria-hidden="true"></i> 플레이 필드</span>
+              <span class="display-tag">조작 설명용 도식</span>
+            </div>
+            <div class="hero-field">
+              <canvas data-scene="intro" role="img" aria-label="원근감이 있는 플레이 필드. 가운데에는 캐릭터의 위치를 나타내는 흰 마름모가 있고, 판정선 위로 빨강·초록·파랑 노트와 분홍색 SIDE 노트가 내려옵니다."></canvas>
+              <div class="field-label field-label-side"><span></span>SIDE</div>
+              <div class="field-label field-label-line"><span></span>판정선</div>
+            </div>
+            <figcaption class="display-caption" id="hero-caption">
+              <span><span class="rgb-dots" aria-hidden="true"><i></i><i></i><i></i></span>컬러 버튼</span>
+              <span><span class="legend-side" aria-hidden="true"></span>SIDE</span>
+              <span><span class="legend-player" aria-hidden="true"></span>캐릭터</span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide" id="controls" data-title="레버 하나, 버튼 여덟 개" aria-labelledby="controls-title">
+        <div class="slide-heading">
+          <p class="eyebrow"><span></span> 조작 · 01</p>
+          <h2 id="controls-title" tabindex="-1">레버 하나, <em>버튼 여덟 개.</em></h2>
+          <p>가운데 레버를 기준으로, 양쪽에 빨강·초록·파랑 버튼 세 개씩과 벽 버튼 하나씩이 있습니다.</p>
+        </div>
+
+        <figure class="control-figure">
+          <figcaption class="diagram-caption">조작부를 위에서 본 모습 <span>배치 설명용</span></figcaption>
+          <div class="control-board" role="img" aria-label="왼쪽 벽 버튼, 왼쪽 빨강·초록·파랑 버튼, 가운데 레버, 오른쪽 빨강·초록·파랑 버튼, 오른쪽 벽 버튼 순서로 놓인 조작부 그림">
+            <div class="board-side"><i></i><span>왼쪽<br>SIDE</span></div>
+            <div class="board-bank"><div class="button-bank"><i class="red">R</i><i class="green">G</i><i class="blue">B</i></div><span>왼쪽 버튼</span></div>
+            <div class="board-lever"><i></i><span>레버</span></div>
+            <div class="board-bank"><div class="button-bank"><i class="red">R</i><i class="green">G</i><i class="blue">B</i></div><span>오른쪽 버튼</span></div>
+            <div class="board-side"><i></i><span>오른쪽<br>SIDE</span></div>
+          </div>
+        </figure>
+
+        <div class="principles">
+          <div><strong>레버</strong><p>캐릭터를 좌우로 옮깁니다.</p></div>
+          <div><strong>컬러 버튼</strong><p>노트와 같은 색을 누릅니다.</p></div>
+          <div><strong>SIDE</strong><p>벽 노트가 온 쪽의 벽 버튼을 누릅니다.</p></div>
+        </div>
+      </article>
+
+      <article class="slide" id="lever" data-title="레버는 캐릭터를 움직입니다" aria-labelledby="lever-title">
+        <div class="slide-grid lesson-grid">
+          <div class="lesson-copy">
+            <p class="eyebrow"><span></span> 조작 · 02</p>
+            <h2 id="lever-title" tabindex="-1">레버는 캐릭터를 <br><em>움직입니다.</em></h2>
+            <p class="lede">먼저 캐릭터가 <strong>밝게 보이는 필드 안</strong>에 있는지 보세요.</p>
+            <p>레버를 기울이면 캐릭터가 좌우로 움직입니다. 평소에는 필드 안에 머물면서 버튼 노트를 처리합니다.</p>
+            <div class="takeaway"><b>처음엔 이렇게</b><span>컬러 버튼을 칠 때마다 노트 바로 아래로 갈 필요는 없어요. 캐릭터가 필드 안에 있는지 먼저 확인하세요.</span></div>
+          </div>
+          <figure class="lesson-figure lever-figure">
+            <figcaption class="diagram-caption">필드와 캐릭터 위치 <span>레버 조작</span></figcaption>
+            <div class="diagram-canvas">
+              <canvas data-scene="lever" role="img" aria-label="어두운 바깥 영역 사이에 밝은 필드가 있고, 흰 마름모가 캐릭터 위치를 나타냅니다."></canvas>
+            </div>
+            <div class="figure-controls js-only">
+              <fieldset class="segmented" aria-label="레버 방향">
+                <legend class="visually-hidden">레버 방향</legend>
+                <button type="button" data-lever="-1" aria-pressed="false">← 왼쪽</button>
+                <button type="button" data-lever="0" aria-pressed="true">가운데</button>
+                <button type="button" data-lever="1" aria-pressed="false">오른쪽 →</button>
+              </fieldset>
+              <p id="lever-status" aria-live="polite">캐릭터가 필드 안에 있습니다.</p>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide" id="color-buttons" data-title="컬러 노트는 같은 색 버튼으로" aria-labelledby="color-title">
+        <div class="slide-heading">
+          <p class="eyebrow"><span></span> 조작 · 03</p>
+          <h2 id="color-title" tabindex="-1">컬러 노트는 <em>같은 색 버튼으로.</em></h2>
+          <p>짧은 노트인 TAP은 판정선에 닿는 순간 누릅니다. 길게 이어지는 HOLD는 시작점에서 누르고 이어지는 동안 유지합니다.</p>
+        </div>
+        <div class="comparison">
+          <figure class="compare-card">
+            <figcaption><span class="compare-index">01</span><strong>초록 TAP 하나</strong></figcaption>
+            <div class="note-comparison" aria-hidden="true"><span class="flat-note green">G</span></div>
+            <div class="compare-input" aria-hidden="true"><span class="keycap green">왼쪽 G</span><span class="operator">또는</span><span class="keycap green">오른쪽 G</span></div>
+            <p>왼쪽과 오른쪽 중 편한 손으로 하나만 누르면 됩니다.</p>
+          </figure>
+          <figure class="compare-card">
+            <figcaption><span class="compare-index">02</span><strong>초록 TAP 두 개가 동시에</strong></figcaption>
+            <div class="note-comparison" aria-hidden="true"><span class="flat-note green">G</span><span class="flat-note green">G</span></div>
+            <div class="compare-input" aria-hidden="true"><span class="keycap green">왼쪽 G</span><span class="operator">+</span><span class="keycap green">오른쪽 G</span></div>
+            <p>같은 색이 한꺼번에 두 개 오면, 좌우 버튼을 동시에 누릅니다.</p>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide" id="side" data-title="SIDE는 벽 버튼으로" aria-labelledby="side-title">
+        <div class="slide-grid lesson-grid">
+          <div class="lesson-copy">
+            <p class="eyebrow"><span></span> 조작 · 04</p>
+            <h2 id="side-title" tabindex="-1">SIDE는 <br><em>벽 버튼으로.</em></h2>
+            <p class="lede">왼쪽 벽 노트는 왼쪽 SIDE. <br>오른쪽 벽 노트는 오른쪽 SIDE.</p>
+            <p>SIDE도 판정선에 맞춰 누릅니다. 컬러 노트와 같은 박에 오면 벽 버튼과 컬러 버튼을 함께 처리하세요.</p>
+            <div class="takeaway"><b>이 그림의 입력</b><span>왼쪽 벽 버튼과 초록 버튼을 동시에 누릅니다.</span></div>
+          </div>
+          <figure class="lesson-figure">
+            <figcaption class="diagram-caption">왼쪽 SIDE와 초록 TAP <span>동시 입력</span></figcaption>
+            <div class="diagram-canvas side-canvas">
+              <canvas data-scene="side" role="img" aria-label="왼쪽 SIDE 노트와 초록 TAP이 같은 높이의 판정선에 닿아 있습니다."></canvas>
+            </div>
+            <div class="result-strip"><span class="keycap pink">왼쪽 SIDE</span><span class="operator">+</span><span class="keycap green">초록 버튼</span></div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide" id="bell-flick" data-title="BELL과 FLICK도 레버로" aria-labelledby="bell-flick-title">
+        <div class="slide-heading">
+          <p class="eyebrow"><span></span> 조작 · 05</p>
+          <h2 id="bell-flick-title" tabindex="-1">BELL과 FLICK도 <em>레버로.</em></h2>
+          <p>같은 레버 입력이라도 벨은 <strong>어디에 있느냐</strong>, 플릭은 <strong>언제 어느 방향으로 움직이느냐</strong>를 봅니다.</p>
+        </div>
+        <div class="comparison">
+          <figure class="compare-card motion-card">
+            <figcaption><span class="compare-index yellow">●</span><strong>BELL <small>벨</small></strong></figcaption>
+            <div class="motion-example" aria-hidden="true"><span class="motion-player"></span><span class="motion-trail"></span><span class="bell-symbol">♪</span></div>
+            <p>캐릭터를 <strong>벨이 있는 위치로</strong> 옮겨 받습니다.</p>
+          </figure>
+          <figure class="compare-card motion-card">
+            <figcaption><span class="compare-index aqua">↔</span><strong>FLICK <small>플릭</small></strong></figcaption>
+            <div class="motion-example" aria-hidden="true"><span class="motion-player"></span><span class="motion-trail"></span><span class="flick-symbol">➜</span></div>
+            <p>화살표가 판정선에 닿을 때 레버를 <strong>화살표 방향으로</strong> 움직입니다.</p>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide" id="one-phrase" data-title="한 구간을 세 박으로 읽기" aria-labelledby="phrase-title">
+        <div class="slide-grid lesson-grid">
+          <div class="lesson-copy">
+            <p class="eyebrow"><span></span> 복습 · 01</p>
+            <h2 id="phrase-title" tabindex="-1">한 구간을 <br><em>세 박으로 읽기.</em></h2>
+            <p class="lede">캐릭터가 갈 곳과 그 박에 누를 버튼을 함께 봅니다.</p>
+            <ol class="phrase-list">
+              <li><b>1박</b> 오른쪽 벨까지 캐릭터를 옮깁니다.</li>
+              <li><b>2박</b> 캐릭터를 필드 안에 두고 초록 버튼을 누릅니다.</li>
+              <li><b>3박</b> 왼쪽 SIDE와 파랑 버튼을 같이 누릅니다.</li>
+            </ol>
+          </div>
+          <figure class="lesson-figure phrase-figure">
+            <figcaption class="diagram-caption">짧은 예제 채보 <span>한 박씩 보기</span></figcaption>
+            <div class="diagram-canvas">
+              <canvas data-scene="phrase" role="img" aria-label="1박. 캐릭터가 오른쪽에 있는 벨 쪽으로 이동합니다."></canvas>
+            </div>
+            <div class="figure-controls js-only">
+              <fieldset class="segmented" aria-label="볼 박 선택">
+                <legend class="visually-hidden">볼 박 선택</legend>
+                <button type="button" data-beat="1" aria-pressed="true">1박</button>
+                <button type="button" data-beat="2" aria-pressed="false">2박</button>
+                <button type="button" data-beat="3" aria-pressed="false">3박</button>
+              </fieldset>
+              <p id="beat-status" aria-live="polite">오른쪽 벨을 받도록 레버를 움직입니다.</p>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="slide slide-final" id="review" data-title="다음 판에서 볼 것" aria-labelledby="review-title">
+        <div class="slide-heading">
+          <p class="eyebrow"><span></span> 복습 · 02</p>
+          <h2 id="review-title" tabindex="-1">다음 판에서 <em>볼 것.</em></h2>
+          <p>시선이 헷갈리면 캐릭터 위치를 먼저 보고, 판정선에 다가오는 입력을 확인하세요.</p>
+        </div>
+        <div class="comparison recap">
+          <div class="recap-card"><span class="recap-color aqua">01</span><h3>캐릭터는 어디에?</h3><p>레버로 필드 안에 머물고, 벨이 오면 그 위치로 이동합니다.</p></div>
+          <div class="recap-card"><span class="recap-color green">02</span><h3>무슨 색을 눌러야 하지?</h3><p>판정선에서 컬러 노트와 같은 색 버튼을 누릅니다.</p></div>
+          <div class="recap-card"><span class="recap-color pink">03</span><h3>어느 쪽 벽이지?</h3><p>SIDE는 벽 노트가 온 쪽의 버튼을 누릅니다.</p></div>
+        </div>
+        <details class="self-check">
+          <summary>확인 문제 · 왼쪽 SIDE와 파랑 TAP이 함께 오면?</summary>
+          <p>왼쪽 벽 버튼과 파랑 버튼을 같은 타이밍에 누릅니다. 파랑 TAP이 하나라면 파랑 버튼은 좌우 어느 쪽을 써도 됩니다.</p>
+        </details>
+        <p class="sources">참고 자료 <a href="https://ongeki.sega.jp/how_to_play/">세가 공식 플레이 안내</a> <a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">온게키 공략 위키 · 게임 시스템</a></p>
+      </article>
+    </main>
+
+    <footer class="deck-nav js-only" aria-label="슬라이드 이동">
+      <div class="progress-panel">
+        <span class="progress-number"><span id="slide-number">01</span><span class="progress-slash"> / </span><span id="slide-total">08</span></span>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="읽기 진행률" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><div></div></div>
+      </div>
+      <p class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> 방향키로 이동</p>
+      <div class="nav-actions">
+        <button class="button quiet" type="button" id="previous"><span aria-hidden="true">←</span> 이전</button>
+        <button class="button next-button" type="button" id="next">다음 <span aria-hidden="true">→</span></button>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="contents" aria-labelledby="contents-title">
+    <div class="dialog-header"><h2 id="contents-title">목차</h2><button class="button quiet" type="button" id="close-contents" aria-label="목차 닫기">닫기</button></div>
+    <ol id="contents-list"></ol>
+  </dialog>
+  <noscript><style>.hero-field,.diagram-canvas{display:none}.slide+.slide{border-top:1px solid #362c49}</style></noscript>
+</body>
+</html>
