@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#100e1b">
   <meta name="description" content="다른 리듬게임을 즐겨 온 사람을 위한 온게키 입문. 레버와 컬러 버튼, SIDE가 화면에서 어떻게 만나는지 한 장면씩 봅니다.">
   <title>온게키 화면 읽기 · 온게키 플레이북</title>
-  <link rel="stylesheet" href="./playbook.css">
-  <script src="./playbook.js" defer></script>
+  <link rel="stylesheet" href="./playbook.css?v=3">
+  <script src="./playbook.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#deck">본문으로 이동</a>
@@ -39,11 +39,11 @@
 
           <figure class="hero-display" aria-labelledby="hero-caption">
             <div class="display-top">
-              <span>판정선과 입력 위치</span>
-              <span class="display-tag">개념도</span>
+              <span>플레이 필드</span>
+              <button id="show-note-flow" class="flow-button js-only" type="button" aria-pressed="false">노트 흐름 보기</button>
             </div>
             <div class="hero-field">
-              <canvas data-scene="intro" role="img" aria-label="위에서 아래로 읽는 개념도. 컬러 노트는 가운데 레인에, SIDE는 양옆에 있습니다. 주황색 판정선 아래 원은 캐릭터의 위치입니다."></canvas>
+              <canvas data-scene="intro" role="img" aria-label="빨강·초록·파랑 TAP 노트가 각각 같은 색의 레인으로 다가옵니다. 화살표 모양의 SIDE 노트는 양옆 벽을 타고 내려옵니다. 주황색 판정선 뒤에 캐릭터가 서 있습니다."></canvas>
             </div>
             <figcaption class="display-caption" id="hero-caption">
               <span><span class="rgb-dots" aria-hidden="true"><i></i><i></i><i></i></span>컬러 버튼</span>
@@ -109,7 +109,7 @@
         <div class="slide-heading">
           <p class="eyebrow"><span></span> 조작 · 03</p>
           <h2 id="color-title" tabindex="-1">컬러 노트는 <em>같은 색 버튼으로.</em></h2>
-          <p>짧은 노트인 TAP은 판정선에 닿는 순간 누릅니다. 길게 이어지는 HOLD는 시작점에서 누르고 이어지는 동안 유지합니다.</p>
+          <p>빨강 노트는 빨간 줄, 초록 노트는 초록 줄, 파랑 노트는 파란 줄을 따라옵니다. TAP은 판정선에서 누르고, HOLD는 시작점에서 누른 뒤 이어지는 동안 유지합니다.</p>
         </div>
         <div class="comparison">
           <figure class="compare-card">
