@@ -39,18 +39,15 @@
 
           <figure class="hero-display" aria-labelledby="hero-caption">
             <div class="display-top">
-              <span><i aria-hidden="true"></i> 플레이 필드</span>
-              <span class="display-tag">조작 설명용 도식</span>
+              <span>판정선과 입력 위치</span>
+              <span class="display-tag">개념도</span>
             </div>
             <div class="hero-field">
-              <canvas data-scene="intro" role="img" aria-label="원근감이 있는 플레이 필드. 가운데에는 캐릭터의 위치를 나타내는 흰 마름모가 있고, 판정선 위로 빨강·초록·파랑 노트와 분홍색 SIDE 노트가 내려옵니다."></canvas>
-              <div class="field-label field-label-side"><span></span>SIDE</div>
-              <div class="field-label field-label-line"><span></span>판정선</div>
+              <canvas data-scene="intro" role="img" aria-label="위에서 아래로 읽는 개념도. 컬러 노트는 가운데 레인에, SIDE는 양옆에 있습니다. 주황색 판정선 아래 원은 캐릭터의 위치입니다."></canvas>
             </div>
             <figcaption class="display-caption" id="hero-caption">
               <span><span class="rgb-dots" aria-hidden="true"><i></i><i></i><i></i></span>컬러 버튼</span>
-              <span><span class="legend-side" aria-hidden="true"></span>SIDE</span>
-              <span><span class="legend-player" aria-hidden="true"></span>캐릭터</span>
+              <a class="diagram-reference" href="https://ongeki.sega.jp/assets/img/pages/how_to_play/index/play_display_sp.png" target="_blank" rel="noopener">세가 공식 플레이 화면 <span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
         </div>
@@ -64,7 +61,7 @@
         </div>
 
         <figure class="control-figure">
-          <figcaption class="diagram-caption">조작부를 위에서 본 모습 <span>배치 설명용</span></figcaption>
+          <figcaption class="diagram-caption">조작부를 위에서 본 모습 <a class="diagram-reference" href="https://ongeki.sega.jp/assets/img/pages/how_to_play/index/operation_controller.png" target="_blank" rel="noopener">세가 공식 조작부 <span aria-hidden="true">↗</span></a></figcaption>
           <div class="control-board" role="img" aria-label="왼쪽 벽 버튼, 왼쪽 빨강·초록·파랑 버튼, 가운데 레버, 오른쪽 빨강·초록·파랑 버튼, 오른쪽 벽 버튼 순서로 놓인 조작부 그림">
             <div class="board-side"><i></i><span>왼쪽<br>SIDE</span></div>
             <div class="board-bank"><div class="button-bank"><i class="red">R</i><i class="green">G</i><i class="blue">B</i></div><span>왼쪽 버튼</span></div>
@@ -86,14 +83,14 @@
           <div class="lesson-copy">
             <p class="eyebrow"><span></span> 조작 · 02</p>
             <h2 id="lever-title" tabindex="-1">레버는 캐릭터를 <br><em>움직입니다.</em></h2>
-            <p class="lede">먼저 캐릭터가 <strong>밝게 보이는 필드 안</strong>에 있는지 보세요.</p>
-            <p>레버를 기울이면 캐릭터가 좌우로 움직입니다. 평소에는 필드 안에 머물면서 버튼 노트를 처리합니다.</p>
+            <p class="lede">먼저 캐릭터가 <strong>필드 경계 안</strong>에 있는지 보세요.</p>
+            <p>레버를 기울이면 캐릭터가 좌우로 움직입니다. 채보에 따라 필드와 노트가 내려오는 레인도 움직여요.</p>
             <div class="takeaway"><b>처음엔 이렇게</b><span>컬러 버튼을 칠 때마다 노트 바로 아래로 갈 필요는 없어요. 캐릭터가 필드 안에 있는지 먼저 확인하세요.</span></div>
           </div>
           <figure class="lesson-figure lever-figure">
-            <figcaption class="diagram-caption">필드와 캐릭터 위치 <span>레버 조작</span></figcaption>
+            <figcaption class="diagram-caption">필드와 캐릭터 위치 <a class="diagram-reference" href="https://ongeki.sega.jp/assets/img/pages/how_to_play/index/play_display_over4.png" target="_blank" rel="noopener">세가 공식 화면 확대 <span aria-hidden="true">↗</span></a></figcaption>
             <div class="diagram-canvas">
-              <canvas data-scene="lever" role="img" aria-label="어두운 바깥 영역 사이에 밝은 필드가 있고, 흰 마름모가 캐릭터 위치를 나타냅니다."></canvas>
+              <canvas data-scene="lever" role="img" aria-label="필드 경계를 기준으로 캐릭터가 좌우로 움직이는 모습을 나타낸 개념도입니다."></canvas>
             </div>
             <div class="figure-controls js-only">
               <fieldset class="segmented" aria-label="레버 방향">

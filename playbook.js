@@ -21,6 +21,7 @@
     aqua: "#b5f8f1",
     yellow: "#ffda81",
     white: "#fff7ff",
+    orange: "#ffb66c",
   };
   const beatDescriptions = [
     "오른쪽 벨을 받도록 레버를 움직입니다.",
@@ -136,7 +137,7 @@
     const label = value ? "캐릭터가 필드 " + direction + " 가장자리로 이동했습니다." : "캐릭터가 필드 안에 있습니다.";
     document.querySelector("#lever-status").textContent = label;
     document.querySelector("[data-scene='lever']").setAttribute("aria-label",
-      "어두운 바깥 영역 사이에 밝은 필드가 있습니다. " + label);
+      "필드 경계 안에서 좌우로 움직이는 캐릭터 위치. " + label);
   });
   bindChoices("data-beat", (value) => {
     beat = value;
@@ -159,167 +160,149 @@
     const h = rect.height;
     ctx.scale(ratio, ratio);
 
-    function polygon(points, fill, stroke, lineWidth = 1) {
-      ctx.beginPath();
-      for (const [i, point] of points.entries()) {
-        if (i === 0) ctx.moveTo(point[0], point[1]);
-        else ctx.lineTo(point[0], point[1]);
-      }
-      ctx.closePath();
-      if (fill) {
-        ctx.fillStyle = fill;
-        ctx.fill();
-      }
-      if (stroke) {
-        ctx.lineWidth = lineWidth;
-        ctx.strokeStyle = stroke;
-        ctx.stroke();
-      }
-    }
-
-    function line(x1, y1, x2, y2, stroke, lineWidth = 1) {
+    function line(x1, y1, x2, y2, stroke, width = 1) {
       ctx.beginPath();
       ctx.moveTo(x1, y1);
       ctx.lineTo(x2, y2);
-      ctx.lineWidth = lineWidth;
+      ctx.lineWidth = width;
       ctx.strokeStyle = stroke;
       ctx.stroke();
     }
 
-    const sky = ctx.createRadialGradient(w * .49, h * .18, 0, w * .49, h * .45, w * .67);
-    sky.addColorStop(0, "#44245a");
-    sky.addColorStop(.56, "#221730");
-    sky.addColorStop(1, "#120e1d");
-    ctx.fillStyle = sky;
-    ctx.fillRect(0, 0, w, h);
-
-    // Perspective grid, field edges, and the colored lanes.
-    const horizon = h * .105;
-    const bottom = h * 1.05;
-    const judgement = h * (scene === "intro" ? .79 : .76);
-    const center = w * .5;
-    const fieldWidth = (y) => w * (.125 + .64 * (y - horizon) / (bottom - horizon));
-    const laneX = (position, y) => center + position * fieldWidth(y);
-    const laneTop = [.09, .27, .5, .73, .91];
-    const floor = ctx.createLinearGradient(0, horizon, 0, bottom);
-    floor.addColorStop(0, "#34244c");
-    floor.addColorStop(1, "#211c39");
-    polygon([[laneX(-.5, horizon), horizon], [laneX(.5, horizon), horizon],
-      [laneX(.5, bottom), bottom], [laneX(-.5, bottom), bottom]], floor, "#c17bc195");
-
-    if (scene === "intro") {
-      for (let i = 0; i < laneTop.length - 1; i++) {
-        const start = laneTop[i] - .5;
-        const end = laneTop[i + 1] - .5;
-        const tint = ["#6e27465c", "#4f884348", "#3b609778", "#6c3d805e"][i];
-        polygon([[laneX(start, horizon), horizon], [laneX(end, horizon), horizon],
-          [laneX(end, bottom), bottom], [laneX(start, bottom), bottom]], tint);
+    function box(x, y, width, height, radius, fill, stroke) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, width, height, radius);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = 1;
+        ctx.stroke();
       }
     }
 
-    for (let i = -8; i <= 8; i++) {
-      line(center + i * w * .022, horizon, center + i * w * .117, bottom, "#9576ae35");
-    }
-    for (const step of [.03, .09, .18, .3, .44, .6, .78, .98]) {
-      const y = horizon + step * (bottom - horizon);
-      line(0, y, w, y, "#ba8fc025");
+    function dot(x, y, radius, fill, stroke) {
+      ctx.beginPath();
+      ctx.arc(x, y, radius, 0, Math.PI * 2);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
     }
 
-    line(laneX(-.5, horizon), horizon, laneX(-.5, bottom), bottom, "#e47fc1a0", 1.4);
-    line(laneX(.5, horizon), horizon, laneX(.5, bottom), bottom, "#e47fc1a0", 1.4);
-    ctx.save();
-    ctx.shadowColor = colors.aqua;
-    ctx.shadowBlur = 12;
-    line(laneX(-.5, judgement), judgement, laneX(.5, judgement), judgement, colors.aqua, 2.1);
-    ctx.restore();
+    function label(text, x, y, color = colors.white, align = "left", fontSize = Math.max(10, Math.min(15, w * .028))) {
+      ctx.fillStyle = color;
+      ctx.font = "700 " + fontSize + "px Pretendard, 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif";
+      ctx.textAlign = align;
+      ctx.textBaseline = "middle";
+      ctx.fillText(text, x, y);
+    }
 
-    const notes = {
+    const left = w * .20;
+    const right = w * .685;
+    const center = (left + right) * .5;
+    const fieldWidth = right - left;
+    const top = h * .115;
+    const bottom = h * .928;
+    const judgement = h * .705;
+    const playerY = h * .823;
+    const laneX = (position) => center + position * fieldWidth;
+    const railGap = Math.max(5, w * .015);
+
+    ctx.fillStyle = "#191427";
+    ctx.fillRect(0, 0, w, h);
+    for (let y = top; y < bottom; y += Math.max(18, h * .116)) {
+      line(w * .075, y, w * .93, y, "#2c233b");
+    }
+
+    // This is a flattened teaching diagram. Lanes and the horizontal movement area
+    // are separate guides so note position never looks like a lever position.
+    box(left, top, fieldWidth, bottom - top, 7, "#110f20", "#554563");
+    for (const side of [left - railGap * 2, right + railGap]) {
+      box(side, top, railGap, judgement - top, 3, "#2f203a", "#664b72");
+    }
+
+    if (scene !== "lever") {
+      const lanes = [[-.27, "red"], [0, "green"], [.27, "blue"]];
+      for (const [position, color] of lanes) {
+        const x = laneX(position);
+        line(x, top + 8, x, judgement, colors[color] + "66", 1.6);
+      }
+    }
+
+    ctx.fillStyle = "#27233d";
+    ctx.fillRect(left + 1, judgement + 1, fieldWidth - 2, bottom - judgement - 8);
+    line(left + 1, judgement, right - 1, judgement, colors.orange, 2.4);
+
+    const examples = {
       intro: [
-        [-.22, .27, "red"], [.19, .34, "blue"], [-.01, .43, "green"],
-        [-.21, .55, "red"], [.19, .64, "blue"], [-.02, .73, "green"],
-        [.48, .62, "pink"], [-.48, .47, "pink"], [.3, .49, "yellow"],
+        [-.27, .255, "red", "R"], [0, .395, "green", "G"], [.27, .53, "blue", "B"],
+        [-.5, .54, "pink", "L"], [.5, .355, "pink", "R"], [.23, .235, "yellow"],
       ],
       lever: [],
-      side: [[-.48, .76, "pink", "L"], [-.04, .76, "green", "G"]],
-      phrase: beat === 1 ? [[.28, .76, "yellow"]]
-        : beat === 2 ? [[-.11, .76, "green", "G"]]
-        : [[-.48, .76, "pink", "L"], [.14, .76, "blue", "B"]],
+      side: [[-.5, .705, "pink", "L"], [0, .705, "green", "G"]],
+      phrase: beat === 1 ? [[.27, .705, "yellow"]]
+        : beat === 2 ? [[0, .705, "green", "G"]]
+        : [[-.5, .705, "pink", "L"], [.27, .705, "blue", "B"]],
     };
 
-    for (const [position, depth, color, label] of notes[scene]) {
+    for (const [position, depth, color, letter] of examples[scene]) {
+      const outer = color === "pink";
+      const x = laneX(position) + (outer ? Math.sign(position) * railGap * 1.45 : 0);
       const y = h * depth;
-      const x = laneX(position, y);
       const highlight = colors[color];
-      const width = fieldWidth(y) * (color === "pink" ? .19 : .21);
-      const height = Math.max(6, depth * h * .048);
-      ctx.save();
-      ctx.shadowColor = highlight;
-      ctx.shadowBlur = Math.max(5, depth * 21);
-
       if (color === "yellow") {
-        const radius = Math.max(7, Math.min(w, h) * depth * .055);
-        ctx.beginPath();
-        ctx.arc(x, y, radius, 0, Math.PI * 2);
-        ctx.fillStyle = "#b68346";
-        ctx.fill();
-        ctx.lineWidth = 1.5;
-        ctx.strokeStyle = highlight;
-        ctx.stroke();
-        ctx.fillStyle = colors.white;
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.font = "800 " + radius * 1.35 + "px sans-serif";
-        ctx.fillText("♪", x, y);
+        const radius = Math.max(9, Math.min(w, h) * .045);
+        dot(x, y, radius, "#423527", highlight);
+        label("♪", x, y, highlight, "center", radius * 1.33);
       } else {
-        const shift = height * .53;
-        const noteGradient = ctx.createLinearGradient(0, y - height, 0, y + height);
-        noteGradient.addColorStop(0, highlight);
-        noteGradient.addColorStop(.5, highlight + "aa");
-        noteGradient.addColorStop(1, highlight + "41");
-        polygon([[x - width / 2 + shift, y - height / 2], [x + width / 2, y - height / 2],
-          [x + width / 2 - shift, y + height / 2], [x - width / 2, y + height / 2]],
-        noteGradient, highlight, 1.1);
-        if (label) {
-          ctx.shadowBlur = 0;
-          ctx.fillStyle = "#241735";
-          ctx.textAlign = "center";
-          ctx.textBaseline = "middle";
-          ctx.font = "800 " + Math.max(9, height * .82) + "px monospace";
-          ctx.fillText(label, x, y);
-        }
+        const width = Math.max(18, fieldWidth * (outer ? .15 : .20));
+        const height = Math.max(13, Math.min(20, h * .063));
+        box(x - width / 2, y - height / 2, width, height, 3, highlight, highlight);
+        label(letter, x, y, "#201628", "center", Math.max(9, height * .7));
       }
-      ctx.restore();
     }
 
-    const playerY = judgement + h * .094;
-    const playerPosition = scene === "lever" ? lever * .36 : scene === "phrase" ? .28 : .01;
-    const playerX = laneX(playerPosition, playerY);
-    const marker = Math.max(8, Math.min(w, h) * .036);
-
+    const playerPosition = scene === "lever" ? lever * .36 : scene === "phrase" ? .27 : 0;
+    const playerX = laneX(playerPosition);
+    const marker = Math.max(8, Math.min(16, h * .039));
+    line(left + fieldWidth * .14, playerY, right - fieldWidth * .14, playerY, "#857595", 1.2);
     if (scene === "lever") {
-      const start = laneX(-.36, playerY);
-      const end = laneX(.36, playerY);
-      ctx.setLineDash([4, 5]);
-      line(start, playerY, end, playerY, "#dca8e787", 1.2);
-      ctx.setLineDash([]);
-      for (const x of [start, end]) line(x, playerY - 4, x, playerY + 4, "#dca8e7", 1.6);
+      for (const x of [laneX(-.36), center, laneX(.36)]) {
+        line(x, playerY - 4, x, playerY + 4, "#b4a4bc", 1.25);
+      }
     }
+    line(playerX, judgement + 3, playerX, playerY - marker, "#ead8f3", 1);
+    dot(playerX, playerY, marker, "#322440", colors.white);
+    dot(playerX, playerY, marker * .33, colors.white);
 
-    ctx.save();
-    ctx.shadowColor = colors.aqua;
-    ctx.shadowBlur = 15;
-    polygon([[playerX, playerY - marker], [playerX + marker, playerY],
-      [playerX, playerY + marker], [playerX - marker, playerY]],
-    colors.white, colors.aqua, 1.4);
-    ctx.restore();
-    polygon([[playerX, playerY - marker * .46], [playerX + marker * .48, playerY + marker * .25],
-      [playerX, playerY + marker * .08], [playerX - marker * .48, playerY + marker * .25]], "#7d477d");
-
-    const fade = ctx.createLinearGradient(0, 0, 0, h * .32);
-    fade.addColorStop(0, "#171121");
-    fade.addColorStop(1, "#17112100");
-    ctx.fillStyle = fade;
-    ctx.fillRect(0, 0, w, h * .32);
+    // Labels sit outside the field, at the same height as the marks they explain.
+    const guides = [[judgement, "판정선", colors.orange], [playerY, "캐릭터", colors.white]];
+    if (scene === "intro") guides.unshift([h * .355, "SIDE", colors.pink]);
+    if (scene === "lever") guides.unshift([h * .31, "필드 경계", colors.aqua]);
+    for (const [y, name, color] of guides) {
+      const start = right + (name === "SIDE" ? railGap * 2.5 : railGap);
+      const end = w * .757;
+      line(start, y, end, y, color + "9a");
+      label(name, end + Math.max(6, w * .013), y, color);
+    }
+    if (scene === "intro") {
+      label("노트 진행", w * .074, h * .242, "#c9bbd3");
+      const x = w * .112;
+      const y = h * .49;
+      line(x, h * .30, x, y, "#92859e", 1.2);
+      line(x, y, x - 4, y - 5, "#92859e", 1.2);
+      line(x, y, x + 4, y - 5, "#92859e", 1.2);
+    }
+    if (scene === "side" || (scene === "phrase" && beat === 3)) {
+      const x = left - railGap * 1.45;
+      const y = judgement - h * .105;
+      label("왼쪽 SIDE", x, y, colors.pink, "center");
+      line(x, y + 9, x, judgement - 10, colors.pink + "9a");
+    }
   }
 
   function redrawVisible() {

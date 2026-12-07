@@ -166,31 +166,17 @@ h1 em span { color: var(--aqua); }
 }
 .display-top { min-height: 45px; border-bottom: 1px solid #594064; }
 .display-top > span:first-child { color: #f5d9ee; font-weight: 800; }
-.display-top i { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: var(--pink); }
 .display-tag, .diagram-caption > span { color: var(--soft); font-size: .73rem; font-weight: 500; }
-.hero-field { position: relative; aspect-ratio: 1.36; min-height: 0; }
+.hero-field { aspect-ratio: 1.53; min-height: 0; }
 canvas { display: block; width: 100%; height: 100%; }
-.field-label {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  pointer-events: none;
-  color: var(--ink);
-  font-size: clamp(.61rem, .95vw, .77rem);
-  font-weight: 800;
-}
-.field-label span { width: clamp(10px, 2.5vw, 32px); height: 1px; background: currentColor; }
-.field-label-side { right: 5%; top: 60%; color: var(--pink); }
-.field-label-line { right: 3%; top: 78%; color: var(--aqua); }
-.display-caption { min-height: 47px; justify-content: center; gap: clamp(12px, 2.1vw, 32px); border-top: 1px solid #594064; font-size: .75rem; }
+.display-caption { min-height: 47px; gap: 12px; border-top: 1px solid #594064; font-size: .77rem; }
 .display-caption > span, .rgb-dots { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .rgb-dots { gap: 3px; }
 .rgb-dots i { width: 7px; height: 7px; border-radius: 2px; background: var(--red); }
 .rgb-dots i:nth-child(2) { background: var(--green); }
 .rgb-dots i:nth-child(3) { background: var(--blue); }
-.legend-side { width: 12px; height: 2px; background: var(--pink); }
-.legend-player { width: 7px; height: 7px; transform: rotate(45deg); background: var(--ink); }
+.diagram-reference { color: var(--pink); font-size: .78rem; text-decoration: underline; text-underline-offset: 4px; }
+.diagram-reference:hover { color: var(--ink); }
 
 .slide-heading { margin-bottom: 26px; }
 .slide h2 { margin-block: 12px 11px; font-size: clamp(2.2rem, 5.1vw, 4.65rem); font-weight: 900; line-height: 1.09; }
