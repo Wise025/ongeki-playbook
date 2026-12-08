@@ -100,3 +100,37 @@ window.addEventListener('hashchange', scheduleLocation);
 query.addEventListener('input', scheduleLocation);
 clearQuery.addEventListener('click', scheduleLocation);
 scheduleLocation();
+
+const viewer = document.querySelector('.art-viewer');
+const viewerTitle = viewer.querySelector('h2');
+const viewerImage = viewer.querySelector('img');
+const viewerSource = viewer.querySelector('.art-viewer-source');
+const viewerMissing = viewer.querySelector('.art-viewer-missing');
+let activeArt;
+
+document.addEventListener('click', event => {
+  const link = event.target.closest('.art-link');
+  if (!link || typeof viewer.showModal !== 'function' || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+  event.preventDefault();
+  activeArt = link;
+  viewerTitle.textContent = link.dataset.caption;
+  viewerSource.href = link.dataset.source;
+  viewerImage.alt = link.querySelector('img').alt;
+  viewerImage.hidden = false;
+  viewerMissing.hidden = true;
+  viewerImage.src = link.href;
+  viewer.showModal();
+});
+
+viewerImage.addEventListener('error', () => {
+  if (!viewer.open) return;
+  viewerImage.hidden = true;
+  viewerMissing.hidden = false;
+});
+
+viewer.addEventListener('close', () => {
+  viewerImage.removeAttribute('src');
+  activeArt?.focus({ preventScroll: true });
+  activeArt = undefined;
+});
