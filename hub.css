@@ -72,85 +72,11 @@ h1, h2, h3, h4 { word-break: keep-all; }
 .hero-description { color: var(--muted); font-size: clamp(.96rem, 1.6vw, 1.12rem); line-height: 1.6; word-break: keep-all; }
 
 .hero-art {
-  position: relative;
-  isolation: isolate;
-  container-type: inline-size;
-  aspect-ratio: 1.43;
   width: min(100%, 415px);
+  margin: 0;
   justify-self: end;
   overflow: hidden;
-  background:
-    radial-gradient(ellipse 50% 55% at 57% 42%, #6335795e, transparent 97%),
-    radial-gradient(ellipse 58% 47% at 69% 53%, #234d6453, transparent 90%);
 }
-.art-grid, .art-axis, .art-orbit, .track, .track > *, .hero-art > i { position: absolute; }
-.art-grid {
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(#b083c123 1px, transparent 1px),
-    linear-gradient(90deg, #b083c123 1px, transparent 1px);
-  background-size: 7cqw 7cqw;
-  mask-image: radial-gradient(ellipse, #000 27%, transparent 75%);
-}
-.art-orbit {
-  border: 1px solid #bb90d669;
-  left: 49%;
-  top: 50%;
-  width: 71%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  transform: translate(-50%, -50%) rotate(-27deg) scaleY(.75);
-}
-.orbit-outer { border-style: dashed; border-color: #bb90d65c; }
-.orbit-inner { width: 57%; border-color: #71c9e35c; }
-.art-axis { opacity: .55; }
-.art-axis-x { top: 50%; left: 0; width: 100%; height: 1px; background: linear-gradient(90deg, transparent, #ac8fc4, transparent); }
-.art-axis-y { top: 0; left: 49%; height: 100%; width: 1px; background: linear-gradient(transparent, #ac8fc4, transparent); }
-
-.track {
-  inset: 1% 26% 1% 29%;
-  z-index: 1;
-  transform: rotate(29deg) skewY(-5deg);
-  transform-origin: center;
-  background: linear-gradient(90deg, transparent, #22203d66 18% 82%, transparent);
-  mask-image: linear-gradient(transparent, #000 10% 88%, transparent);
-}
-.track-line, .track-edge { top: 0; height: 100%; width: 1px; }
-.track-edge { background: #947bc385; }
-.edge-left { left: 5%; }.edge-right { left: 95%; }
-.track-line { background: var(--c); opacity: .67; box-shadow: 0 0 12px color-mix(in srgb, var(--c) 48%, transparent); }
-.line-red { --c: var(--red); left: 25%; }
-.line-green { --c: var(--green); left: 50%; }
-.line-blue { --c: var(--blue); left: 75%; }
-.art-note {
-  left: var(--x);
-  top: var(--y);
-  width: 20%;
-  height: 4.8%;
-  transform: translate(-50%, -50%);
-  border: 1px solid color-mix(in srgb, var(--c), #fff 28%);
-  border-radius: 3px;
-  background: color-mix(in srgb, var(--c), #231529 35%);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--c) 58%, transparent);
-}
-.art-note::after { content: ""; position: absolute; top: calc(50% - .5px); left: 14%; width: 72%; height: 1.5px; background: color-mix(in srgb, var(--c), #fff 64%); }
-.note-red { --x: 25%; --y: 56%; --c: var(--red); }
-.note-green { --x: 50%; --y: 38%; --c: var(--green); }
-.note-blue { --x: 75%; --y: 65%; --c: var(--blue); }
-.upper-note { --y: 22%; opacity: .67; width: 16%; }
-.hit-line { left: 5%; right: 5%; top: 80%; height: 2px; background: #ffd3a2; box-shadow: 0 0 13px #fdb583, 0 0 22px #ff9c7770; }
-.wall-mark { top: 69%; left: 5%; transform: translate(-47%, -50%) rotate(45deg); width: 12%; aspect-ratio: 1; border-right: 2px solid var(--pink); border-top: 2px solid var(--pink); filter: drop-shadow(0 0 7px #ff9ac5); }
-.wall-right { left: 95%; top: 43%; transform: translate(-53%, -50%) rotate(225deg); }
-.beat-ring { width: 10%; aspect-ratio: 1; top: 53%; left: 64%; border: 1px solid var(--gold); border-radius: 50%; background: #ffd18b28; box-shadow: 0 0 10px #ffd18b58; }
-
-.star { width: 4.2%; aspect-ratio: 1; background: var(--pink); clip-path: polygon(50% 0, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0 50%, 41% 41%); }
-.star-a { top: 21%; left: 71%; }
-.star-b { top: 62%; left: 24%; width: 3.4%; background: var(--aqua); }
-.star-c { top: 76%; left: 72%; width: 2.6%; background: var(--gold); }
-.art-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--aqua); }
-.dot-a { top: 32%; left: 23%; }
-.dot-b { top: 47%; left: 82%; background: var(--pink); }
 
 .chapters { padding-block: 29px 54px; border-top: 1px solid var(--line); }
 .section-header { margin-bottom: 25px; }

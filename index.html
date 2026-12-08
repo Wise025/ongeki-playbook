@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#110d1d">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fff7f4">
   <meta name="description" content="다른 리듬게임을 즐겨 온 사람을 위한 온게키 플레이북. 채보, 레이팅, 카드와 덱, 세계관과 스토리를 주제별로 둘러보세요.">
   <link rel="canonical" href="https://wise025.github.io/ongeki-playbook/">
-  <link rel="stylesheet" href="./hub.css?v=4">
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./hub.css?v=5">
+  <link rel="stylesheet" href="./theme.css">
   <title>온게키 플레이북</title>
 </head>
 <body>
@@ -22,6 +24,10 @@
       <a href="#systems">게임 시스템</a>
       <a href="#story">세계관</a>
     </nav>
+    <div class="theme-switch" role="group" aria-label="화면 테마" hidden>
+      <button type="button" data-mode="light" aria-label="라이트 모드 · 벚꽃길" title="벚꽃길" aria-pressed="false">라이트</button>
+      <button type="button" data-mode="dark" aria-label="다크 모드 · 해질녘 교실" title="해질녘 교실" aria-pressed="false">다크</button>
+    </div>
   </header>
 
   <main id="main" tabindex="-1">
@@ -30,30 +36,9 @@
         <h1 id="hero-title">온게키 <em>플레이북</em></h1>
         <p class="hero-description">다른 리듬게임을 즐겨 온 사람을 위한 온게키 가이드.</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-grid"></div>
-        <div class="art-orbit orbit-outer"></div>
-        <div class="art-orbit orbit-inner"></div>
-        <div class="art-axis art-axis-x"></div>
-        <div class="art-axis art-axis-y"></div>
-        <div class="track">
-          <div class="track-edge edge-left"></div>
-          <div class="track-edge edge-right"></div>
-          <div class="track-line line-red"></div>
-          <div class="track-line line-green"></div>
-          <div class="track-line line-blue"></div>
-          <i class="art-note note-red"></i>
-          <i class="art-note note-green"></i>
-          <i class="art-note note-blue"></i>
-          <i class="art-note note-blue upper-note"></i>
-          <i class="wall-mark wall-left"></i>
-          <i class="wall-mark wall-right"></i>
-          <i class="beat-ring"></i>
-          <div class="hit-line"></div>
-        </div>
-        <i class="star star-a"></i><i class="star star-b"></i><i class="star star-c"></i>
-        <i class="art-dot dot-a"></i><i class="art-dot dot-b"></i>
-      </div>
+      <figure class="hero-art">
+        <img src="https://ongeki.sega.jp/assets/img/pages/introduction/ep3_bg.png" width="790" height="660" alt="카나데자카 슈터 페스 무대" decoding="async">
+      </figure>
     </section>
 
     <section class="chapters page-width" id="chapters" aria-labelledby="chapters-title">
