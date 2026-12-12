@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fff7f4">
+  <meta name="description" content="온게키 플레이북의 탄막곡과 회피 공략 가이드.">
+  <link rel="canonical" href="https://wise025.github.io/ongeki-playbook/barrage/">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../hub.css?v=5">
+  <link rel="stylesheet" href="../system-guide/guide.css?v=3">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../chapter.css">
+  <script defer src="../system-guide/guide.js?v=2"></script>
+  <script type="module" src="../chapter.js"></script>
+  <title>탄막곡과 회피 공략 · 온게키 플레이북</title>
+</head>
+<body class="guide-page chapter-page" data-accent="red">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="site-header page-width">
+    <a class="brand" href="../" aria-label="온게키 플레이북 홈">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      온게키 플레이북
+    </a>
+    <nav aria-label="플레이북"><a href="../#chapters">챕터 목록 <span aria-hidden="true">↗</span></a></nav>
+    <div class="theme-switch" role="group" aria-label="화면 테마" hidden>
+      <button type="button" data-mode="light" aria-label="라이트 모드 · 벚꽃길" title="벚꽃길" aria-pressed="false">라이트</button>
+      <button type="button" data-mode="dark" aria-label="다크 모드 · 해질녘 교실" title="해질녘 교실" aria-pressed="false">다크</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="guide-hero chapter-hero page-width">
+      <h1>탄막곡과 회피 공략</h1>
+      <p class="guide-lede">처음 도전할 때는 <strong>완주</strong>, <strong>상대 격파</strong>, <strong>풀벨·노데미지</strong> 중 하나를 목표로 정하면 어떤 구간에서 실패했는지 찾기 쉬워요. 같은 채보도 세 목표에서 필요한 레버 동선과 덱이 달라집니다.</p>
+    </header>
+
+    <div class="guide-layout page-width">
+      <nav class="guide-toc" aria-label="이 문서의 목차">
+        <h2>목차</h2>
+        <button class="toc-toggle" type="button" aria-expanded="true" aria-controls="toc-links" hidden>
+          <span>목차</span><span class="toc-position" aria-hidden="true"></span><span class="toc-chevron" aria-hidden="true"></span>
+        </button>
+        <ol id="toc-links">
+          <li><a href="#hitbox">탄과 피격</a></li>
+          <li><a href="#routes">회피 동선</a></li>
+          <li><a href="#songs">탄막곡 목록</a></li>
+          <li><a href="#guard-deck">가드 편성</a></li>
+          <li><a href="#references">참고 자료</a></li>
+        </ol>
+      </nav>
+
+      <article class="guide-article" aria-label="탄막곡과 회피 공략 본문">
+        <section class="guide-section" id="hitbox" aria-labelledby="hitbox-title" tabindex="-1">
+          <h2 id="hitbox-title">구멍이 지나가는 곳을 보세요</h2>
+          <p>피격은 캐릭터 그림 전체 대신 <strong>캐릭터 좌표선과 판정선이 만나는 점</strong>에 들어와요. 탄은 착탄 순간, 레이저는 켜져 있는 동안 그 위치를 비워야 해요. 레이저 예고가 보이면 빠져나갈 방향을 먼저 고르고, 움직이는 레이저에는 여유를 두고 떨어져 보세요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">공격</th>
+          <th scope="col">가드 전 LIFE 감소</th>
+          <th scope="col">보는 법</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <th scope="row"><strong>일반탄</strong></th>
+          <td>18%p</td>
+          <td>점이 지나갈 통로를 하나 고르고, 통로 안에서는 작은 움직임으로 유지해요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>강화탄</strong></th>
+          <td>36%p</td>
+          <td>보라색 탄. 다음 착탄 위치가 지금 자리와 겹치는지 먼저 봅니다.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>위험탄</strong></th>
+          <td>54%p</td>
+          <td>주황색 탄. 처음 완주할 때는 벨 하나를 놓치더라도 안전한 쪽을 선택할 수 있어요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>레이저</strong></th>
+          <td>36%p</td>
+          <td>켜진 범위 전체에 피해 판정이 있습니다. 강화탄만 막는 효과는 레이저에 적용되지 않아요.</td>
+          </tr>
+          </tbody></table>
+        </section>
+
+        <section class="guide-section" id="routes" aria-labelledby="routes-title" tabindex="-1">
+          <h2 id="routes-title">반복해서 맞는 자리부터 바꿔요</h2>
+          <ul>
+          <li><strong>고정 탄막</strong>에서는 먼저 지금 위치를 관통하는 줄 하나를 찾고, 레버를 짧게 움직여 빈 줄에 서세요. 탄이 많다고 매번 끝에서 끝까지 움직이면 다음 줄에서 다시 맞기 쉽습니다.</li>
+          <li><strong>자기 위치를 따라오는 탄</strong>은 한쪽으로 조금씩 움직이며 모으고, 끝에 가기 전에 돌아설 통로를 봐요. 다른 방향의 고정탄이 섞이는 부분에서는 이 방법을 그대로 쓰기보다 안전한 타이밍까지 기다려야 합니다.</li>
+          <li><strong>벨이 위험한 길로 유도하는 구간</strong>은 첫 완주에서 벨을 일부 양보할 수 있어요. 완주가 되면 어느 벨부터 놓쳤는지 확인하고, 앞 구간의 위치를 조정해 벨과 탄 사이를 지나가는 길을 찾으세요.</li>
+          </ul>
+          <p>한 판이 끝나면 <strong>처음 맞은 위치</strong>와 <strong>체력이 크게 떨어진 구간</strong>을 기억하세요. 같은 구간을 다시 쳤을 때 레버 출발 위치만 바꿔 보면 효과를 비교하기 쉬워요. 이번 판이 풀벨이어도 DAMAGE가 남을 수 있고, 완주했지만 보스 LIFE가 남으면 공격력도 챙겨야 합니다.</p>
+        </section>
+
+        <section class="guide-section" id="songs" aria-labelledby="songs-title" tabindex="-1">
+          <h2 id="songs-title">연습하고 싶은 요소로 고르는 곡</h2>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">곡과 난이도</th>
+          <th scope="col">구간에서 볼 것</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <th scope="row"><strong>おねがいダーリン · MASTER 12</strong></th>
+          <td>대사 구간의 탄 사이에 벨이 섞여요. 한 판은 생존 동선, 다음 판은 그 동선에서 회수할 수 있는 벨을 봅니다.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>しゅわスパ大作戦☆ · MASTER 13</strong></th>
+          <td>탄막 부분에서 탄의 빈 줄을 먼저 읽는 연습에 좋아요. 노트와 탄이 같이 올 때 좌표선은 유지하면서 버튼 입력을 준비해 보세요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>YO-KAI Disco · LUNATIC 13+</strong></th>
+          <td>뒤쪽에 탄막이 본격적으로 나옵니다. 벨을 따라 이동할 때 잘 맞는 곳부터 찾아요. 같은 곡의 일반 MASTER도 13+라서 흰 난이도인지 확인하세요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>Sakura Fubuki · LUNATIC 13+</strong></th>
+          <td>채보가 멈춘 뒤 탄막이 들어와요. 멈추기 전 위치와 탄이 다시 지나가는 방향을 기억합니다.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>ナイト・オブ・ナイツ · LUNATIC 13+</strong></th>
+          <td>조밀한 일반탄과 마지막 레이저. 작은 이동으로 살아남는 구간과 미리 크게 비워야 하는 구간을 구분해 보세요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>最終鬼畜全部声 · LUNATIC 14</strong></th>
+          <td>중반 연속 레이저가 관건. 발사 전에 다음 위치를 고르고, 레이저가 꺼진 뒤 이동할 타이밍을 잡아요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>MEGALOVANIA · LUNATIC 14+</strong></th>
+          <td>원작 전투를 반영한 골격과 위험탄 패턴이 있어요. 어려운 부분은 벨보다 이동 통로를 먼저 기억해 보세요.</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>怨撃 · LUNATIC 15 / 怨撃・真 · LUNATIC 0</strong></th>
+          <td>무인은 노트 처리와 회피가 겹쳐요. 真은 길게 HOLD하며 탄막을 상대하는 형태입니다. 여기서 0은 회피 난이도의 척도로 보기 어려워요.</td>
+          </tr>
+          </tbody></table>
+        </section>
+
+        <section class="guide-section" id="guard-deck" aria-labelledby="guard-deck-title" tabindex="-1">
+          <h2 id="guard-deck-title">가드는 위험한 탄과 상대 속성에 맞추기</h2>
+          <p><strong>［O.N.G.E.K.I. bright］호시자키 아카리</strong>를 Winter Memory 9에서 열어 이지스 배리어를 써 보세요. 모든 상대 속성에 가드 40%, 강화탄·위험탄에는 추가 25%가 적용되고 초해화 시 추가 효과는 30%예요. 일반탄이 주력이라면 해당 상대 속성을 막는 가드를 한두 장 더 붙이는 쪽이 바로 도움이 돼요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">상대</th>
+          <th scope="col">제1장 가드 후보</th>
+          <th scope="col">조합</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <th scope="row"><strong>FIRE</strong></th>
+          <td>［ハルちゃん印のお弁当］사오토메 아야카</td>
+          <td>이지스 아카리 + FIRE 가드 + 추가 가드 또는 AQUA 어택</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>LEAF</strong></th>
+          <td>［ハルちゃん印のお弁当］사쿠라이 하루나</td>
+          <td>이지스 아카리 + LEAF 가드 + 추가 가드 또는 FIRE 어택</td>
+          </tr>
+          <tr>
+          <th scope="row"><strong>AQUA</strong></th>
+          <td>［波乱！副会長の通告！］쿠죠 카에데</td>
+          <td>이지스 아카리 + AQUA 가드 + 추가 가드 또는 LEAF 어택</td>
+          </tr>
+          </tbody></table>
+          <p>가드 40%와 해당 속성 가드 30%가 둘 다 적용되면 피해는 **원래의 0.60 × 0.70 = 42%**로 줄어요. 기본 18%p 일반탄이라면 <strong>7.56%p</strong>예요. 위험탄은 가드가 있어도 한 번에 더 많이 잃으므로 동선부터 고쳐 보세요. 반대로 충분히 완주하는데 상대를 못 잡으면 가드 한 장을 유리 속성 어택으로 바꾸거나 카드 레벨을 올려보면 됩니다.</p>
+          <p>강화 절차와 공격 카드 후보는 <a href="../card-deck/#upgrades">카드와 덱 구성</a>에서 볼 수 있어요.</p>
+        </section>
+
+        <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
+          <h2 id="references-title">참고 자료</h2>
+          <ul>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">적탄과 레이저 판정·피해량</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E8%AD%9C%E9%9D%A2%E5%82%BE%E5%90%91%E5%88%A5%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E7%B7%B4%E7%BF%92%E6%9B%B2">탄막 배치별 연습곡</a></li>
+          <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&no=8722">탄막곡의 완주와 가드 운용 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83">怨撃 채보</a> · <a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83%E3%83%BB%E7%9C%9F">怨撃・真 채보</a> · <a href="https://ongeki.sega.jp/music/">세가 수록곡 목록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B9%E3%82%AD%E3%83%AB%E8%A9%95%E4%BE%A1">가드 덱과 이지스 배리어</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer page-width">
+    <a href="../#chapters">← 챕터 목록</a>
+    <span>자료 확인 · 2026-12-13</span>
+  </footer>
+</body>
+</html>

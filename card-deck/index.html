@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fff7f4">
+  <meta name="description" content="온게키 리절트와 배틀 포인트 읽는 법, 카드 육성, 속성별 상설 덱과 오버데미지 편성.">
+  <link rel="canonical" href="https://wise025.github.io/ongeki-playbook/card-deck/">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../hub.css?v=5">
+  <link rel="stylesheet" href="../system-guide/guide.css?v=3">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="./card-deck.css">
+  <script defer src="../system-guide/guide.js?v=2"></script>
+  <script type="module" src="./card-deck.js"></script>
+  <title>카드와 덱 구성 · 온게키 플레이북</title>
+</head>
+<body class="guide-page deck-page">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="site-header page-width">
+    <a class="brand" href="../" aria-label="온게키 플레이북 홈">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      온게키 플레이북
+    </a>
+    <nav aria-label="플레이북"><a href="../#chapters">챕터 목록 <span aria-hidden="true">↗</span></a></nav>
+    <div class="theme-switch" role="group" aria-label="화면 테마" hidden>
+      <button type="button" data-mode="light" aria-label="라이트 모드 · 벚꽃길" title="벚꽃길" aria-pressed="false">라이트</button>
+      <button type="button" data-mode="dark" aria-label="다크 모드 · 해질녘 교실" title="해질녘 교실" aria-pressed="false">다크</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="guide-hero deck-hero page-width">
+      <div class="deck-hero-copy">
+        <p class="guide-meta" lang="en">Re:Fresh Act.2</p>
+        <h1>온게키 <em>카드와 덱 구성</em></h1>
+        <p class="guide-lede">리절트의 큰 점수는 배틀 스코어예요. <strong>연주 기록은 테크니컬 스코어</strong>에서, <strong>덱을 바꾼 효과는 배틀 스코어와 오버데미지</strong>에서 확인해 보세요.</p>
+        <div class="deck-hero-links">
+          <a class="deck-primary-link" href="#first-deck">상설 덱 찾아보기 <span aria-hidden="true">↓</span></a>
+          <a href="#bp">BP 읽는 법 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="deck-hero-art" aria-hidden="true">
+        <div class="deck-hero-portrait tone-leaf"><img src="./images/1020-full.webp" width="380" height="459" alt="" decoding="async"></div>
+        <div class="deck-hero-portrait tone-fire"><img src="./images/1010-full.webp" width="380" height="459" alt="" decoding="async"></div>
+        <div class="deck-hero-portrait tone-aqua"><img src="./images/1030-full.webp" width="380" height="459" alt="" decoding="async"></div>
+      </div>
+    </header>
+
+    <div class="guide-layout page-width">
+      <nav class="guide-toc" aria-label="이 문서의 목차">
+        <h2>목차</h2>
+        <button class="toc-toggle" type="button" aria-expanded="true" aria-controls="toc-links" hidden>
+          <span>목차</span><span class="toc-position" aria-hidden="true"></span><span class="toc-chevron" aria-hidden="true"></span>
+        </button>
+        <ol id="toc-links">
+          <li><a href="#result">리절트 읽기</a></li>
+          <li><a href="#bp">배틀 포인트</a></li>
+          <li><a href="#skills">속성과 스킬</a></li>
+          <li><a href="#upgrades">카드 육성</a></li>
+          <li><a href="#first-deck">상설 덱 편성</a></li>
+          <li><a href="#over-damage">오버데미지</a></li>
+          <li><a href="#guard">탄막용 가드</a></li>
+          <li><a href="#references">참고 자료</a></li>
+        </ol>
+      </nav>
+
+      <article class="guide-article" aria-label="온게키 카드와 덱 구성 본문">
+        <section class="guide-section" id="result" aria-labelledby="result-title" tabindex="-1">
+          <h2 id="result-title">리절트에서 어느 숫자를 봐야 할까</h2>
+          <div class="result-layout">
+            <figure class="result-photo">
+              <a href="https://assets.st-note.com/img/1796883837-clLTfsKMBzYxE5aSAZR8iUgC.jpg?width=1200" aria-label="STARTLINER 리절트 원본 사진 열기">
+                <img src="./images/startliner-result.webp" width="930" height="1240" decoding="async" alt="STARTLINER 실제 리절트. 중앙 배틀 스코어 13,173,583, 그 위의 HIGH SCORE 14,793,696, 오른쪽 오버데미지 189.57%, 아래 테크니컬 스코어 1,009,845와 SSS+.">
+              </a>
+              <figcaption><span>STARTLINER Re:MASTER</span><a href="https://assets.st-note.com/img/1796883837-clLTfsKMBzYxE5aSAZR8iUgC.jpg?width=1200">원본 보기 <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+            <dl class="result-key">
+              <div><dt><span lang="en">SCORE RESULT</span> 배틀 스코어</dt><dd>가운데 가장 큰 숫자예요. 판정과 카드 공격력·스킬, 상대 Lv가 함께 반영됩니다.</dd></div>
+              <div><dt><span lang="en">BATTLE POINT</span> 누적 BP</dt><dd>큰 숫자 바로 아래. 여러 곡의 기록을 합산한 배틀 랭크 지표예요.</dd></div>
+              <div><dt><span lang="en">OVER DAMAGE</span> 오버데미지</dt><dd>오른쪽 % 수치. 보스를 쓰러뜨리고 남긴 추가 피해예요. 500%부터 무지개색 極가 표시됩니다.</dd></div>
+              <div><dt><span lang="en">TECHNICAL SCORE</span> 테크니컬 스코어</dt><dd>아래쪽의 TS. SSS+는 1,007,500점부터, 이론치는 1,010,000점이에요.</dd></div>
+              <div><dt><span lang="en">PLATINUM SCORE</span> 플래티넘 스코어</dt><dd>TS 아래. CRITICAL 안쪽의 정밀도를 봅니다. 같은 TS여도 차이가 날 수 있어요.</dd></div>
+            </dl>
+          </div>
+          <p>같은 입력을 재현했다면 덱의 공격력과 스킬로 달라지는 항목은 배틀 스코어와 OD예요. 가드로 완주한 구간이 늘면 TS와 P 스코어도 함께 올라갈 수 있습니다.</p>
+          <p><strong>곡을 끝까지 플레이했다면 완주, 내 TEAM LIFE를 유지하면서 상대 LIFE까지 0으로 만들었다면 클리어</strong>예요.</p>
+          <ul>
+            <li><strong>내 LIFE가 먼저 0</strong>이면 피격 구간을 보고 가드를 고려해요.</li>
+            <li><strong>상대 LIFE가 남았다면</strong> 유리 속성, 카드 레벨, 보스 구간의 노트 판정 순으로 확인해요.</li>
+            <li><strong>클리어는 되는데 OD가 낮다면</strong> 보스가 등장한 뒤에 적용되는 보스 스킬과 스래시를 봐요.</li>
+            <li><strong>SSS+나 P 스코어가 아쉽다면</strong> 판정, 벨, 피격부터 확인해요.</li>
+          </ul>
+          <p>노트 판정과 TS 배점은 <a href="../system-guide/#score">시스템 가이드의 점수 항목</a>에서 더 볼 수 있어요.</p>
+        </section>
+
+        <section class="guide-section" id="bp" aria-labelledby="bp-title" tabindex="-1">
+          <h2 id="bp-title">BP는 어떤 판에서 오를까</h2>
+          <p><strong>BP는 배틀 스코어 베스트 12곡과 곡별 오버데미지 보너스의 합</strong>이에요.</p>
+          <ul>
+            <li><strong>베스트 12곡</strong>은 전체 상위 3곡을 먼저 뽑고, 그 곡들을 제외한 뒤 <strong>상대 속성별로 상위 3곡씩</strong> 채웁니다. 채택된 곡은 배틀 하이스코어를 <strong>10,000으로 나누고 소수점을 버린 값</strong>만큼 들어가요. 예를 들어 13,173,583점이면 1,317BP입니다. <strong>奏伝(15,000BP)</strong>은 12곡에서 각각 BS <strong>1,250만 점</strong>을 받으면 도달해요. OD 보너스가 쌓인 만큼 베스트에서 채워야 할 점수는 줄어듭니다.</li>
+            <li><strong>OD 보너스</strong>는 12곡 밖의 기록도 들어가요. 곡별로 OD와 상대 Lv, 난이도 보정을 함께 계산해 가장 높은 보너스를 남깁니다. 베스트 자리가 어느 정도 채워졌다면 OD 기록이 비어 있는 곡을 돌아보는 것도 BP를 올리는 방법이에요.</li>
+          </ul>
+          <p><strong>처음에는 상대 속성별로 기록을 세 곡씩 만들어 보세요.</strong> 선곡 화면에서 채보 레벨 옆의 난이도 종류와 상대 이름 옆 <strong>적 Lv</strong>를 함께 봅니다. 배틀 스코어는 EXPERT·MASTER·LUNATIC 같은 난이도 종류와 적 Lv에 보정을 받아요. 12+나 13을 안정적으로 칠 수 있다면 <strong>STARTLINER (12+, FIRE Lv.55)</strong>와 <strong>最強 the サマータイム!!!!! (13, LEAF Lv.55)</strong>의 Re:MASTER가 후보예요. 두 채보 모두 기기에는 LUNATIC으로 표시됩니다.</p>
+          <figure class="bp-example" aria-labelledby="bp-example-title">
+            <figcaption id="bp-example-title"><strong>STARTLINER Re:MASTER</strong> <span>실제 리절트 비교</span></figcaption>
+            <table class="guide-table">
+              <thead><tr><th scope="col">리절트</th><th scope="col">지급 N 덱</th><th scope="col">육성한 AQUA 덱</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">테크니컬</th><td>1,009,064 · SSS+</td><td>1,009,845 · SSS+</td></tr>
+                <tr><th scope="row">배틀</th><td>6,385,191</td><td><strong>13,173,583</strong></td></tr>
+                <tr><th scope="row">대전 종료</th><td lang="en">DRAW</td><td>OD 189.57%</td></tr>
+              </tbody>
+            </table>
+            <p>두 판 모두 SSS+였고, DRAW가 나온 첫 판에도 BS가 기록됐어요. 두 번째 판에서 배틀 스코어가 두 배 넘게 올랐지만 기존 <strong>HIGH SCORE 14,793,696점</strong>에는 못 미쳤습니다. 이때는 그 곡의 베스트 점수가 그대로예요.</p>
+          </figure>
+          <div class="bp-calculator" aria-labelledby="bp-calculator-title" hidden>
+            <h3 id="bp-calculator-title">배틀 스코어를 BP로 환산</h3>
+            <p id="bp-calculator-help">한 곡의 베스트 기여도를 계산합니다. 누적 BP에는 베스트 곡의 채택 여부와 OD 보너스가 따로 반영돼요.</p>
+            <div class="bp-inputs" aria-describedby="bp-calculator-help">
+              <label for="battle-score">이번 판 배틀 스코어 <input id="battle-score" type="text" inputmode="numeric" value="13,173,583" autocomplete="off" maxlength="16"></label>
+              <label for="battle-best">기존 하이스코어 <input id="battle-best" type="text" inputmode="numeric" value="14,793,696" autocomplete="off" maxlength="16"></label>
+            </div>
+            <output class="bp-output" for="battle-score battle-best">
+              <span>이번 BS의 환산값 <strong id="bp-value">1,317 BP</strong></span>
+              <span>하이스코어 환산 증가분 <strong id="bp-change">0 BP</strong></span>
+              <span id="bp-message">기존 하이스코어가 유지됩니다.</span>
+            </output>
+          </div>
+        </section>
+
+        <section class="guide-section" id="skills" aria-labelledby="skills-title" tabindex="-1">
+          <h2 id="skills-title">카드 세 장을 고를 때 보는 것</h2>
+          <p>온게키 덱은 <strong>카드 세 장</strong>으로 구성해요. 같은 캐릭터라도 카드가 서로 다르면 함께 넣을 수 있습니다. 캐릭터 이름이 같아도 카드 이름에 따라 공격과 가드처럼 역할이 달라지니, 카드 상세의 <strong>속성 · 현재 공격력 · 스킬 설명</strong>을 보세요. 덱을 속성별로 저장해 두면 곡과 난이도를 고른 뒤 SIDE 버튼으로 바꿀 수 있어요.</p>
+          <table class="guide-table">
+            <thead>
+              <tr><th scope="col">곡의 상대 속성</th><th scope="col">유리한 내 카드</th><th scope="col">불리한 내 카드</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><strong>FIRE</strong></th><td><strong>AQUA</strong></td><td>LEAF</td></tr>
+              <tr><th scope="row"><strong>LEAF</strong></th><td><strong>FIRE</strong></td><td>AQUA</td></tr>
+              <tr><th scope="row"><strong>AQUA</strong></th><td><strong>LEAF</strong></td><td>FIRE</td></tr>
+            </tbody>
+          </table>
+          <p>공격에는 카드 한 장마다 <strong>유리 ×1.10, 같은 속성 ×1.00, 불리 ×0.90</strong>가 붙어요. 예를 들어 공격력 300인 유리 속성 카드는 상성 계산에서 330, 공격력 350인 불리 속성 카드는 315가 됩니다. 스킬까지 넣으면 결과가 또 달라지니, 실제 공격력과 발동 조건을 함께 비교해 보세요. 탄 피해를 줄이려면 카드의 공격 상성과 별도로 가드의 <strong>방어 대상 속성</strong>을 확인합니다.</p>
+          <p><strong>強敵</strong>이나 <strong>激強</strong> 표시를 봤다면 그 상대에게 지금 덱의 기본 화력이 부족할 수 있어요. 실제로 잡을 수 있는지는 발동한 스킬과 플레이에 달려 있습니다. 채보의 숫자 레벨과 상대 캐릭터 이름 옆의 <strong>적 Lv</strong>도 따로 봐야 해요. 같은 덱으로 적 Lv가 높은 곡을 치면 배틀 스코어가 더 크게 나오면서 보스는 더 늦게 쓰러지거나 OD가 낮아질 수 있습니다.</p>
+          <h3>먼저 볼 스킬 네 가지</h3>
+          <table class="guide-table">
+            <thead>
+              <tr><th scope="col">스킬</th><th scope="col">카드 설명에서 확인할 것</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><strong>ATTACK · 어택</strong></th><td>기본 어택은 자기 카드의 공격력을 올립니다. <strong>ボスアタック</strong>은 보스 등장 이후에만 적용돼요. 곡 전체를 보는 BS 덱과 보스 구간을 보는 OD 덱에서 선택이 달라집니다.</td></tr>
+              <tr><th scope="row"><strong>BOOST · 부스트</strong></th><td>설명에 적힌 대상 카드의 공격력을 높여요. 속성이나 캐릭터가 맞아야 하고, 일반적인 속성 부스트는 자신을 제외한 대상에 적용됩니다. <strong>BF·BL·BA</strong>는 각각 보스 구간의 FIRE·LEAF·AQUA 부스트예요.</td></tr>
+              <tr><th scope="row"><strong>GUARD · 가드</strong></th><td>탄을 맞았을 때 받는 피해를 줄여요. 카드 본인의 속성과 스킬이 막아주는 상대 속성을 따로 읽으세요. 강화탄과 위험탄에 추가로 적용되는 효과도 카드 설명을 봅니다.</td></tr>
+              <tr><th scope="row"><strong>ASSIST · 어시스트</strong></th><td>해당 노트의 전투 피해에 최고 판정에 해당하는 보정을 적용해요. 입력 판정과 콤보, TS·P 스코어는 실제로 친 결과를 따릅니다.</td></tr>
+            </tbody>
+          </table>
+          <p>범용 전투 덱은 <strong>유리 속성 어택 2장 + 두 장에 적용되는 부스트 1장</strong>부터 맞춰 보세요. 예를 들어 LEAF 상대에게 FIRE 어택 두 장과 FIRE 부스트를 쓰면 두 어택에 속성 상성과 부스트가 함께 들어가요. 그중 한 장을 AQUA 어택으로 바꾸면 FIRE 부스트 대상에서 빠지고 상대에게 속성도 불리해집니다.</p>
+          <p>카드에 붙는 발동 조건도 중요해요. <strong>보스(ボス)</strong>는 보스가 등장한 뒤, <strong>선제(先制)</strong>는 보스를 쓰러뜨리기 전, <strong>추격(追撃)</strong>은 쓰러뜨린 뒤예요. <strong>まんたん</strong>은 내 LIFE 100%에서만 켜지고, <strong>ノーダメージ</strong>는 한 번 피격되면 꺼집니다. <strong>위험(危)</strong> 표시가 붙은 카드는 피격 피해 증가나 특정 판정에 따른 LIFE 감소 같은 조건이 있으니 수치 옆 문장까지 읽으세요.</p>
+          <p>전투 피해는 CRITICAL BREAK 이상 100%, BREAK 90%, <strong>HIT 20%</strong>, MISS 0%예요. TS의 HIT는 <strong>60%</strong>입니다. 피해량에는 노트 종류별 가중치도 있어서, 보스 구간에 HIT나 MISS가 몰린 판은 TS 차이에 비해 격파가 늦어질 수 있어요.</p>
+        </section>
+
+        <section class="guide-section" id="upgrades" aria-labelledby="upgrades-title" tabindex="-1">
+          <h2 id="upgrades-title">카드 한 장을 받아서 써먹기까지</h2>
+          <table class="guide-table">
+            <thead>
+              <tr><th scope="col">카드에서 보이는 상태</th><th scope="col">의미와 할 일</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><strong>해화(解花)</strong></th><td>카드의 초기 레벨 제한을 풉니다. 보통 ★1은 해화 전 상한 <strong>Lv.10</strong>, 해화 후 <strong>Lv.50</strong>이에요. 새 카드가 Lv.10에서 멈추면 먼저 해화 여부를 보세요. 이미 해화된 카드도 있으며, 해화가 필요한 카드는 해화 티켓을 쓰거나 인쇄 가능한 카드라면 CARD MAKER에서 인쇄할 수 있습니다.</td></tr>
+              <tr><th scope="row"><strong>한계돌파(限界突破)</strong></th><td>같은 카드를 한 장 더 얻거나 적용되는 스타 티켓을 쓰면 별이 하나 늘고 상한이 5레벨씩 올라요. R~SSR은 해화 기준 ★1 Lv.50 → ★3 Lv.60 → ★5 Lv.70입니다. <strong>★만 올리면 상한이 열리고, 경험치를 넣어야 실제 레벨이 올라갑니다.</strong></td></tr>
+              <tr><th scope="row"><strong>경험치와 현재 Lv</strong></th><td>덱에 넣고 플레이하거나, 카드 강화에서 마니·강화 아이템을 써서 올려요. 같은 카드끼리 비교해도 실제 레벨이 다르면 화면의 공격력이 달라집니다.</td></tr>
+              <tr><th scope="row"><strong>초해화(超解花)</strong></th><td>한계돌파를 끝내고 실제 레벨도 상한까지 올린 다음 해화를 한 번 더 하면 스킬이 강화돼요. SSR은 공격력도 5 오릅니다.</td></tr>
+              <tr><th scope="row"><strong>친밀도(親密度)</strong></th><td>캐릭터 단위로 올라가고 같은 캐릭터의 카드가 공유해요. 아래에서 쓰는 <strong>Make UP Future！</strong> 계열의 <strong>트러스트(トラスト)</strong> 추가 효과는 해당 캐릭터 친밀도 <strong>100</strong>부터 발동합니다. 덱에 넣고 플레이하거나 커뮤니케이션에서 선물을 줄 수 있어요.</td></tr>
+            </tbody>
+          </table>
+          <p>첫 덱을 만들 때는 <strong>지금 쓸 세 장을 해화하고 레벨을 올리는 것</strong>부터 하세요. 이미 고레벨인 카드 한 장에 경험치를 더 넣는 것보다, 덱의 Lv.10 카드 한 자리를 해화하고 실사용 레벨까지 올리는 쪽이 당장 격파에 도움이 될 수 있어요.</p>
+          <table class="guide-table">
+            <thead>
+              <tr><th scope="col">자원</th><th scope="col">주로 쓸 곳</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><strong>챕터 주얼</strong></th><td>선택한 챕터의 상점에서 카드나 보상을 교환합니다. Spring Memory와 Winter Memory 주얼은 각각 별도로 봐요.</td></tr>
+              <tr><th scope="row"><strong>마니·강화 아이템</strong></th><td>마니와 강화 아이템은 카드 레벨에, 마니나 선물 아이템은 친밀도에 쓸 수 있어요. 같은 마니를 어디에 쓸지 막막하면 덱의 현재 레벨과 트러스트 발동 조건을 확인하세요.</td></tr>
+              <tr><th scope="row"><strong>해화 티켓 · 스타 티켓</strong></th><td>해화 티켓은 초기 제한 해제와 조건을 채운 뒤 초해화에 쓰고, 스타 티켓은 별을 올립니다. 스타 티켓은 대응 레어도와 카드 조건이 있어요. 어드벤처 보상 SSR 등 적용이 제한된 카드도 있습니다.</td></tr>
+              <tr><th scope="row"><strong>메달 · 물방울(しずく)</strong></th><td>메달 숍과 물방울 숍에서 쓰는 별도 재화예요. 물방울 숍의 하바리움 페어리즈 계열은 나중에 부스트를 교체할 때 후보가 됩니다.</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="guide-section" id="first-deck" aria-labelledby="first-deck-title" tabindex="-1">
+          <h2 id="first-deck-title">상설 카드로 만드는 첫 덱</h2>
+          <p>카드가 거의 없다면 지급 N으로 시작해도 돼요. 첫 목표는 <strong>Memories of O.N.G.E.K.I.</strong>에서 <strong>Make UP Future！(MUF)</strong>를 모으는 겁니다.</p>
+          <div class="deck-picker" aria-labelledby="picker-title">
+            <h3 id="picker-title" tabindex="-1">상대에 맞는 덱 찾기</h3>
+            <p>아래 카드는 모두 <strong>Make UP Future！</strong>예요. 시즌 이름과 번호는 카드가 상점에 열리는 memory 단계입니다. 부스트는 보스가 등장하면 켜져요.</p>
+            <div class="deck-controls" hidden>
+              <fieldset>
+                <legend>상대 속성</legend>
+                <div class="deck-options">
+                  <label class="tone-fire"><input type="radio" name="opponent" value="fire" checked><span>FIRE</span></label>
+                  <label class="tone-leaf"><input type="radio" name="opponent" value="leaf"><span>LEAF</span></label>
+                  <label class="tone-aqua"><input type="radio" name="opponent" value="aqua"><span>AQUA</span></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>내 목표</legend>
+                <div class="deck-options">
+                  <label><input type="radio" name="purpose" value="score" checked><span>배틀 스코어</span></label>
+                  <label><input type="radio" name="purpose" value="od"><span>오버데미지</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="deck-combinations" aria-live="polite">
+              <section class="deck-combination tone-aqua" data-opponent="fire" data-purpose="score" aria-labelledby="combo-fire-score">
+                <h4 id="combo-fire-score"><span class="tone-aqua">AQUA 덱</span> <span class="matchup-against">vs <span class="tone-fire">FIRE</span></span><span class="deck-purpose-label">배틀 스코어</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1080-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>사오토메 아야카</strong><small lang="ja">早乙女 彩華</small>
+                      <span class="slot-route">Spring 2</span>
+                      <span class="slot-skill">상시 어택</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1150-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>시노노메 츠무기</strong><small lang="ja">東雲 つむぎ</small>
+                      <span class="slot-route">Summer 5</span>
+                      <span class="slot-skill">상시 어택</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1130-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>스즈시마 아리스</strong><small lang="ja">珠洲島 有栖</small>
+                      <span class="slot-route">Spring 9</span>
+                      <span class="slot-skill">보스 AQUA 부스트</span>
+                      <small class="deck-alt">대체 <b>아오이</b> · Winter 3</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">아야카와 츠무기는 보스가 나오기 전에도 공격력이 올라가요.</p>
+              </section>
+              <section class="deck-combination tone-aqua" data-opponent="fire" data-purpose="od" aria-labelledby="combo-fire-od">
+                <h4 id="combo-fire-od"><span class="tone-aqua">AQUA 덱</span> <span class="matchup-against">vs <span class="tone-fire">FIRE</span></span><span class="deck-purpose-label">오버데미지</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1100-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>카시와기 사키</strong><small lang="ja">柏木 咲姫</small>
+                      <span class="slot-route">Spring 6</span>
+                      <span class="slot-skill">보스 어택 · 트러스트 스래시</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1040-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>타카세 리오</strong><small lang="ja">高瀬 梨緒</small>
+                      <span class="slot-route">Autumn 6</span>
+                      <span class="slot-skill">보스 어택 · 트러스트 스래시</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1030-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>미스미 아오이</strong><small lang="ja">三角 葵</small>
+                      <span class="slot-route">Winter 3</span>
+                      <span class="slot-skill">보스 AQUA 부스트 · 트러스트 스래시</span>
+                      <small class="deck-alt">대체 <b>아리스</b> · Spring 9</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">세 장 모두 친밀도 100에서 스래시가 열려요.</p>
+              </section>
+              <section class="deck-combination tone-fire" data-opponent="leaf" data-purpose="score" aria-labelledby="combo-leaf-score">
+                <h4 id="combo-leaf-score"><span class="tone-fire">FIRE 덱</span> <span class="matchup-against">vs <span class="tone-leaf">LEAF</span></span><span class="deck-purpose-label">배틀 스코어</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1070-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>사쿠라이 하루나</strong><small lang="ja">桜井 春菜</small>
+                      <span class="slot-route">Spring 3</span>
+                      <span class="slot-skill">상시 어택</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1160-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>카시와기 미아</strong><small lang="ja">柏木 美亜</small>
+                      <span class="slot-route">Summer 3</span>
+                      <span class="slot-skill">상시 어택</span>
+                      <small class="deck-alt">대체 <b>세츠나</b> · Autumn 8</small>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1010-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>호시자키 아카리</strong><small lang="ja">星咲 あかり</small>
+                      <span class="slot-route">Winter 7</span>
+                      <span class="slot-skill">보스 FIRE 부스트</span>
+                      <small class="deck-alt">대체 <b>아카네</b> · Spring 10</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">하루나와 미아의 상시 어택이 곡 전체에 적용돼요.</p>
+              </section>
+              <section class="deck-combination tone-fire" data-opponent="leaf" data-purpose="od" aria-labelledby="combo-leaf-od">
+                <h4 id="combo-leaf-od"><span class="tone-fire">FIRE 덱</span> <span class="matchup-against">vs <span class="tone-leaf">LEAF</span></span><span class="deck-purpose-label">오버데미지</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1050-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>유우키 리쿠</strong><small lang="ja">結城 莉玖</small>
+                      <span class="slot-route">Autumn 3</span>
+                      <span class="slot-skill">보스 어택 · 트러스트 스래시</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1070-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>사쿠라이 하루나</strong><small lang="ja">桜井 春菜</small>
+                      <span class="slot-route">Spring 3</span>
+                      <span class="slot-skill">상시 어택</span>
+                      <small class="deck-alt">대체 <b>미아</b> · Summer 3</small>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1010-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>호시자키 아카리</strong><small lang="ja">星咲 あかり</small>
+                      <span class="slot-route">Winter 7</span>
+                      <span class="slot-skill">보스 FIRE 부스트 · 트러스트 스래시</span>
+                      <small class="deck-alt">대체 <b>아카네</b> · Spring 10</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">FIRE는 범용 덱의 상시 어택 한 장을 가져와 시작해요.</p>
+              </section>
+              <section class="deck-combination tone-leaf" data-opponent="aqua" data-purpose="score" aria-labelledby="combo-aqua-score">
+                <h4 id="combo-aqua-score"><span class="tone-leaf">LEAF 덱</span> <span class="matchup-against">vs <span class="tone-aqua">AQUA</span></span><span class="deck-purpose-label">배틀 스코어</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1140-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>히나타 치나츠</strong><small lang="ja">日向 千夏</small>
+                      <span class="slot-route">Summer 7</span>
+                      <span class="slot-skill">상시 어택</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1090-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>이노하라 코보시</strong><small lang="ja">井之原 小星</small>
+                      <span class="slot-route">Spring 5</span>
+                      <span class="slot-skill">보스 어택</span>
+                      <small class="deck-alt">대체 <b>츠바키</b> · Autumn 4</small>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1110-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>쿠죠 카에데</strong><small lang="ja">九條 楓</small>
+                      <span class="slot-route">Spring 8</span>
+                      <span class="slot-skill">보스 LEAF 부스트</span>
+                      <small class="deck-alt">대체 <b>유즈</b> · Winter 5</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">LEAF 상시 어택은 귀해요. 두 번째 칸은 코보시나 츠바키부터 쓰면 됩니다.</p>
+              </section>
+              <section class="deck-combination tone-leaf" data-opponent="aqua" data-purpose="od" aria-labelledby="combo-aqua-od">
+                <h4 id="combo-aqua-od"><span class="tone-leaf">LEAF 덱</span> <span class="matchup-against">vs <span class="tone-aqua">AQUA</span></span><span class="deck-purpose-label">오버데미지</span></h4>
+                <ul class="deck-slots">
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1090-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>이노하라 코보시</strong><small lang="ja">井之原 小星</small>
+                      <span class="slot-route">Spring 5</span>
+                      <span class="slot-skill">보스 어택 · 트러스트 스래시</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1060-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">ATTACK</span></div>
+                    <div class="deck-slot-info">
+                      <strong>아이하라 츠바키</strong><small lang="ja">藍原 椿</small>
+                      <span class="slot-route">Autumn 4</span>
+                      <span class="slot-skill">보스 어택 · 트러스트 스래시</span>
+                    </div>
+                  </li>
+                  <li class="deck-slot">
+                    <div class="deck-slot-top"><img src="./images/1110-portrait.webp" alt="" width="133" height="165" loading="lazy" decoding="async"><span class="slot-role" lang="en">BOOST</span></div>
+                    <div class="deck-slot-info">
+                      <strong>쿠죠 카에데</strong><small lang="ja">九條 楓</small>
+                      <span class="slot-route">Spring 8</span>
+                      <span class="slot-skill">보스 LEAF 부스트 · 트러스트 스래시</span>
+                      <small class="deck-alt">대체 <b>유즈</b> · Winter 5</small>
+                    </div>
+                  </li>
+                </ul>
+                <p class="deck-recommendation">범용 덱에서 치나츠를 빼고 보스 어택을 한 장 더 넣어요.</p>
+              </section>
+            </div>
+          </div>
+          <p>LEAF 범용 덱에 상시 어택을 더 쓰고 싶다면 메달 숍의 <strong>［Individual on parade!］유즈 또는 코보시</strong>도 비교해 보세요.</p>
+          <h3>어디부터 교환할까</h3>
+          <ol>
+            <li><strong>Spring Memory부터 열어요.</strong> memory를 진행하면 카드가 상점에 추가되고, 주얼을 써서 별도로 교환해야 해요. 첫 300주얼을 모았다면 일찍 열리는 상시 어택 <strong>아야카(Spring 2)</strong>나 <strong>하루나(Spring 3)</strong> 중 현재 주력으로 쓰기 좋은 카드를 받아 필요하면 해화하세요. 해화 티켓이 없다면 Memory 주얼을 제5장 주얼로 바꿔 제5장 상점에서 교환할 수 있어요.</li>
+            <li><strong>Spring에서 목적에 맞는 세 장을 먼저 구성해요.</strong> FIRE 상대를 많이 한다면 아야카에 <strong>사키(Spring 6)</strong>와 <strong>아리스(Spring 9)</strong>를 붙이면 AQUA 어택 두 장과 부스트 한 장이 됩니다. Winter 3의 아오이를 먼저 받았다면 아오이를 끼워도 돼요. 이후 사키를 츠무기로 바꾸면 범용 BS 덱이 되고, 사키는 OD 덱에 남길 수 있어요.</li>
+            <li><strong>같은 챕터를 더 돌 거라면 그곳의 MUF를 우선 ★3까지.</strong> 해당 Memory의 보너스 대상 MUF를 끼우면 완주 시 ★1~2는 한 장당 <strong>+2</strong>, ★3 이상은 <strong>+3</strong> 주얼이 붙습니다. 대상 세 장이면 <strong>+6 → +9</strong>예요. 다른 Memory로 옮겼다면 그곳의 대상 목록을 다시 확인하세요. 보너스를 받으려고 속성을 여러 개 섞었더니 상대 격파가 어려워진다면, 한 자리를 유리 속성 어택으로 돌려놓고 주얼 획득량을 비교해 보세요.</li>
+            <li><strong>Summer에서 상시 어택, Winter에서 이지스까지.</strong> Summer의 미아·츠무기·치나츠는 범용 덱의 앞자리를 채웁니다. Winter의 아오이·유즈·아카리는 각 속성의 보스 부스트 후보이고, 진행을 더 하면 생존용 아카리도 열려요. 보스 구간용 어택이 필요할 때는 Autumn의 리쿠·츠바키·리오를 확인하세요.</li>
+            <li><strong>가장 자주 쓰는 덱부터 ★5, Lv.70, 초해화로.</strong> MUF 교환가는 <strong>300 → 400 → 500 → 750 → 1,000</strong>, ★5까지 <strong>2,950주얼</strong>이에요. ★3까지는 <strong>1,200주얼</strong>입니다. 적용 가능한 SSR 스타 티켓이 있다면 ★4→★5에서 <strong>1,000주얼</strong>짜리 교환을 대신할 수 있어요. 첫 덱의 트러스트 카드에 친밀도 100도 맞추면 상시 어택 보너스나 스래시가 살아납니다.</li>
+          </ol>
+          <p>세 장을 각각 교환한다면 <strong>★3 덱은 챕터 주얼 합계 3,600개, ★5 덱은 8,850개</strong>예요. 카드가 여러 챕터에 걸쳐 있으면 각 상점에서 받는 종류의 주얼로 따로 모읍니다. 주얼 보너스를 먼저 열려면 3,600개 구간을 목표로 잡고, 이미 자주 쓰는 카드에 경험치와 친밀도를 챙기면서 다음 교환을 준비하면 돼요.</p>
+          <p>같은 공격력의 MUF 상시 어택 카드와 보스 어택 카드 중 고민된다면 곡의 보스 등장 시점을 보세요. 기본 스킬 표기 기준 상시 어택은 <strong>+15%</strong>에 트러스트로 <strong>+4%p</strong>, 보스 어택은 등장 뒤 <strong>+22%</strong>에 트러스트로 스래시가 붙습니다. 친밀도 100에서 두 장의 스킬만 단순 비교하면, 전 구간의 노트 피해 중 보스 구간 비중이 약 <strong>86%</strong>를 넘어야 보스 어택의 +22%가 상시 +19%를 앞서요. 곡 전체 BS가 목적이라면 상시 어택을 오래 쓰는 이유입니다. OD를 볼 때는 보스 등장 뒤의 피해와 스래시를 함께 비교해요.</p>
+          <p>오래 플레이하면서 BS를 올리고 싶다면, 부스트는 <strong>하바리움 페어리즈</strong> 또는 <strong>데이드림 페어리즈</strong>, 어택은 <strong>데이드림 엔젤즈</strong>를 다음 교체 후보로 봅니다. 높은 별까지 모은 MUF와 낮은 별의 새 카드는 같은 채보에서 비교해 보세요. 후반이 긴 채보에는 육성한 <strong>★11 N 카드</strong>도 보스 어택 후보가 됩니다. N의 추가 한계돌파는 캐릭터 친밀도를 올려서 열어요.</p>
+        </section>
+
+        <section class="guide-section" id="over-damage" aria-labelledby="over-damage-title" tabindex="-1">
+          <h2 id="over-damage-title">오버데미지를 올리고 싶을 때</h2>
+          <p><strong>보스 어택 2장 + 보스 속성 부스트 1장</strong>을 기본으로, 조건을 충족할 수 있는 <strong>스래시(スラッシュ)</strong> 카드를 우선 보세요. 스래시는 전투 종료 시 추가 피해를 넣어요. 보스 격파를 돕거나 OD를 올릴 수 있고, 스래시 피해 자체의 BS 가산은 <strong>0</strong>입니다. 공격력이 비슷한 두 덱에서 BS와 OD의 우열이 갈릴 수 있는 이유예요.</p>
+          <p>상설 카드 조합은 <a href="#picker-title" data-open-od>덱 찾기에서 오버데미지 편성</a>을 열어 보세요.</p>
+          <p>어드벤처에서 관련 카드를 갖고 있다면 <strong>FIRE는 ［I got a gig tonight!］리쿠와 ［Rule the World!!］아카네</strong>, <strong>LEAF는 ［まっすぐ→→→ストリーム！］치나츠와 ［タテマエと本心の大乱闘］츠바키</strong>가 OD용 교체 후보예요. 앞의 두 장은 기말시험 편 보상에서 나왔고 이후 수학여행 편 숍에 수록됐습니다. 뒤의 두 장은 수학여행 편 맵 보상이에요. 교환하려면 현재 열려 있는 어드벤처와 상점 목록을 확인하세요.</p>
+          <p>주얼을 캘 때는 <strong>OD가 보상 경계를 넘겼는지</strong>도 보세요. 같은 채보에서 OD가 380%에서 420%로 오르면 400% 격파 보상 구간을 한 번 더 밟습니다. 420%에서 470%로 오르는 동안에는 OD 100% 단위의 추가 격파 기회 수가 같아요. 곡마다 상대 Lv와 속성이 다르므로, 평소 안정적으로 칠 수 있는 유리 속성 곡에서 최종 획득 주얼을 비교하면 됩니다.</p>
+        </section>
+
+        <section class="guide-section" id="guard" aria-labelledby="guard-title" tabindex="-1">
+          <h2 id="guard-title">탄막에서 LIFE가 먼저 떨어질 때</h2>
+          <p>Winter Memory를 <strong>memory 9</strong>까지 진행하면 <strong>［O.N.G.E.K.I. bright］호시자키 아카리</strong>가 상점에 열립니다. 같은 챕터, 같은 캐릭터의 <strong>MUF 아카리는 보스 부스트</strong>, <strong>［O.N.G.E.K.I. bright］ 아카리는 이지스 배리어(イージスバリア)</strong>예요. 카드 제목을 확인하고 교환하세요.</p>
+          <p>이지스 배리어는 상대 속성 전반에 <strong>가드 40%</strong>, 강화탄·위험탄에 <strong>추가 가드 25%</strong>를 적용합니다. 초해화하면 추가 가드가 <strong>30%</strong>가 돼요. 처음 한 장을 받아도 가드 효과를 쓸 수 있어요. 여기에 상대 속성과 맞는 가드를 한 장씩 붙여 보고, 완주는 되는데 보스 LIFE가 남는다면 한 자리를 유리 속성 어택으로 바꿔 보세요. 제1장 상점의 SR을 같이 쓴다면 <strong>LEAF 상대에는 ［ハルちゃん印のお弁当］하루나</strong>, <strong>FIRE 상대에는 ［ハルちゃん印のお弁当］아야카</strong>, <strong>AQUA 상대에는 ［波乱！副会長の通告！］카에데</strong>가 각각 해당 속성 가드 30%를 갖고 있어요.</p>
+          <p>가드 효과는 <strong>남은 피해에 곱해서</strong> 적용됩니다. 가드 40%에 해당 피격을 막는 가드 30%를 더하면 <strong>원래 피해 × 0.60 × 0.70 = 원래 피해의 42%</strong>가 들어와요. 가드 카드의 레벨을 올리는 이유는 주로 부족한 <strong>격파 화력</strong>을 보완하기 위해서예요. 탄막 한 곡의 첫 완주를 노린다면, 먼저 맞는 탄을 줄여주는 스킬을 편성해 보세요.</p>
+        </section>
+
+        <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
+          <h2 id="references-title">참고 자료</h2>
+          <ul>
+            <li><a href="https://ongeki.sega.jp/how_to_play/operation.html">세가 공식 플레이 안내 · 덱 선택, 카드 강화, 한계돌파, 친밀도</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/ゲームシステム">전투와 점수 · 속성 보정, 판정 보정, OD, 승리 보상</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/プレイヤー関連#fab704ad">플레이어 기록 · BP와 배틀 랭크 집계</a></li>
+            <li><a href="https://note.com/isana_831/n/n2d0897daa1e9">BP 계산과 STARTLINER 덱 교체 실측</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/STARTLINER">STARTLINER 채보와 상대 정보</a> · <a href="https://wikiwiki.jp/gameongeki/%E6%9C%80%E5%BC%B7%20the%20%E3%82%B5%E3%83%9E%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0%21%21%21%21%21">最強 the サマータイム!!!!! 채보와 상대 정보</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/カードについて">카드 육성 · 해화, 레벨 상한, 스타 티켓 제한</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/スキル一覧">카드별 스킬과 입수처 목록</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/スキル評価">스킬 조건과 속성별 BS·OD·가드 덱</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/これからオンゲキを始める人へ">첫 카드 수급과 육성 순서</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/Memories%20of%20O.N.G.E.K.I.（チャプター）">Memory 공통 규칙과 주얼 보너스</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/Spring%20Memory">Spring Memory 카드 해금표</a> · <a href="https://wikiwiki.jp/gameongeki/Summer%20Memory">Summer Memory 카드 해금표</a> · <a href="https://wikiwiki.jp/gameongeki/Autumn%20Memory">Autumn Memory 카드 해금표</a> · <a href="https://wikiwiki.jp/gameongeki/Winter%20Memory">Winter Memory 카드 해금표</a></li>
+            <li><a href="https://wikiwiki.jp/gameongeki/オンゲキアドベンチャー/期末試験編">어드벤처 기말시험 편 보상</a> · <a href="https://wikiwiki.jp/gameongeki/オンゲキアドベンチャー/修学旅行編">어드벤처 수학여행 편 보상과 숍</a></li>
+            <li><a href="https://note.com/aruruidara/n/n8f0229a7d068">Re:Fresh 초기 카드 편성의 플레이 기록</a></li>
+            <li><a href="https://ongeki.sega.jp/character/">세가 공식 캐릭터 일러스트</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer page-width">
+    <a href="../#chapters">← 챕터 목록</a>
+    <span>자료 확인 · 2026-12-11</span>
+  </footer>
+</body>
+</html>

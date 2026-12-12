@@ -68,43 +68,45 @@ toggle.hidden = false;
 scheduleTopicUpdate();
 
 const calculator = document.querySelector('.bell-calculator');
-const totalBells = calculator.querySelector('#bell-total');
-const missedBells = calculator.querySelector('#bell-missed');
-const bellLoss = calculator.querySelector('#bell-loss');
-const technicalScore = calculator.querySelector('#bell-score');
-const threshold = calculator.querySelector('#bell-threshold');
-const numberFormat = new Intl.NumberFormat('ko-KR');
-const bellBudget = 60000;
-const maximumScore = 1010000;
-const sssPlus = 1007500;
+if (calculator) {
+  const totalBells = calculator.querySelector('#bell-total');
+  const missedBells = calculator.querySelector('#bell-missed');
+  const bellLoss = calculator.querySelector('#bell-loss');
+  const technicalScore = calculator.querySelector('#bell-score');
+  const threshold = calculator.querySelector('#bell-threshold');
+  const numberFormat = new Intl.NumberFormat('ko-KR');
+  const bellBudget = 60000;
+  const maximumScore = 1010000;
+  const sssPlus = 1007500;
 
-function updateBellScore() {
-  const validTotal = totalBells.validity.valid;
-  missedBells.max = validTotal ? totalBells.value : '';
-  const validMissed = missedBells.validity.valid;
-  totalBells.setAttribute('aria-invalid', String(!validTotal));
-  missedBells.setAttribute('aria-invalid', String(!validMissed));
+  function updateBellScore() {
+    const validTotal = totalBells.validity.valid;
+    missedBells.max = validTotal ? totalBells.value : '';
+    const validMissed = missedBells.validity.valid;
+    totalBells.setAttribute('aria-invalid', String(!validTotal));
+    missedBells.setAttribute('aria-invalid', String(!validMissed));
 
-  if (!validTotal || !validMissed) {
-    bellLoss.textContent = '—';
-    technicalScore.textContent = '—';
-    threshold.dataset.reached = 'false';
-    threshold.textContent = validTotal
-      ? '놓친 벨은 0개 이상, 전체 벨 이하로 입력하세요.'
-      : '전체 벨은 1~9,999개의 정수로 입력하세요.';
-    return;
+    if (!validTotal || !validMissed) {
+      bellLoss.textContent = '—';
+      technicalScore.textContent = '—';
+      threshold.dataset.reached = 'false';
+      threshold.textContent = validTotal
+        ? '놓친 벨은 0개 이상, 전체 벨 이하로 입력하세요.'
+        : '전체 벨은 1~9,999개의 정수로 입력하세요.';
+      return;
+    }
+
+    const loss = Math.round(bellBudget * missedBells.valueAsNumber / totalBells.valueAsNumber);
+    const score = maximumScore - loss;
+    bellLoss.textContent = numberFormat.format(loss) + '점';
+    technicalScore.textContent = numberFormat.format(score) + '점';
+    threshold.dataset.reached = String(score >= sssPlus);
+    threshold.textContent = score >= sssPlus
+      ? 'SSS+ 기준 충족'
+      : 'SSS+까지 ' + numberFormat.format(sssPlus - score) + '점 부족';
   }
 
-  const loss = Math.round(bellBudget * missedBells.valueAsNumber / totalBells.valueAsNumber);
-  const score = maximumScore - loss;
-  bellLoss.textContent = numberFormat.format(loss) + '점';
-  technicalScore.textContent = numberFormat.format(score) + '점';
-  threshold.dataset.reached = String(score >= sssPlus);
-  threshold.textContent = score >= sssPlus
-    ? 'SSS+ 기준 충족'
-    : 'SSS+까지 ' + numberFormat.format(sssPlus - score) + '점 부족';
+  calculator.addEventListener('input', updateBellScore);
+  updateBellScore();
+  calculator.hidden = false;
 }
-
-calculator.addEventListener('input', updateBellScore);
-updateBellScore();
-calculator.hidden = false;
