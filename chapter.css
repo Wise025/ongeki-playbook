@@ -37,7 +37,7 @@
   gap: 10px;
 }
 .tool-fields label { display: grid; gap: 6px; color: var(--muted); font-size: .85rem; font-weight: 730; }
-.tool-fields input {
+.tool-fields :is(input, select) {
   min-width: 0;
   width: 100%;
   min-height: 44px;
@@ -48,7 +48,7 @@
   color: var(--text);
   font: 720 1rem var(--mono);
 }
-.tool-fields input:focus-visible,
+.tool-fields :is(input, select):focus-visible,
 .hand-options label:focus-within {
   outline: 2px solid var(--chapter-color);
   outline-offset: 2px;
@@ -119,4 +119,25 @@
 @media (max-width: 480px) {
   .chapter-page .guide-section :is(ul, ol) { font-size: .94rem; }
   .hand-route { grid-template-columns: minmax(0, 1fr); }
+}
+
+.chapter-tool .tool-output strong { overflow-wrap: anywhere; line-height: 1.5; }
+
+.chapter-page .guide-section h3:not(.chapter-tool h3) {
+  margin-block: 1.7em .6em;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+.chapter-page .guide-section h2 + h3 { margin-block-start: .5em; }
+.chapter-page .guide-table { font-variant-numeric: tabular-nums; }
+.chapter-page #points .guide-table:has(th:nth-child(6)) :is(td, th) {
+  padding-inline: 3px;
+  text-align: center;
+}
+@media (max-width: 520px) {
+  .chapter-page .guide-table:has(th:nth-child(4)) :is(td, th) { padding-inline: 4px; font-size: .8rem; }
+  .chapter-page .guide-table:has(th:nth-child(4)) thead th:first-child { width: 24%; }
+  .chapter-page #points .guide-table:has(th:nth-child(6)) thead th:first-child { width: 20%; }
+  .chapter-page #read .guide-table thead th:first-child { width: 12%; }
+  .chapter-page #ts .guide-table thead th:first-child { width: 28%; }
 }

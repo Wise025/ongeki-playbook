@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="../hub.css?v=5">
   <link rel="stylesheet" href="../system-guide/guide.css?v=3">
   <link rel="stylesheet" href="../theme.css">
-  <link rel="stylesheet" href="../chapter.css">
+  <link rel="stylesheet" href="../chapter.css?v=2">
   <script defer src="../system-guide/guide.js?v=2"></script>
-  <script type="module" src="../chapter.js"></script>
+  <script type="module" src="../chapter.js?v=2"></script>
   <title>탄막곡과 회피 공략 · 온게키 플레이북</title>
 </head>
 <body class="guide-page chapter-page" data-accent="red">
@@ -46,6 +46,7 @@
           <li><a href="#hitbox">탄과 피격</a></li>
           <li><a href="#routes">회피 동선</a></li>
           <li><a href="#songs">탄막곡 목록</a></li>
+          <li><a href="#cases">곡별 구간 공략</a></li>
           <li><a href="#guard-deck">가드 편성</a></li>
           <li><a href="#references">참고 자료</a></li>
         </ol>
@@ -64,26 +65,32 @@
           </tr>
           </thead>
           <tbody><tr>
-          <th scope="row"><strong>일반탄</strong></th>
+          <td><strong>일반탄</strong></td>
           <td>18%p</td>
           <td>점이 지나갈 통로를 하나 고르고, 통로 안에서는 작은 움직임으로 유지해요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>강화탄</strong></th>
+          <td><strong>강화탄</strong></td>
           <td>36%p</td>
           <td>보라색 탄. 다음 착탄 위치가 지금 자리와 겹치는지 먼저 봅니다.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>위험탄</strong></th>
+          <td><strong>위험탄</strong></td>
           <td>54%p</td>
           <td>주황색 탄. 처음 완주할 때는 벨 하나를 놓치더라도 안전한 쪽을 선택할 수 있어요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>레이저</strong></th>
+          <td><strong>레이저</strong></td>
           <td>36%p</td>
           <td>켜진 범위 전체에 피해 판정이 있습니다. 강화탄만 막는 효과는 레이저에 적용되지 않아요.</td>
           </tr>
           </tbody></table>
+          <h3>노란 선이 둘로 보이는 이유</h3>
+          <p>캐릭터 좌표 표시를 켜면 진한 노란 선은 레버 위치, 옅은 노란 선은 실제 캐릭터 중심을 가리킵니다. 평소에는 겹쳐 있다가 검은 벽에 가로막히면 갈라져요. 레버를 끝까지 밀어 놨는데 탄에 맞았다면 <strong>옅은 선이 판정선의 어느 점에 있었는지</strong> 확인하세요. 캐릭터가 벽에 막혀 있어도 레버를 움직여 FLICK을 칠 수 있기 때문에, FLICK 성공만으로 이동에 성공했는지는 알 수 없어요.</p>
+          <p>탄은 바깥쪽 빛까지 전부 닿는 게 아니라 색이 짙은 중심부가 판정선에 닿는 순간을 봅니다. 레이저는 노란 그물로 예고되고, 켜진 뒤 더 굵어지거나 이동하는 경우도 있어요. 예고선 바로 바깥에 멈췄는데도 맞는다면 다음에는 예고선과의 간격을 조금 더 벌려 보세요.</p>
+          <h3>위험탄 하나와 벨 한 개를 비교하면</h3>
+          <p>피격 한 번은 종류와 관계없이 TS 10점, P 2점 손실입니다. 반면 벨은 한 개당 TS <strong>60,000 ÷ 총 벨 수</strong>, P 2점이 빠져요. LIFE는 벨 하나마다 <strong>100 ÷ 총 벨 수</strong>만큼 회복하되 최대 20%p까지입니다. 만피일 때 지나간 벨로는 뒤에서 받을 피해를 미리 상쇄할 수 없어요.</p>
+          <p>예를 들어 벨 100개인 곡에서 벨 하나를 버리면 TS 600점이 빠져요. 벨을 먹고 일반탄 하나에 맞으면 TS 손실은 10점으로 작지만 가드가 없을 때 LIFE 18%p를 잃습니다. <strong>남은 LIFE가 10%라면</strong> 그 벨로 1%p를 회복해도 살아남을 수 없어요. 반면 체력이 충분하고 트플플이 목표라면 벨 하나의 손실이 더 클 수 있습니다. 두 선택 모두 AB+는 놓치고, 피격 쪽은 노데미지 조건도 잃어요.</p>
         </section>
 
         <section class="guide-section" id="routes" aria-labelledby="routes-title" tabindex="-1">
@@ -106,38 +113,52 @@
           </tr>
           </thead>
           <tbody><tr>
-          <th scope="row"><strong>おねがいダーリン · MASTER 12</strong></th>
+          <td><strong>おねがいダーリン · MASTER 12</strong></td>
           <td>대사 구간의 탄 사이에 벨이 섞여요. 한 판은 생존 동선, 다음 판은 그 동선에서 회수할 수 있는 벨을 봅니다.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>しゅわスパ大作戦☆ · MASTER 13</strong></th>
+          <td><strong>しゅわスパ大作戦☆ · MASTER 13</strong></td>
           <td>탄막 부분에서 탄의 빈 줄을 먼저 읽는 연습에 좋아요. 노트와 탄이 같이 올 때 좌표선은 유지하면서 버튼 입력을 준비해 보세요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>YO-KAI Disco · LUNATIC 13+</strong></th>
+          <td><strong>YO-KAI Disco · LUNATIC 13+</strong></td>
           <td>뒤쪽에 탄막이 본격적으로 나옵니다. 벨을 따라 이동할 때 잘 맞는 곳부터 찾아요. 같은 곡의 일반 MASTER도 13+라서 흰 난이도인지 확인하세요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>Sakura Fubuki · LUNATIC 13+</strong></th>
+          <td><strong>Sakura Fubuki · LUNATIC 13+</strong></td>
           <td>채보가 멈춘 뒤 탄막이 들어와요. 멈추기 전 위치와 탄이 다시 지나가는 방향을 기억합니다.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>ナイト・オブ・ナイツ · LUNATIC 13+</strong></th>
-          <td>조밀한 일반탄과 마지막 레이저. 작은 이동으로 살아남는 구간과 미리 크게 비워야 하는 구간을 구분해 보세요.</td>
+          <td><strong>ナイト・オブ・ナイツ · LUNATIC 13+</strong></td>
+          <td>일반탄과 정지 구간이 이어져요. 후반에는 키 입력으로 시선을 되돌립니다.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>最終鬼畜全部声 · LUNATIC 14</strong></th>
+          <td><strong>最終鬼畜全部声 · LUNATIC 14</strong></td>
           <td>중반 연속 레이저가 관건. 발사 전에 다음 위치를 고르고, 레이저가 꺼진 뒤 이동할 타이밍을 잡아요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>MEGALOVANIA · LUNATIC 14+</strong></th>
+          <td><strong>MEGALOVANIA · LUNATIC 14+</strong></td>
           <td>원작 전투를 반영한 골격과 위험탄 패턴이 있어요. 어려운 부분은 벨보다 이동 통로를 먼저 기억해 보세요.</td>
           </tr>
           <tr>
-          <th scope="row"><strong>怨撃 · LUNATIC 15 / 怨撃・真 · LUNATIC 0</strong></th>
+          <td><strong>怨撃 · LUNATIC 15 / 怨撃・真 · LUNATIC 0</strong></td>
           <td>무인은 노트 처리와 회피가 겹쳐요. 真은 길게 HOLD하며 탄막을 상대하는 형태입니다. 여기서 0은 회피 난이도의 척도로 보기 어려워요.</td>
           </tr>
           </tbody></table>
+        </section>
+
+        <section class="guide-section" id="cases" aria-labelledby="cases-title" tabindex="-1">
+          <h2 id="cases-title">같은 정지 구간에서도 움직여야 할 때가 달라요</h2>
+          <h3>ナイト・オブ・ナイツ LUNATIC 13+ · 기다리는 쪽</h3>
+          <p>중반에 화면이 멈추면 필드가 갈라진 자리로 벨이 연달아 보입니다. 여기서 벨의 진행 방향을 예상하고 레버를 먼저 보내기보다 <strong>스크롤이 다시 움직이는 순간까지 기다려 보세요.</strong> 후반에는 한 손 세 버튼의 16비트와 두 색으로 치는 16비트 5연타가 남아 있어요. 탄만 보다가 손이 버튼으로 늦게 돌아오기 쉽습니다.</p>
+          <p>이 채보는 526노트와 벨 66개예요. 일반 BREAK 하나에 약 181점, 벨 하나에 약 909점입니다. 다른 손실이 없을 때 트플플에 허용되는 일반 BREAK는 13개, 벨 하나를 놓치면 8개로 줄어요. 완주가 안정됐는데 점수가 낮다면 마지막 연타에서 HIT가 몇 개 나오는지 보세요.</p>
+          <h3>YO-KAI Disco LUNATIC 13+ · 계속 비켜 주는 쪽</h3>
+          <p>여기서는 정지 구간에도 캐릭터 위치를 노리는 탄이 이어집니다. 앞 곡처럼 한자리에 멈춰 있으면 같은 자리에 다음 탄이 들어와요. 한 번에 필드 끝까지 밀면 다음 탄을 유도할 공간이 없으니 조금씩 한 방향으로 비켜 줍니다. 고정탄 사이를 건넌 뒤에도 계속 맞는다면 <strong>건너기 직전에 유도탄을 어디로 끌고 왔는지</strong>부터 바꿔 보세요. MASTER와 같은 13+지만 이 사례는 흰색 LUNATIC입니다.</p>
+          <h3>最終鬼畜全部声 LUNATIC 14 · 돌아올 공간 남기기</h3>
+          <p>초반 HOLD 중에는 녹색을 따라가며 빈 길을 읽어요. 후반 위험탄과 레이저가 겹치는 부분은 왼쪽 가까이에서 오른쪽까지 레이저를 피하고 곧바로 왼쪽으로 돌아와 유도탄을 빼는 동선이 알려져 있습니다. 오른쪽 끝에 도착하는 순간보다 <strong>되돌아가는 시점</strong>을 기억하세요. 너무 멀리 밀면 돌아올 때 다음 탄에 따라잡힐 수 있어요.</p>
+          <h3>MEGALOVANIA · 난이도에 따라 준비가 다른 곡</h3>
+          <p><strong>MASTER</strong>의 첫 위험 구간은 곡이 시작되기도 전입니다. 메트로놈이 세 박 만에 끊기고 위험탄이 섞여 들어오므로 시작 전부터 레버를 한쪽 끝으로 옮겨 두세요.</p>
+          <p><strong>LUNATIC 14+</strong>에서는 날아오는 탄을 보고 나서 반응하기 어려운 부분에 뼈 모양의 레인이 먼저 보입니다. 흰 뼈는 뼈 위로 탄이 지나가고 파란 뼈는 바깥으로 지나가요. <strong>흰 뼈는 밖, 파란 뼈는 안</strong>으로 읽으면 됩니다. 상대가 아오냥이라 이지스 아카리와 AQUA 가드 두 장을 먼저 시험하기 좋아요. 보스 등장 이후에는 피해를 주는 탄이 끝나서 전반 가드도 후보입니다. 마지막 빨강 TAP과 왼쪽 FLICK까지 처리해야 연주가 끝나요.</p>
         </section>
 
         <section class="guide-section" id="guard-deck" aria-labelledby="guard-deck-title" tabindex="-1">
@@ -152,22 +173,60 @@
           </tr>
           </thead>
           <tbody><tr>
-          <th scope="row"><strong>FIRE</strong></th>
+          <td><strong>FIRE</strong></td>
           <td>［ハルちゃん印のお弁当］사오토메 아야카</td>
           <td>이지스 아카리 + FIRE 가드 + 추가 가드 또는 AQUA 어택</td>
           </tr>
           <tr>
-          <th scope="row"><strong>LEAF</strong></th>
+          <td><strong>LEAF</strong></td>
           <td>［ハルちゃん印のお弁当］사쿠라이 하루나</td>
           <td>이지스 아카리 + LEAF 가드 + 추가 가드 또는 FIRE 어택</td>
           </tr>
           <tr>
-          <th scope="row"><strong>AQUA</strong></th>
+          <td><strong>AQUA</strong></td>
           <td>［波乱！副会長の通告！］쿠죠 카에데</td>
           <td>이지스 아카리 + AQUA 가드 + 추가 가드 또는 LEAF 어택</td>
           </tr>
           </tbody></table>
-          <p>가드 40%와 해당 속성 가드 30%가 둘 다 적용되면 피해는 **원래의 0.60 × 0.70 = 42%**로 줄어요. 기본 18%p 일반탄이라면 <strong>7.56%p</strong>예요. 위험탄은 가드가 있어도 한 번에 더 많이 잃으므로 동선부터 고쳐 보세요. 반대로 충분히 완주하는데 상대를 못 잡으면 가드 한 장을 유리 속성 어택으로 바꾸거나 카드 레벨을 올려보면 됩니다.</p>
+          <p>가드 40%와 해당 속성 가드 30%가 둘 다 적용되면 피해는 <strong>원래의 0.60 × 0.70 = 42%</strong>로 줄어요. 기본 18%p 일반탄이라면 <strong>7.56%p</strong>예요. 위험탄은 가드가 있어도 한 번에 더 많이 잃으므로 동선부터 고쳐 보세요. 반대로 충분히 완주하는데 상대를 못 잡으면 가드 한 장을 유리 속성 어택으로 바꾸거나 카드 레벨을 올려보면 됩니다.</p>
+          <h3>가드 한 장을 더 넣을지 계산해 보기</h3>
+          <p>아래는 초해화 전 이지스와 상대에게 맞는 30% 가드가 처음부터 끝까지 적용된다고 가정한 LIFE 손실입니다. 게임 내 반올림 전의 계산값을 소수 둘째 자리까지 적었어요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">피격</th>
+          <th scope="col">이지스만</th>
+          <th scope="col">+ 속성 가드 1장</th>
+          <th scope="col">+ 속성 가드 2장</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>일반탄</td>
+          <td>10.80</td>
+          <td>7.56</td>
+          <td>5.29</td>
+          </tr>
+          <tr>
+          <td>강화탄</td>
+          <td>16.20</td>
+          <td>11.34</td>
+          <td>7.94</td>
+          </tr>
+          <tr>
+          <td>위험탄</td>
+          <td>24.30</td>
+          <td>17.01</td>
+          <td>11.91</td>
+          </tr>
+          <tr>
+          <td>레이저</td>
+          <td>21.60</td>
+          <td>15.12</td>
+          <td>10.58</td>
+          </tr>
+          </tbody></table>
+          <p>강화탄과 레이저는 원래 같은 36%p지만 이지스의 추가 25% 경감은 강화탄에만 붙어요. 레이저에 반복해서 맞는다면 강화탄 전용 배리어를 더 넣어도 해결되지 않습니다. 반대로 보스 등장 전에는 안정적인데 후반에만 무너진다면 <strong>전반에만 발동하는 퍼스트 가드</strong>가 꺼진 건 아닌지 보세요.</p>
+          <p>예를 들어 회복할 벨이 없는 구간에 LIFE 40%로 들어가 위험탄을 시간차로 세 번 맞는다고 합시다. 이지스와 속성 가드 한 장이면 51.03%p가 빠져 완주하지 못해요. 두 장이면 약 35.72%p를 잃고 4% 남짓 남습니다. 피격 직후 잠시 무적이므로 실제로는 화면의 탄 개수 대신 <strong>DAMAGE가 몇 번 증가했는지</strong>를 세야 합니다.</p>
           <p>강화 절차와 공격 카드 후보는 <a href="../card-deck/#upgrades">카드와 덱 구성</a>에서 볼 수 있어요.</p>
         </section>
 
@@ -179,6 +238,11 @@
           <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&no=8722">탄막곡의 완주와 가드 운용 사례</a></li>
           <li><a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83">怨撃 채보</a> · <a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83%E3%83%BB%E7%9C%9F">怨撃・真 채보</a> · <a href="https://ongeki.sega.jp/music/">세가 수록곡 목록</a></li>
           <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B9%E3%82%AD%E3%83%AB%E8%A9%95%E4%BE%A1">가드 덱과 이지스 배리어</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%83%8A%E3%82%A4%E3%83%88%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%8A%E3%82%A4%E3%83%84">ナイト・オブ・ナイツ 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/YO-KAI%20Disco">YO-KAI Disco 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E6%9C%80%E7%B5%82%E9%AC%BC%E7%95%9C%E5%85%A8%E9%83%A8%E5%A3%B0">最終鬼畜全部声 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/MEGALOVANIA">MEGALOVANIA 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Sakura%20Fubuki">Sakura Fubuki 채보와 플레이 사례</a></li>
           </ul>
         </section>
       </article>

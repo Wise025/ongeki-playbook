@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="../hub.css?v=5">
   <link rel="stylesheet" href="../system-guide/guide.css?v=3">
   <link rel="stylesheet" href="../theme.css">
-  <link rel="stylesheet" href="../chapter.css">
+  <link rel="stylesheet" href="../chapter.css?v=2">
   <script defer src="../system-guide/guide.js?v=2"></script>
-  <script type="module" src="../chapter.js"></script>
+  <script type="module" src="../chapter.js?v=2"></script>
   <title>온게키 채보와 손배치 · 온게키 플레이북</title>
 </head>
 <body class="guide-page chapter-page" data-accent="aqua">
@@ -44,9 +44,11 @@
         </button>
         <ol id="toc-links">
           <li><a href="#color">같은 색 TAP</a></li>
+          <li><a href="#read">6레인 읽기</a></li>
           <li><a href="#walls">벽과 컬러</a></li>
           <li><a href="#holds">홀드 인계</a></li>
           <li><a href="#grouping">빅장</a></li>
+          <li><a href="#practice">연습 순서</a></li>
           <li><a href="#references">참고 자료</a></li>
         </ol>
       </nav>
@@ -76,6 +78,48 @@
           <p><strong>같은 색 두 노트가 동시에 오면</strong> 그 박에는 양쪽 같은 색을 누르세요. 예시처럼 한쪽으로 선택할 수 있는 건 그 색이 한 노트만 필요한 경우예요. 색이 바뀌는 구간은 <strong>색을 담당하는 손</strong>만 보지 말고 다음 SIDE와 레버 위치까지 같이 봅니다.</p>
         </section>
 
+        <section class="guide-section" id="read" aria-labelledby="read-title" tabindex="-1">
+          <h2 id="read-title">6레인처럼 보이면 정말 여섯 손가락이 필요할까</h2>
+          <p>DJMAX나 비마니에서 6키를 쳤다면 눈에 보이는 왼쪽 세 줄을 왼손에, 오른쪽 세 줄을 오른손에 붙여 읽기가 편할 거예요. 양손이 계속 버튼 위에 있는 구간에서는 좋은 출발점입니다. 그런데 오른손이 레버에 붙어야 할 때는 <strong>그 순간 한 색이 몇 번 필요한가</strong>를 먼저 세 보세요.</p>
+          <p>다음은 같은 4칸을 두 방법으로 읽는 연습입니다. 한 칸은 8분음표 하나, 괄호는 동시치기예요. 실제 수록곡에서 따온 배열은 아닙니다.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">박</th>
+          <th scope="col">화면에 보이는 위치</th>
+          <th scope="col">보이는 쪽으로 치기</th>
+          <th scope="col">오른손을 레버에 남기기</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>1</td>
+          <td>왼쪽 빨강</td>
+          <td>왼손 빨강</td>
+          <td>왼손 빨강</td>
+          </tr>
+          <tr>
+          <td>&amp;</td>
+          <td>오른쪽 녹색</td>
+          <td>오른손 녹색</td>
+          <td>왼손 녹색</td>
+          </tr>
+          <tr>
+          <td>2</td>
+          <td>왼쪽 파랑 + 오른쪽 빨강</td>
+          <td>왼손 파랑 + 오른손 빨강</td>
+          <td>왼손 (파랑 + 빨강)</td>
+          </tr>
+          <tr>
+          <td>&amp;</td>
+          <td>오른쪽 녹색</td>
+          <td>오른손 녹색</td>
+          <td>왼손 녹색</td>
+          </tr>
+          </tbody></table>
+          <p>마지막 칸에 오른쪽 FLICK까지 넣으면 두 번째 방법의 장점이 생겨요. 오른손은 처음부터 레버를 잡고 있으니 마지막 녹색을 치면서 움직일 수 있습니다. 반대로 2박을 <strong>왼쪽 빨강 + 오른쪽 빨강</strong>으로 바꾸면 한쪽 세 버튼을 전부 눌러도 빨강은 하나뿐이에요. 이때는 2박까지 양손으로 치고 마지막 녹색만 왼손으로 넘겨야 합니다.</p>
+          <p>같은 색이 연속으로 보일 때도 세로 간격을 보세요. 빨강 두 개가 <strong>동시</strong>면 양쪽 빨강을 함께, <strong>연타</strong>면 왼쪽 빨강 → 오른쪽 빨강으로 번갈아 칠 수 있어요. 연타를 한 손으로 처리하던 구간 뒤에 같은 쪽 벽이 나온다면 마지막 타격을 반대 손으로 끝내 보세요.</p>
+        </section>
+
         <section class="guide-section" id="walls" aria-labelledby="walls-title" tabindex="-1">
           <h2 id="walls-title">벽과 컬러 노트가 겹칠 때</h2>
           <p>동시에 오는 벽과 컬러는 <strong>벽에 가까운 손을 SIDE에, 남은 손을 컬러에</strong> 배정하는 것부터 시험해 보세요. 색 노트가 화면 오른쪽에 보이더라도 유효 필드 안에서는 왼손의 같은 색 버튼으로 처리할 수 있어요. 시각적으로 같은 방향에 놓인 입력을 굳이 한쪽 손에 몰아줄 필요가 줄어듭니다.</p>
@@ -86,6 +130,10 @@
           <li><strong>남은 컬러와 레버</strong>를 배정합니다. FLICK 뒤에 연속 벨이 있으면 레버를 다시 잡을 순간까지 생각해요.</li>
           </ol>
           <p><strong>Flower MASTER 12</strong>는 컬러 HOLD와 양쪽 SIDE, FLICK이 이어지는 구간을 천천히 읽어 보기 좋아요. 다음 벽이 정해졌는데 담당 손이 HOLD를 잡고 있다면 어느 시점에 다른 손을 끼울 수 있는지 먼저 살펴보세요.</p>
+          <h3>벽이 박자를 잡아 주는 곡과 뒷박을 치는 곡</h3>
+          <p><strong>See The Light EXPERT 12</strong> 후렴에서는 SIDE가 4분음표를 짚어 줍니다. 벽을 치는 손으로 박을 세고 반대쪽 TAP이 그 박과 겹치는지, 사이에 들어오는지 들어 보세요. 벽을 칠 때마다 컬러 쪽도 같이 눌러 버린다면 두 손이 정확히 어느 박에서만 만나야 하는지부터 찾습니다.</p>
+          <p><strong>Showguts MASTER 14</strong>는 이 습관이 오히려 걸림돌이 되는 곡이에요. HOLD와 TAP이 얽힌 중에 벽이 뒷박에 들어갑니다. &#39;하나 앤 둘 앤&#39;에서 앤에만 벽을 치며 정박을 마음속에 남겨 두세요. 첫 벽부터 반 박씩 밀렸다면 배속을 바꾸기 전에 어느 손을 박자의 기준으로 삼았는지 돌아보세요.</p>
+          <p><strong>Flower MASTER 12</strong> 후렴은 또 다릅니다. 세 색 HOLD를 잡은 채 양쪽 벽과 FLICK을 따라가야 해요. 한 손으로 세 색을 계속 누르고 빈손을 반대편 벽까지 보내는 처리도 가능합니다. 이때 몸을 뻗는 순간 HOLD의 바깥쪽 색이 들리면 벽은 맞혔는데 콤보가 끊겨요. 벽의 판정과 HOLD가 새는 순간을 나눠 보세요.</p>
         </section>
 
         <section class="guide-section" id="holds" aria-labelledby="holds-title" tabindex="-1">
@@ -99,24 +147,71 @@
           </tr>
           </thead>
           <tbody><tr>
-          <th scope="row">한 손이 녹색 HOLD를 유지하는 동안 반대쪽 녹색을 눌러 이어갈 수 있다</th>
+          <td>한 손이 녹색 HOLD를 유지하는 동안 반대쪽 녹색을 눌러 이어갈 수 있다</td>
           <td><strong>새 손으로 같은 색을 먼저 누르고</strong>, 유지가 인계된 다음 기존 손을 떼요. 먼저 손을 떼면 유지 판정이 빠질 수 있어요.</td>
           <td><strong>彗星ハネムーン MASTER 12+</strong></td>
           </tr>
           <tr>
-          <th scope="row">같은 색 두 HOLD가 함께 시작한다</th>
+          <td>같은 색 두 HOLD가 함께 시작한다</td>
           <td>시작은 양쪽 같은 색으로 잡습니다. 해당 배치의 HOLD 몸통은 한쪽을 남겨 유지할 수 있어요. 빠진 손으로 SIDE 등을 치세요.</td>
           <td><strong>Stargazing Dreamer MASTER 14</strong></td>
           </tr>
           </tbody></table>
-          <p><strong>彗星ハネムーン</strong>은 중반에 녹색 HOLD를 한 손으로 잡고, 반대 손을 넣은 뒤, 처음 손으로 이어지는 입력을 치는 사례가 있어요. 한손만 떼는 순간에 반대손이 확실히 눌려 있는지 확인하세요. <strong>Stargazing Dreamer</strong>는 초반의 양손 HOLD 뒤 SIDE가 보여요. 해당 부분만 볼 때는 양손으로 잡는 시작, 한 손을 떼는 순간, 벽을 누르는 순간을 각각 나눠 보면 됩니다.</p>
+          <p><strong>彗星ハネムーン</strong>은 중반에 녹색 HOLD를 한 손으로 잡고, 반대 손을 넣은 뒤, 처음 손으로 이어지는 입력을 치는 사례가 있어요. 한 손만 떼는 순간에 반대 손이 확실히 눌려 있는지 확인하세요. <strong>Stargazing Dreamer</strong>는 초반의 양손 HOLD 뒤 SIDE가 보여요. 해당 부분만 볼 때는 양손으로 잡는 시작, 한 손을 떼는 순간, 벽을 누르는 순간을 각각 나눠 보면 됩니다.</p>
+          <h3>왼손이 녹색을 누르고 있는데 왼쪽 벽이 온다면</h3>
+          <p>네 순간으로 나눠 연습해 보세요. 연습의 목표는 두 손이 같은 버튼 색을 누르는 <strong>짧은 겹침</strong>을 만드는 거예요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">순간</th>
+          <th scope="col">왼손</th>
+          <th scope="col">오른손</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>HOLD 시작</td>
+          <td>녹색을 눌러 시작 판정을 받아요.</td>
+          <td>직전 TAP을 마칩니다.</td>
+          </tr>
+          <tr>
+          <td>인계</td>
+          <td>계속 누릅니다.</td>
+          <td>오른쪽 녹색을 눌러요.</td>
+          </tr>
+          <tr>
+          <td>벽 직전</td>
+          <td>녹색을 떼고 왼쪽 벽으로 갑니다.</td>
+          <td>계속 누릅니다.</td>
+          </tr>
+          <tr>
+          <td>벽과 HOLD 끝</td>
+          <td>벽을 칩니다.</td>
+          <td>꼬리가 지나갈 때까지 유지해요.</td>
+          </tr>
+          </tbody></table>
+          <p>HOLD 몸통은 판정 사이에 얼마나 오래 누르고 있었는지도 봅니다. 인계할 때 짧은 틈이 생기면 콤보가 살아도 PLATINUM을 놓칠 수 있어요. 반대로 이미 시작을 틀렸다면 몸통을 다시 눌러 남은 판정을 살리세요. 끝에서 손을 떼는 타이밍은 따로 채점하지 않으니, 이어지는 같은 색 TAP을 새로 누를 수 있을 때까지만 여유를 두면 됩니다.</p>
+          <p><strong>Transcend Lights MASTER 12</strong>에서는 후렴에 한쪽 HOLD와 반대쪽 TAP이 이어집니다. 끝부분의 두 줄 HOLD는 한 손을 빨강+녹색, 반대 손을 파랑+녹색으로 잡고 번갈아 누르는 방법이 있어요. 두 묶음이 녹색을 공유한다는 사실을 이용하는 거죠. 이 처리가 안정되면 <strong>Over Voltage MASTER 12+</strong>에서 손가락 일부가 HOLD로 묶여 있는 동안 나머지 손가락으로 TAP의 간격을 유지해 보세요.</p>
         </section>
 
         <section class="guide-section" id="grouping" aria-labelledby="grouping-title" tabindex="-1">
           <h2 id="grouping-title">빅장을 쓸 때 남겨야 할 입력</h2>
-          <p>온게키에서 빅장을 쓴다는 말은 보통 손을 넓게 펴 여러 컬러 버튼을 한꺼번에 누르는 처리를 뜻해요. 같은 박의 <strong>빨강+초록+파랑</strong>처럼 동시에 요구되는 입력은 한 번에 묶기 편합니다. 한 손의 세 색으로 덩어리를 처리해 다른 손을 벽이나 레버에 남겨둘 수도 있어요. 양손에 같은 색이 동시에 필요한 6버튼 동시라면 양쪽 입력이 필요합니다.</p>
+          <p>손을 넓게 펴 한쪽의 세 색을 한꺼번에 누르는 처리를 흔히 빅장이라고 불러요. 같은 박의 <strong>빨강+초록+파랑</strong>처럼 동시에 요구되는 입력은 한 번에 묶기 편합니다. 한 손의 세 색으로 덩어리를 처리해 다른 손을 벽이나 레버에 남겨둘 수도 있어요. 양손에 같은 색이 동시에 필요한 6버튼 동시라면 양쪽 입력이 필요합니다.</p>
           <p><strong>다음 박에 같은 색이 다시 나오는지</strong>도 보세요. 한 판을 빅장으로 밀다가 뒤의 반복 TAP이나 HOLD 시작에 쓸 손가락이 남지 않으면, 그 부분부터 손가락을 나눠 쓰는 편이 안정적입니다. 실제 채보에선 먼저 정박 전색 동시만 골라 묶고, 바깥쪽 SIDE나 레버가 겹치는 구간까지 천천히 늘려보세요.</p>
+          <h3>전색 동시가 없어도 빅장을 쓰는 이유</h3>
+          <p>가령 서로 다른 박에 <strong>빨강 → 녹색 → 파랑 → 녹색</strong>이 떨어지고 다른 입력이 전혀 없다면 박마다 세 색을 한 번씩 함께 눌러도 각 타격에 필요한 색이 들어 있어요. 네 번의 타격을 한 번으로 줄이는 기술은 아닙니다. <strong>어느 색을 누를지 고르는 부담을 덜고 리듬에 집중</strong>하는 방법이에요.</p>
+          <p>문제는 다음 노트가 가까울 때예요. 이번 빨강에 같이 누른 녹색이 바로 뒤 녹색의 이른 입력으로 잡힐 수 있고, 손을 다 떼기 전에 다음 박이 올 수도 있습니다. 앞쪽은 맞는데 뒤쪽부터 FAST가 몰리면 두 번째 색만 빼고 다시 쳐 보세요. 색을 나눠도 늦는다면 전색을 연타하는 속도 자체가 부담일 수 있어요.</p>
+          <p><strong>Faith in Expression MASTER 13+</strong> 후주에는 같은 색 동시가 없어서 겉보기보다 손을 자유롭게 나눌 수 있어요. 총 936노트라 일반 BREAK 하나에 약 101.5점, HIT 한 개에 약 406점이 빠집니다. 일단 빅장으로 콤보를 살린 뒤, 트플플을 노릴 때는 후주에서만 일반 BREAK가 얼마나 늘어나는지 보세요.</p>
           <p>같은 색 버튼과 각 노트의 입력 규칙은 <a href="../system-guide/#field">시스템 가이드</a>에서 확인할 수 있어요.</p>
+        </section>
+
+        <section class="guide-section" id="practice" aria-labelledby="practice-title" tabindex="-1">
+          <h2 id="practice-title">한 구간에서 손배치를 비교하는 순서</h2>
+          <ol>
+          <li><strong>놓친 입력보다 한 박 앞에서 시작합니다.</strong> 벽이 늦었다면 벽 직전에 그 손이 컬러를 눌렀는지, HOLD를 잡고 있었는지, 레버를 놓고 있었는지 구분해요.</li>
+          <li><strong>한 가지 동작만 바꿉니다.</strong> 컬러라면 반대편 같은 색으로, HOLD라면 한 박 일찍 인계해 보세요. 레버라면 FLICK의 화살표가 있는 화면 위치까지 갈 필요가 있었는지 확인합니다. 방향과 타이밍이 맞으면 짧게 움직여도 돼요.</li>
+          <li><strong>바꾼 구간 바로 뒤까지 봅니다.</strong> 벽 MISS가 사라져도 직후 벨 두 개를 잃었다면 레버 복귀가 늦어진 거예요. 반대로 벨은 그대로고 HOLD에서만 P 실점이 늘었다면 인계하는 두 손의 겹침을 늘려 보세요.</li>
+          </ol>
+          <p>마지막으로 <strong>Fragrance EXPERT 14</strong>를 쳐 보면 손을 바꿔 읽지 않아도 되는 극단적인 사례를 볼 수 있습니다. 레버를 신경 쓸 일이 거의 없고 여섯 줄이 그대로 이어져요. 여기서 양손 6키는 되는데 Flower에서 계속 끊긴다면, 연습할 대상은 손가락 속도보다 버튼과 벽, 레버 사이를 오가는 순간에 가깝습니다.</p>
         </section>
 
         <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
@@ -127,6 +222,12 @@
           <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&no=9939">홀드 인계와 양손 HOLD 플레이 사례</a></li>
           <li><a href="https://wikiwiki.jp/gameongeki/Flower">Flower의 복합 배치</a> · <a href="https://wikiwiki.jp/gameongeki/%E5%BD%97%E6%98%9F%E3%83%8F%E3%83%8D%E3%83%A0%E3%83%BC%E3%83%B3">彗星ハネムーン 채보</a> · <a href="https://wikiwiki.jp/gameongeki/Stargazing%20Dreamer">Stargazing Dreamer 채보</a></li>
           <li><a href="https://wikiwiki.jp/gameongeki/%E8%AD%9C%E9%9D%A2%E5%82%BE%E5%90%91%E5%88%A5%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E7%B7%B4%E7%BF%92%E6%9B%B2">전색 동시와 6버튼 연습곡</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/See%20The%20Light">See The Light 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Showguts">Showguts 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Transcend%20Lights">Transcend Lights 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Over%20Voltage">Over Voltage 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Faith%20in%20Expression">Faith in Expression 채보와 플레이 사례</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Fragrance">Fragrance 채보와 플레이 사례</a></li>
           </ul>
         </section>
       </article>

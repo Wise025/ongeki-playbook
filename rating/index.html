@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="../hub.css?v=5">
   <link rel="stylesheet" href="../system-guide/guide.css?v=3">
   <link rel="stylesheet" href="../theme.css">
-  <link rel="stylesheet" href="../chapter.css">
+  <link rel="stylesheet" href="../chapter.css?v=2">
   <script defer src="../system-guide/guide.js?v=2"></script>
-  <script type="module" src="../chapter.js"></script>
+  <script type="module" src="../chapter.js?v=2"></script>
   <title>무지개·극무지개 공략 · 온게키 플레이북</title>
 </head>
 <body class="guide-page chapter-page" data-accent="violet">
@@ -33,7 +33,7 @@
   <main id="main" tabindex="-1">
     <header class="guide-hero chapter-hero page-width">
       <h1>무지개·극무지개 공략</h1>
-      <p class="guide-lede">온게키의 무지개는 <strong>19.000</strong>, 극무지개는 <strong>21.000</strong>부터예요. 익숙한 리듬게임처럼 난이도를 올리기 전에 내 신곡·베스트·플래티넘 중 어디에서 기록을 올릴 수 있는지 보세요.</p>
+      <p class="guide-lede">온게키의 무지개는 <strong>19.000</strong>, 극무지개는 <strong>21.000</strong>부터예요. 1,009,000점으로 풀콤보를 낸 곡에서 다음 판에 1,006,000점이 나와도 레이팅이 오를 수 있어요. 그 차이를 만드는 마크와 선곡 기준을 살펴봅니다.</p>
     </header>
 
     <div class="guide-layout page-width">
@@ -44,6 +44,9 @@
         </button>
         <ol id="toc-links">
           <li><a href="#slots">레이팅 집계</a></li>
+          <li><a href="#ts">점수와 마크</a></li>
+          <li><a href="#platinum">P 별과 실점</a></li>
+          <li><a href="#compare">교체 계산기</a></li>
           <li><a href="#rainbow">무지개 19</a></li>
           <li><a href="#extreme">극무지개 21</a></li>
           <li><a href="#references">참고 자료</a></li>
@@ -62,34 +65,196 @@
           </tr>
           </thead>
           <tbody><tr>
-          <th scope="row"><strong>신곡 10</strong></th>
-          <td>지금 버전에서 신곡으로 편입된 상위 10개 채보</td>
+          <td><strong>신곡 10</strong></td>
+          <td>Re:Fresh Act.2에서 추가된 상위 10개 채보</td>
           <td>TS와 스코어·풀벨·클리어 마크</td>
           </tr>
           <tr>
-          <th scope="row"><strong>베스트 50</strong></th>
-          <td>이전 버전 대상 중 상위 50개 채보</td>
+          <td><strong>베스트 50</strong></td>
+          <td>Re:Fresh Act.1까지의 채보 중 상위 50개 채보</td>
           <td>TS와 스코어·풀벨·클리어 마크</td>
           </tr>
           <tr>
-          <th scope="row"><strong>플래티넘 50</strong></th>
+          <td><strong>플래티넘 50</strong></td>
           <td>전체 대상 중 곡별 P 레이트 상위 50개 채보</td>
           <td>채보 정수와 P 스코어 별의 개수</td>
           </tr>
           </tbody></table>
           <p>Re:Fresh Act.2에서는 <strong>세 항목의 곡별 레이트 합을 50으로 나눈 값</strong>이 표시돼요. 신곡과 베스트는 같은 채보를 겹쳐 세지 않고, 같은 곡의 다른 난이도는 별도 후보가 될 수 있습니다. P 항목에는 TS 항목에 들어간 채보도 들어갈 수 있어요. 현재 대상은 선곡의 <strong>버전별</strong> 구분에서, 채택된 기록과 후보는 온게키-NET의 레이팅 대상곡에서 확인할 수 있습니다.</p>
+          <p>채보 정수는 표기 레벨을 더 잘게 나눈 비공개 난이도의 추정값이에요. 예를 들어 13은 13.0~13.6, 13+는 13.7~13.9입니다. 이하 수치와 계산식은 Re:Fresh Act.2의 플레이 기록을 바탕으로 검증된 근사식이에요.</p>
           <p>TS 레이트는 채보 정수에 점수 가산을 붙이고 마크를 더합니다. <strong>SSS+ 1,007,500의 점수 가산은 +1.750</strong>, 최고점 1,010,000은 <strong>+2.000</strong>이에요. SSS+ 마크가 +0.300, 풀벨은 +0.050, FC는 +0.100, AB는 +0.300, AB+는 +0.350입니다. FC·AB·AB+는 가장 높은 마크 한 가지만 들어가요. 예를 들어 <strong>정수 13.4에서 1,007,500 · AB · 풀벨</strong>이면 곡별 TS 레이트는 <strong>15.800</strong>이에요.</p>
           <p>풀벨·AB를 하이스코어와 다른 판에서 찍어도 해당 채보에 각각 반영돼요. 이미 채택된 채보라면 FC에서 AB로 올렸을 때 곡별 +0.200, 전체 표시값으로는 <strong>+0.004</strong>입니다. 반면 SSS+ 구간에서 TS만 500점 올리면 전체 <strong>+0.001</strong>이에요. 후보가 많아 보일 때는 <strong>한 판에 바꿀 수 있는 마크</strong>부터 같이 보세요.</p>
         </section>
 
+        <section class="guide-section" id="ts" aria-labelledby="ts-title" tabindex="-1">
+          <h2 id="ts-title">1,007,500을 넘기는 한 판의 가치</h2>
+          <p><strong>같은 500점 갱신도 어느 구간에서 올렸는지에 따라 값이 달라요.</strong> 예를 들어 정수 13.4에서 FC와 풀벨을 이미 땄다고 해 볼게요. 1,007,000점의 곡별 레이트는 약 15.467입니다. 1,007,500점에 도달하면 15.600이 돼요. 그 뒤로 500점을 더 올려도 15.650입니다. 첫 번째 갱신에는 SSS에서 SSS+로 넘어간 마크 차이 0.100까지 붙었거든요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">TS</th>
+          <th scope="col">정수에 더하는 점수 가산</th>
+          <th scope="col">스코어 마크</th>
+          <th scope="col">FC·풀벨까지 포함한 가산</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>970,000</td>
+          <td>0</td>
+          <td>0</td>
+          <td>+0.150</td>
+          </tr>
+          <tr>
+          <td>990,000</td>
+          <td>+0.750</td>
+          <td>+0.100</td>
+          <td>+1.000</td>
+          </tr>
+          <tr>
+          <td>1,000,000</td>
+          <td>+1.250</td>
+          <td>+0.200</td>
+          <td>+1.600</td>
+          </tr>
+          <tr>
+          <td>1,006,000</td>
+          <td>+1.650</td>
+          <td>+0.200</td>
+          <td>+2.000</td>
+          </tr>
+          <tr>
+          <td>1,007,500</td>
+          <td>+1.750</td>
+          <td>+0.300</td>
+          <td>+2.200</td>
+          </tr>
+          <tr>
+          <td>1,009,000</td>
+          <td>+1.900</td>
+          <td>+0.300</td>
+          <td>+2.350</td>
+          </tr>
+          </tbody></table>
+          <p>점수 가산은 표의 두 지점 사이에서 일정하게 올라요. SSS부터 트플플(SSS+) 직전까지는 750점, 트플플부터는 500점마다 곡별 0.050입니다. 여기서 FC를 AB로 바꾸면 0.200을 더하세요. 이론치는 AB+와 풀벨이 모두 붙어 <strong>정수 +2.700</strong>이 상한이에요.</p>
+          <h3>최고점과 마크를 따로 노리는 법</h3>
+          <p>첫 판에 1,009,000점과 FC·풀벨을 기록했는데 HIT 하나가 남았다고 해 봅시다. 두 번째 판에는 일반 BREAK가 늘어 1,006,000점에 벨도 하나 흘렸지만 HIT와 MISS는 없어요. <strong>높은 TS와 풀벨은 첫 판, AB는 두 번째 판</strong>에서 가져옵니다. 정수 13.4라면 15.750에서 15.950이 돼요. AB만 남은 판에서는 벨을 무리해서 따라가다가 손을 놓치는 쪽이 오히려 아까운 셈이죠.</p>
+        </section>
+
+        <section class="guide-section" id="platinum" aria-labelledby="platinum-title" tabindex="-1">
+          <h2 id="platinum-title">별 하나가 베스트 한 곡보다 클 때</h2>
+          <p><strong>곡별 P 레이트 = 별 수 × 정수² ÷ 1,000</strong>입니다. P 스코어 이론치는 벨을 뺀 총 노트 수의 두 배예요. 이론치에서 일반 CRITICAL은 1점씩, BREAK 이하와 벨 누락, 피격은 2점씩 빼면 됩니다. <strong>별의 경계를 넘을 때만</strong> P 레이트가 올라요. 97.01%와 97.99%는 같은 ★4입니다.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">달성률</th>
+          <th scope="col">별</th>
+          <th scope="col">1,000노트에서 허용되는 P 실점</th>
+          <th scope="col">정수 13.0의 곡별 P</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>94%</td>
+          <td>★1</td>
+          <td>120</td>
+          <td>0.169</td>
+          </tr>
+          <tr>
+          <td>95%</td>
+          <td>★2</td>
+          <td>100</td>
+          <td>0.338</td>
+          </tr>
+          <tr>
+          <td>96%</td>
+          <td>★3</td>
+          <td>80</td>
+          <td>0.507</td>
+          </tr>
+          <tr>
+          <td>97%</td>
+          <td>★4</td>
+          <td>60</td>
+          <td>0.676</td>
+          </tr>
+          <tr>
+          <td>98%</td>
+          <td>★5</td>
+          <td>40</td>
+          <td>0.845</td>
+          </tr>
+          <tr>
+          <td>99%</td>
+          <td>무지개 ★5</td>
+          <td>20</td>
+          <td>0.845</td>
+          </tr>
+          </tbody></table>
+          <p>예를 들어 1,000노트에서 일반 CRITICAL 37개, BREAK 2개, 나머지 전부 PLATINUM에 풀벨·무피격이라면 41점 손실로 97.95%예요. <strong>일반 CRITICAL 하나만 PLATINUM으로 바꿔도 TS는 그대로인데 ★5</strong>가 됩니다. 정수 13.0이 이미 P 50위 안에 있었다면 전체 약 +0.00338이에요. Act.2에서 P 스코어 표시를 켜면 플레이 도중에도 화면 왼쪽에서 다음 별까지 남은 실점 여유를 볼 수 있습니다.</p>
+          <p>반대로 50위가 0.700이면 정수 13.0 ★4는 자리 밖입니다. ★5가 돼도 들어오는 양은 0.845 전부가 아니라 <strong>0.845 − 0.700 = 0.145</strong>예요. 점수 갱신 전부터 들어 있던 곡인지, 새로 들어갈 후보인지 먼저 확인하세요.</p>
+        </section>
+
+        <section class="guide-section" id="compare" aria-labelledby="compare-title" tabindex="-1">
+          <h2 id="compare-title">내 기록으로 교체 이득 계산하기</h2>
+          <p>온게키-NET에서 <strong>신곡 10위, 베스트 50위, P 50위</strong>를 적어 두세요. 아래 TS 비교값에는 해당 채보가 속한 쪽의 컷 하나만 넣습니다. 이미 채택된 채보라면 컷 대신 그 채보의 기존 곡별 값을 넣어요. 아직 순위가 다 차지 않았다면 비교값에 0을 입력하세요.</p>
+          <div class="chapter-tool" data-calculation="candidate" hidden>
+          <h3>한 채보를 갱신하면 얼마나 오를까</h3>
+          <p>정수와 예상 최고점, 갱신 후 보유할 마크를 고르세요. 기본값은 Yoiya Night MASTER에서 AB와 풀벨, ★4를 딴 예입니다.</p>
+          <div class="tool-fields">
+          <label>채보 정수<input type="number" min="1" max="15.9" step="0.1" value="13.4" required></label>
+          <label>최고 TS (S 이상)<input type="number" min="970000" max="1010000" value="1007500" required></label>
+          <label>클리어 마크<select><option value="0">없음</option><option value="0.1">FC</option><option value="0.3" selected>AB</option></select></label>
+          <label>풀벨<select><option value="0.05">달성</option><option value="0">미달성</option></select></label>
+          <label>P 별 개수<input type="number" min="0" max="5" value="4" required></label>
+          <label>TS 비교값<input type="number" min="0" max="20" step="0.001" value="15.55" required></label>
+          <label>P 비교값<input type="number" min="0" max="2" step="0.00001" value="0.65" required></label>
+          </div>
+          <output class="tool-output" aria-live="polite"><strong></strong></output>
+          <p>이론치는 자동으로 AB+·풀벨을 적용합니다. 공개 검증식을 사용한 근삿값으로, 내부 소수 처리와 표시 자릿수에 따라 차이가 날 수 있어요.</p>
+          </div>
+
+          <p>기본 예시에서 TS는 15.800으로 기존 컷보다 0.250 높고, P는 약 0.718로 0.068 높습니다. 두 차이를 합한 뒤 50으로 나누면 <strong>약 +0.00636</strong>이에요. 풀벨을 이미 땄고 AB만 불안하다면 FC로 바꿔 보세요. 이제 어느 쪽에서 주로 이득이 나는지 보일 거예요.</p>
+        </section>
+
         <section class="guide-section" id="rainbow" aria-labelledby="rainbow-title" tabindex="-1">
           <h2 id="rainbow-title">19를 노릴 때는 60칸의 바닥부터</h2>
-          <ol>
-          <li><strong>신곡 10과 베스트 50을 먼저 채워요.</strong> 익숙한 곡의 EXPERT와 MASTER 레벨 차이가 작다면 둘 다 후보입니다. 신규 버전 폴더에는 <strong>Yoiya Night MASTER 13</strong>, **ゼーレンヴァンデルング -Erinnerung- MASTER 13+**처럼 시기상 신곡 후보가 있고, 과거곡은 <strong>HEADLINER MASTER 13</strong>, **Ai Me MASTER 13+**처럼 곡 레벨과 손에 익는 정도를 같이 비교하세요.</li>
-          <li><strong>낮은 자리부터 SSS+·풀벨을 늘려요.</strong> 12+~13에서 고르게 칠 수 있다면 익숙한 채보로 AB와 풀벨 누락부터 봅니다. 쉬운 판에서 자꾸 벨 하나를 놓치는 유형이라면 레버 동선을 고치는 쪽이 같은 고난도 곡을 반복하는 것보다 빠를 수 있어요.</li>
-          <li><strong>P 별은 더 쉬운 곡에서도 채워요.</strong> 곡별 P 레이트는 <strong>별 수 × 정수² ÷ 1,000</strong>입니다. 정수 12.0의 ★4는 0.576, 정수 14.0의 ★2는 0.392예요. 낮은 정수에서도 별을 여러 개 확보하면 플래티넘 자리의 후보가 됩니다.</li>
-          </ol>
           <p>신곡·베스트의 <strong>60채보 평균 15.5</strong>라면 TS 레이팅 기여는 <strong>18.600</strong>이에요. 플래티넘 항목에서 <strong>0.400</strong>을 더한 예가 19.000입니다. 수치는 목표를 나눠 보는 예시예요. 이미 잘 잡히는 항목이 있다면 다른 항목에서 필요한 양이 줄어듭니다.</p>
+          <h3>처음 19를 만들 때의 선곡 순서</h3>
+          <p>신곡이 9개, 베스트가 50개인 상태라면 신곡 15.000 하나를 추가하는 것만으로 전체 +0.300이에요. 그 자리가 찬 뒤 15.000을 15.500으로 바꿀 때는 +0.010입니다. <strong>아직 자리가 비었다면 같은 곡 재도전의 기회비용이 가장 커요.</strong> 같은 곡이라도 새로 추가된 LUNATIC이나 Re:MASTER가 원곡과 다른 버전 항목에 속할 수 있으니 선곡 화면에서 채보별로 확인하세요.</p>
+          <table class="guide-table">
+          <thead>
+          <tr>
+          <th scope="col">채보 · Act.2 기준</th>
+          <th scope="col">트플플 시작점에서 FC·풀벨 → AB·풀벨</th>
+          <th scope="col">고르는 이유</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>Ai Me EXPERT 12.8</td>
+          <td>15.000 → 15.200</td>
+          <td>벨이 244개예요. 키음에 익숙해도 레버에서 실점하는지 확인하기 좋습니다. ★5라면 P도 약 0.819예요.</td>
+          </tr>
+          <tr>
+          <td>HEADLINER MASTER 13.0</td>
+          <td>15.200 → 15.400</td>
+          <td>2,022노트에 벨 100개. 일반 BREAK 하나는 약 47점인데 벨 하나는 600점이에요. 긴 곡에 강하고 레버가 안정적이면 시도하세요.</td>
+          </tr>
+          <tr>
+          <td>Yoiya Night MASTER 13.4</td>
+          <td>15.600 → 15.800</td>
+          <td>1,166노트에 벨 144개. 벨 한 개가 일반 BREAK 약 5개분입니다. 이벤트 챕터에서 선곡할 수 있을 때 신곡 쪽을 채우기 좋아요.</td>
+          </tr>
+          <tr>
+          <td>Ai Me MASTER 13.8</td>
+          <td>16.000 → 16.200</td>
+          <td>같은 곡 EXPERT에서 박자를 익혔다면 후보에 더해 보세요. 후반 벽 HOLD에서 손을 일찍 떼는지 확인합니다.</td>
+          </tr>
+          <tr>
+          <td>ゼーレンヴァンデルング -Erinnerung- MASTER 13.9</td>
+          <td>16.100 → 16.300</td>
+          <td>벨 87개라 하나에 약 690점입니다. 이름이 비슷한 원곡과 선곡을 구분하세요.</td>
+          </tr>
+          </tbody></table>
+          <p>19를 넘기려면 모든 곡을 15.5에 맞출 필요는 없어요. <strong>신곡 평균 15.8, 베스트 평균 15.4, P 평균 0.44</strong>도 3.16 + 15.4 + 0.44 = 19입니다. 12+에서 AB가 잘 나오면 P까지 채우고, 13대에서 FC로도 15.5를 넘기는 곡으로 부족한 평균을 메우면 됩니다.</p>
           <div class="chapter-tool" data-calculation="rating" hidden>
             <h3>TS와 P 기여를 합쳐 보기</h3>
             <p>신곡과 베스트 60자리가 찬 경우의 예시예요. P 기여에는 표시 레이팅에 더해지는 값 전체를 넣어요.</p>
@@ -103,13 +268,23 @@
 
         <section class="guide-section" id="extreme" aria-labelledby="extreme-title" tabindex="-1">
           <h2 id="extreme-title">21을 노릴 때는 아래쪽 10자리를 비교</h2>
-          <p><strong>평균 TS 레이트 16.8과 P 기여 0.840</strong>을 더하면 21.000입니다. 정수 14.4를 SSS+ 시작점에서 AB·풀벨로 쳤을 때의 곡별 TS 레이트가 16.800이고, P 기여 0.840은 플래티넘 50채보가 다 찼을 때 필요한 곡별 평균이에요.</p>
+          <p>60채보의 평균 TS 레이트가 16.8이면 전체에 16.8 × 60 ÷ 50 = 20.160이 반영돼요. 여기에 <strong>P 기여 0.840을 더하면 21.000</strong>입니다. 정수 14.4를 SSS+ 시작점에서 AB·풀벨로 쳤을 때의 곡별 TS 레이트가 16.800이고, P 기여 0.840은 플래티넘 50채보가 다 찼을 때 필요한 곡별 평균이에요.</p>
           <ul>
           <li><strong>신곡 컷이 낮으면</strong> 기존 베스트를 한 판 더 치기 전에 신곡의 10번째 자리를 봐요. 새 채보에서 16.500을 내고 15.900 자리를 밀면 전체는 약 <strong>+0.012</strong>입니다.</li>
           <li><strong>베스트 컷에서 막힌다면</strong> 13+~14의 SSS+·AB 후보와, 정수가 더 높지만 HIT·MISS가 남는 곡을 각각 비교하세요. 두 채보의 레이트 차이를 보고, 풀벨이나 AB를 안정적으로 남길 수 있는 쪽부터 하한을 올려요.</li>
           <li><strong>P 컷 근처라면</strong> 별 하나의 경계를 넘기기 쉬운 채보부터. 기존 후보가 정수 14.0 ★4라면 ★5로 올려 곡별 <strong>0.196</strong>을 더할 수 있어요. 이미 상위 50에 있는 경우 전체 변화는 약 <strong>+0.004</strong>입니다.</li>
           </ul>
           <p>최근에 하던 곡이 계속 후보 아래라면 그날은 새 후보를 찾아보세요. 반대로 이미 채택된 곡에서 풀벨이나 첫 AB 하나만 남았다면 그 구간을 한두 번 집중해서 치는 편이 계산하기 쉬워요.</p>
+          <h3>14에 올라가면 어떤 채보부터 볼까</h3>
+          <p>정수 14.4에서 트플플·AB·풀벨을 내는 게 버거우면 같은 16.800을 내는 다른 조합을 찾아보세요. <strong>14.6의 트플플·FC·풀벨</strong>, <strong>14.2의 1,009,500점·AB·풀벨</strong>이 정확히 같은 값이에요. 아래 네 곡은 요구하는 능력이 달라서 자기 손에 맞는 쪽을 찾기 좋습니다.</p>
+          <ul>
+          <li><strong>6키 리듬게임에 익숙하다면 Fragrance EXPERT 14.6.</strong> 벨이 단 하나이고 레버 이동 부담이 거의 없는 대신 BPM 180의 16비트를 양손으로 계속 읽어야 해요. 753노트라서 일반 BREAK 20개면 이미 트플플을 놓칩니다. MASTER 14.8로 바꾸면 HOLD를 누른 손으로 레버를 움직이는 문제가 생겨요. 정수 차이는 0.2지만 손배치는 처음부터 다시 봐야 합니다.</li>
+          <li><strong>한 손 연타가 강하면 キライラ MASTER 14.2.</strong> BPM 216의 8비트와 초반·후반의 연속 SIDE가 관건이에요. 뒤로 갈수록 LATE가 늘면 그날은 짧은 채보와 번갈아 쳐 보세요.</li>
+          <li><strong>양손 독립이 좋으면 Showguts MASTER 14.5.</strong> SIDE가 뒷박에 끼는 구간에서 벽을 정박으로 착각하면 양쪽이 같이 무너집니다. 벽 쪽 박자만 따로 흥얼거릴 수 있는지 확인하세요.</li>
+          <li><strong>레버가 편하다면 MEGALOVANIA LUNATIC 14.7.</strong> 가드 덱으로 완주가 가능하고 HOLD를 놓치지 않는다는 조건에서 트플플·AB만으로 17.050이에요. 벨과 피격 때문에 실제로 트플플이 유지되는지는 <a href="../barrage/#cases">탄막 구간별 공략</a>과 함께 확인하세요.</li>
+          </ul>
+          <h3>20.980에서 남은 0.020을 메우는 예</h3>
+          <p>필요한 곡별 차이의 합은 <strong>0.020 × 50 = 1.000</strong>이에요. 신곡 하나를 16.100에서 16.500으로 교체하고(+0.400), 이미 베스트에 있는 두 곡을 FC에서 AB로 올리고(+0.400), P에 들어 있는 정수 14.2 한 곡을 ★4에서 ★5로 바꾸면(+0.20164) 합이 1.00164입니다. 실제 표시값은 소수 처리로 경계에 걸릴 수 있어요. 교체할 때마다 다음 컷도 바뀌므로 한꺼번에 여러 후보를 처음의 50위와 비교하면 예상보다 덜 오릅니다.</p>
         </section>
 
         <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
@@ -118,6 +293,15 @@
           <li><a href="https://wikiwiki.jp/gameongeki/%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">Re:Fresh 레이팅·TS 마크·플래티넘 별 집계</a></li>
           <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&no=10569">기록 갱신과 마크별 상승량 실측</a></li>
           <li><a href="https://ongeki.sega.jp/music/">세가 공식 수록곡과 난이도</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">P 스코어 판정과 별 기준</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Ai%20Me">Ai Me 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/HEADLINER">HEADLINER 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Yoiya%20Night">Yoiya Night 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%BC%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%83%B3%E3%82%B0%20-Erinnerung-">ゼーレンヴァンデルング -Erinnerung- 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Fragrance">Fragrance 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%AD%E3%83%A9%E3%82%A4%E3%83%A9">キライラ 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Showguts">Showguts 정수와 채보 정보</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/MEGALOVANIA">MEGALOVANIA 정수와 채보 정보</a></li>
           </ul>
         </section>
       </article>

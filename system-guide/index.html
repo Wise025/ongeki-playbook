@@ -66,7 +66,10 @@
             <tr><th scope="row"><strong>BELL</strong></th><td>벨이 판정선에 닿을 때 캐릭터 위치를 벨에 맞춥니다. BELL은 LIFE를 회복하고 점수에도 들어갑니다. 여러 벨이 옆으로 이어지는 구간에서는 벨의 위치를 따라갑니다.</td></tr>
           </tbody>
         </table>
-      </section>
+        <h3>화면을 따라갔는데 FLICK만 빠졌다면</h3>
+        <p>필드가 왼쪽에서 오른쪽으로 빠르게 움직여 캐릭터가 떠밀리듯 따라가도, 손으로 레버를 움직이지 않았다면 오른쪽 FLICK은 MISS가 됩니다. 반대로 검은 벽에 막혀 캐릭터가 움직이지 못하는 순간에도 레버를 튕겨 FLICK을 칠 수 있어요. <strong>벨은 도착한 위치를, FLICK은 그때 손으로 만든 움직임을 봅니다.</strong></p>
+        <p>예를 들어 레버가 이미 오른쪽 끝인데 오른쪽 FLICK이 보인다면 직전 벨을 회수한 뒤 레버를 조금 되돌려 움직일 거리를 만드세요. 같은 방향 화살표가 옆으로 여러 개 놓여 있어도 한 번에 처리할 수 있습니다. 너무 일찍 끝까지 밀어 놓으면 판정 순간에는 움직임이 남지 않아요.</p>
+        </section>
       <section class="guide-section" id="score" aria-labelledby="score-title" tabindex="-1">
         <h2 id="score-title"><span class="section-number">2.</span> 판정과 점수는 리절트에서 구분해서 보세요</h2>
         <table class="guide-table">
@@ -113,7 +116,20 @@
           </output>
         </figure>
         <p>리절트에서 <strong>FULL COMBO</strong>는 벨을 제외한 노트를 모두 HIT 이상으로 처리했다는 뜻이에요. <strong>ALL BREAK</strong>는 그 노트들을 모두 BREAK 이상으로 처리했다는 뜻입니다. <strong>FULL BELL</strong>은 벨을 전부 모았는지 보여주는 별도 마크예요. 따라서 벨을 놓치거나 탄에 맞아도 FC나 AB가 뜰 수 있어요. <strong>ALL BREAK+</strong>는 TS 이론치 마크라 풀벨과 노데미지도 필요합니다.</p>
-      </section>
+        <h3>같은 풀콤보인데 트플플 경계에서 갈린다면</h3>
+        <p>1,000노트에 벨 100개인 채보에서 일반 BREAK 15개, HIT 1개, 벨 누락 1개, 피격 2회가 나왔다고 해 볼게요. 나머지는 전부 CRITICAL 이상입니다.</p>
+        <table class="guide-table">
+          <thead><tr><th scope="col">리절트</th><th scope="col">TS 손실</th><th scope="col">다시 칠 때 볼 곳</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">BREAK 15</th><td>95 × 15 = 1,425점</td><td>같은 리듬에서 FAST나 LATE가 몰리는지 봐요.</td></tr>
+            <tr><th scope="row">HIT 1</th><td>380점</td><td>콤보는 유지됐지만 AB가 끊긴 지점이에요.</td></tr>
+            <tr><th scope="row">BELL 99/100</th><td>600점</td><td>레버가 벨 위치에 도착하기 전에 방향을 바꿨는지 봅니다.</td></tr>
+            <tr><th scope="row">DAMAGE 2</th><td>20점</td><td>LIFE 피해량과 무관하게 한 번에 10점이에요.</td></tr>
+          </tbody>
+        </table>
+        <p>총 2,425점 손실이라 <strong>1,007,575점으로 트플플</strong>입니다. 여기서 일반 BREAK가 하나만 더 생기면 1,007,480점으로 내려가요. 이때 피격 두 번을 전부 없애도 딱 기준점입니다. 반면 벨을 하나 더 챙기면 600점이 돌아오고 풀벨까지 붙어요. 같은 결과창에서도 AB가 목표라면 HIT 한 개가 먼저겠죠.</p>
+        <p>실제 채보에 적용할 때는 <strong>950,000 ÷ 총 노트 수</strong>로 한 노트의 배점을 구하세요. 일반 BREAK는 그 값의 10%, HIT는 40%, MISS는 100% 손실입니다. 그래서 같은 채보에서는 HIT 한 개와 일반 BREAK 네 개가 TS에서 같아요. P에서는 각각 2점과 8점 손실로 차이가 납니다.</p>
+        </section>
       <section class="guide-section" id="barrage" aria-labelledby="barrage-title" tabindex="-1">
         <h2 id="barrage-title"><span class="section-number">3.</span> 탄막을 피할 땐 캐릭터 그림보다 좌표선을 보세요</h2>
         <p><strong>캐릭터의 좌표선이 판정선과 만나는 점</strong>을 기준으로 피격을 봅니다. 캐릭터의 머리나 몸이 탄과 겹쳐 보여도 그 점이 비어 있으면 피할 수 있어요. 일반 탄은 착탄 순간을 보고, 레이저는 켜져 있는 동안 그 범위를 피합니다. TEAM LIFE가 0이 되면 플레이가 끝납니다.</p>
@@ -131,7 +147,7 @@
       </section>
       <section class="guide-section" id="settings" aria-labelledby="settings-title" tabindex="-1">
         <h2 id="settings-title"><span class="section-number">4.</span> 첫 판 설정은 읽기와 판정을 한 번에 바꾸지 마세요</h2>
-        <p>옵션은 곡과 난이도를 고른 뒤 최종 확인 화면에서 열 수 있어요. 아래 값과 순서는 초안을 위한 출발점입니다. 배속 숫자를 다른 게임에서 그대로 가져오기보다, 쉬운 곡에서 <strong>필드 이동을 보면서도 노트 간격을 읽을 수 있는지</strong> 먼저 확인하세요.</p>
+        <p>옵션은 곡과 난이도를 고른 뒤 최종 확인 화면에서 열 수 있어요. 배속 숫자를 다른 게임에서 그대로 가져오기보다, 쉬운 곡에서 <strong>필드 이동을 보면서도 노트 간격을 읽을 수 있는지</strong> 먼저 확인하세요.</p>
         <table class="guide-table">
           <thead>
             <tr><th scope="col">설정</th><th scope="col">처음 써볼 방법</th></tr>
@@ -144,7 +160,13 @@
           </tbody>
         </table>
         <p><strong>실제로 이렇게 비교해 보세요.</strong> 음악에 맞춰 눌렀는데 비슷한 TAP에서 계속 LATE가 나온다면 A를 <code>+</code> 쪽으로 한 단계만 움직여 같은 구간을 다시 쳐 봅니다. FAST가 계속 나오면 <code>−</code> 쪽이에요. 눈으로 판정선과 노트가 겹치는 순간을 기준으로 치는데 표시가 계속 치우치면 B를 따로 비교해 보세요. 양쪽이 골고루 섞이거나 복합 패턴에서만 틀린다면, 판정값을 계속 바꾸기보다 어떤 입력이나 손 이동부터 늦어졌는지 살펴보는 편이 낫습니다.</p>
-      </section>
+        <h3>리절트의 FAST와 LATE를 비교하기 전에</h3>
+        <p>Re:Fresh Act.2에서 <strong>判定詳細表示：CRITICAL</strong>에는 판정 표시 여부와 F/L 집계 여부가 같이 들어 있어요. <strong>OFF(計測する)</strong>는 연주 화면의 표시를 숨겨도 일반 CRITICAL까지 결과에 셉니다. <strong>ON(計測しない)</strong>는 화면에는 보여도 결과 통계에는 일반 BREAK 이하만 들어가요. 설정을 바꾼 뒤 숫자가 급감했다면 집계 범위부터 맞추세요.</p>
+        <p>예를 들어 일반 CRITICAL이 FAST 40개, LATE 10개이고 일반 BREAK가 FAST 3개, LATE 4개라면 집계를 켰을 때 43 대 14, 껐을 때 3 대 4예요. 그 밖의 오차가 없다면 똑같이 친 판도 이렇게 보입니다. 판정 조절 전후에는 같은 설정으로 같은 곡을 비교하세요.</p>
+        <h3>필드가 복잡할 때 무엇부터 줄일까</h3>
+        <p>벽의 예고선을 놓친다면 <strong>SIDEレーンの明るさ</strong>를 한 단계 올려 보세요. 스텔스 필드가 켜져 있으면 밝기를 올려도 예고선이 안 나옵니다. 노트 뒤의 전투 효과가 거슬리면 <strong>攻撃エフェクト表示</strong>를 끄고, 피격 직후 붉은 섬광 때문에 다음 탄을 놓치면 <strong>被弾演出</strong>을 꺼 보세요.</p>
+        <p>타이밍을 소리로 확인할 땐 <strong>ガイド音</strong>과 <strong>成功音</strong>을 구분하세요. 가이드음은 TAP·SIDE·HOLD 끝·FLICK의 정해진 시점에, 성공음은 입력에 따라 들립니다. 두 소리가 겹쳐 박자가 헷갈리면 한쪽씩 낮추면서 어느 쪽에 맞춰 치고 있었는지 확인할 수 있어요.</p>
+        </section>
       <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
         <h2 id="references-title">참고 자료</h2>
         <ul>
