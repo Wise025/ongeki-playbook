@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fff7f4">
-  <meta name="description" content="온게키 플레이북의 탄막곡과 회피 공략 가이드.">
+  <meta name="description" content="온게키 플레이북의 14·14+ 탄막곡 7곡을 비교하고 곡별로 트플플, AB, 플래티넘 별을 노리는 방법을 살펴봅니다.">
   <link rel="canonical" href="https://wise025.github.io/ongeki-playbook/barrage/">
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../hub.css?v=5">
@@ -13,8 +13,9 @@
   <link rel="stylesheet" href="../theme.css">
   <link rel="stylesheet" href="../chapter.css?v=2">
   <script defer src="../system-guide/guide.js?v=2"></script>
-  <script type="module" src="../chapter.js?v=2"></script>
-  <title>탄막곡과 회피 공략 · 온게키 플레이북</title>
+  <link rel="stylesheet" href="./barrage.css">
+  <script type="module" src="./barrage.js"></script>
+  <title>14·14+ 탄막곡 레이팅 공략 · 온게키 플레이북</title>
 </head>
 <body class="guide-page chapter-page" data-accent="red">
   <a class="skip-link" href="#main">본문으로 이동</a>
@@ -32,8 +33,8 @@
 
   <main id="main" tabindex="-1">
     <header class="guide-hero chapter-hero page-width">
-      <h1>탄막곡과 회피 공략</h1>
-      <p class="guide-lede">처음 도전할 때는 <strong>완주</strong>, <strong>상대 격파</strong>, <strong>풀벨·노데미지</strong> 중 하나를 목표로 정하면 어떤 구간에서 실패했는지 찾기 쉬워요. 같은 채보도 세 목표에서 필요한 레버 동선과 덱이 달라집니다.</p>
+      <h1>14·14+ 탄막곡 레이팅 공략</h1>
+      <p class="guide-lede">luna blu는 일반 BREAK 68개까지 트플플이 나오고, macrocosmos는 벨 하나에 1,000점 넘게 잃어요. LUNATIC 일곱 곡에서 내 레이팅을 올릴 채보를 고르고, 점수가 갈리는 구간부터 확인해 보세요.</p>
     </header>
 
     <div class="guide-layout page-width">
@@ -43,206 +44,288 @@
           <span>목차</span><span class="toc-position" aria-hidden="true"></span><span class="toc-chevron" aria-hidden="true"></span>
         </button>
         <ol id="toc-links">
-          <li><a href="#hitbox">탄과 피격</a></li>
-          <li><a href="#routes">회피 동선</a></li>
-          <li><a href="#songs">탄막곡 목록</a></li>
-          <li><a href="#cases">곡별 구간 공략</a></li>
-          <li><a href="#guard-deck">가드 편성</a></li>
+          <li><a href="#songs">레이팅 비교</a></li>
+          <li><a href="#luna">luna blu</a></li>
+          <li><a href="#mega">MEGALOVANIA</a></li>
+          <li><a href="#macro">macrocosmos</a></li>
+          <li><a href="#fly">Fly to the Leaden Sky</a></li>
+          <li><a href="#magic">마법소녀</a></li>
+          <li><a href="#calamity">Calamity Fortune</a></li>
+          <li><a href="#voices">최종귀축전부성</a></li>
+          <li><a href="#guard-deck">곡별 가드 덱</a></li>
           <li><a href="#references">참고 자료</a></li>
         </ol>
       </nav>
 
-      <article class="guide-article" aria-label="탄막곡과 회피 공략 본문">
-        <section class="guide-section" id="hitbox" aria-labelledby="hitbox-title" tabindex="-1">
-          <h2 id="hitbox-title">구멍이 지나가는 곳을 보세요</h2>
-          <p>피격은 캐릭터 그림 전체 대신 <strong>캐릭터 좌표선과 판정선이 만나는 점</strong>에 들어와요. 탄은 착탄 순간, 레이저는 켜져 있는 동안 그 위치를 비워야 해요. 레이저 예고가 보이면 빠져나갈 방향을 먼저 고르고, 움직이는 레이저에는 여유를 두고 떨어져 보세요.</p>
-          <table class="guide-table">
-          <thead>
-          <tr>
-          <th scope="col">공격</th>
-          <th scope="col">가드 전 LIFE 감소</th>
-          <th scope="col">보는 법</th>
-          </tr>
-          </thead>
-          <tbody><tr>
-          <td><strong>일반탄</strong></td>
-          <td>18%p</td>
-          <td>점이 지나갈 통로를 하나 고르고, 통로 안에서는 작은 움직임으로 유지해요.</td>
-          </tr>
-          <tr>
-          <td><strong>강화탄</strong></td>
-          <td>36%p</td>
-          <td>보라색 탄. 다음 착탄 위치가 지금 자리와 겹치는지 먼저 봅니다.</td>
-          </tr>
-          <tr>
-          <td><strong>위험탄</strong></td>
-          <td>54%p</td>
-          <td>주황색 탄. 처음 완주할 때는 벨 하나를 놓치더라도 안전한 쪽을 선택할 수 있어요.</td>
-          </tr>
-          <tr>
-          <td><strong>레이저</strong></td>
-          <td>36%p</td>
-          <td>켜진 범위 전체에 피해 판정이 있습니다. 강화탄만 막는 효과는 레이저에 적용되지 않아요.</td>
-          </tr>
-          </tbody></table>
-          <h3>노란 선이 둘로 보이는 이유</h3>
-          <p>캐릭터 좌표 표시를 켜면 진한 노란 선은 레버 위치, 옅은 노란 선은 실제 캐릭터 중심을 가리킵니다. 평소에는 겹쳐 있다가 검은 벽에 가로막히면 갈라져요. 레버를 끝까지 밀어 놨는데 탄에 맞았다면 <strong>옅은 선이 판정선의 어느 점에 있었는지</strong> 확인하세요. 캐릭터가 벽에 막혀 있어도 레버를 움직여 FLICK을 칠 수 있기 때문에, FLICK 성공만으로 이동에 성공했는지는 알 수 없어요.</p>
-          <p>탄은 바깥쪽 빛까지 전부 닿는 게 아니라 색이 짙은 중심부가 판정선에 닿는 순간을 봅니다. 레이저는 노란 그물로 예고되고, 켜진 뒤 더 굵어지거나 이동하는 경우도 있어요. 예고선 바로 바깥에 멈췄는데도 맞는다면 다음에는 예고선과의 간격을 조금 더 벌려 보세요.</p>
-          <h3>위험탄 하나와 벨 한 개를 비교하면</h3>
-          <p>피격 한 번은 종류와 관계없이 TS 10점, P 2점 손실입니다. 반면 벨은 한 개당 TS <strong>60,000 ÷ 총 벨 수</strong>, P 2점이 빠져요. LIFE는 벨 하나마다 <strong>100 ÷ 총 벨 수</strong>만큼 회복하되 최대 20%p까지입니다. 만피일 때 지나간 벨로는 뒤에서 받을 피해를 미리 상쇄할 수 없어요.</p>
-          <p>예를 들어 벨 100개인 곡에서 벨 하나를 버리면 TS 600점이 빠져요. 벨을 먹고 일반탄 하나에 맞으면 TS 손실은 10점으로 작지만 가드가 없을 때 LIFE 18%p를 잃습니다. <strong>남은 LIFE가 10%라면</strong> 그 벨로 1%p를 회복해도 살아남을 수 없어요. 반면 체력이 충분하고 트플플이 목표라면 벨 하나의 손실이 더 클 수 있습니다. 두 선택 모두 AB+는 놓치고, 피격 쪽은 노데미지 조건도 잃어요.</p>
-        </section>
-
-        <section class="guide-section" id="routes" aria-labelledby="routes-title" tabindex="-1">
-          <h2 id="routes-title">반복해서 맞는 자리부터 바꿔요</h2>
-          <ul>
-          <li><strong>고정 탄막</strong>에서는 먼저 지금 위치를 관통하는 줄 하나를 찾고, 레버를 짧게 움직여 빈 줄에 서세요. 탄이 많다고 매번 끝에서 끝까지 움직이면 다음 줄에서 다시 맞기 쉽습니다.</li>
-          <li><strong>자기 위치를 따라오는 탄</strong>은 한쪽으로 조금씩 움직이며 모으고, 끝에 가기 전에 돌아설 통로를 봐요. 다른 방향의 고정탄이 섞이는 부분에서는 이 방법을 그대로 쓰기보다 안전한 타이밍까지 기다려야 합니다.</li>
-          <li><strong>벨이 위험한 길로 유도하는 구간</strong>은 첫 완주에서 벨을 일부 양보할 수 있어요. 완주가 되면 어느 벨부터 놓쳤는지 확인하고, 앞 구간의 위치를 조정해 벨과 탄 사이를 지나가는 길을 찾으세요.</li>
-          </ul>
-          <p>한 판이 끝나면 <strong>처음 맞은 위치</strong>와 <strong>체력이 크게 떨어진 구간</strong>을 기억하세요. 같은 구간을 다시 쳤을 때 레버 출발 위치만 바꿔 보면 효과를 비교하기 쉬워요. 이번 판이 풀벨이어도 DAMAGE가 남을 수 있고, 완주했지만 보스 LIFE가 남으면 공격력도 챙겨야 합니다.</p>
-        </section>
+      <article id="cases" class="guide-article" aria-label="14·14+ 탄막곡 레이팅 공략 본문">
 
         <section class="guide-section" id="songs" aria-labelledby="songs-title" tabindex="-1">
-          <h2 id="songs-title">연습하고 싶은 요소로 고르는 곡</h2>
-          <table class="guide-table">
-          <thead>
-          <tr>
-          <th scope="col">곡과 난이도</th>
-          <th scope="col">구간에서 볼 것</th>
-          </tr>
-          </thead>
-          <tbody><tr>
-          <td><strong>おねがいダーリン · MASTER 12</strong></td>
-          <td>대사 구간의 탄 사이에 벨이 섞여요. 한 판은 생존 동선, 다음 판은 그 동선에서 회수할 수 있는 벨을 봅니다.</td>
-          </tr>
-          <tr>
-          <td><strong>しゅわスパ大作戦☆ · MASTER 13</strong></td>
-          <td>탄막 부분에서 탄의 빈 줄을 먼저 읽는 연습에 좋아요. 노트와 탄이 같이 올 때 좌표선은 유지하면서 버튼 입력을 준비해 보세요.</td>
-          </tr>
-          <tr>
-          <td><strong>YO-KAI Disco · LUNATIC 13+</strong></td>
-          <td>뒤쪽에 탄막이 본격적으로 나옵니다. 벨을 따라 이동할 때 잘 맞는 곳부터 찾아요. 같은 곡의 일반 MASTER도 13+라서 흰 난이도인지 확인하세요.</td>
-          </tr>
-          <tr>
-          <td><strong>Sakura Fubuki · LUNATIC 13+</strong></td>
-          <td>채보가 멈춘 뒤 탄막이 들어와요. 멈추기 전 위치와 탄이 다시 지나가는 방향을 기억합니다.</td>
-          </tr>
-          <tr>
-          <td><strong>ナイト・オブ・ナイツ · LUNATIC 13+</strong></td>
-          <td>일반탄과 정지 구간이 이어져요. 후반에는 키 입력으로 시선을 되돌립니다.</td>
-          </tr>
-          <tr>
-          <td><strong>最終鬼畜全部声 · LUNATIC 14</strong></td>
-          <td>중반 연속 레이저가 관건. 발사 전에 다음 위치를 고르고, 레이저가 꺼진 뒤 이동할 타이밍을 잡아요.</td>
-          </tr>
-          <tr>
-          <td><strong>MEGALOVANIA · LUNATIC 14+</strong></td>
-          <td>원작 전투를 반영한 골격과 위험탄 패턴이 있어요. 어려운 부분은 벨보다 이동 통로를 먼저 기억해 보세요.</td>
-          </tr>
-          <tr>
-          <td><strong>怨撃 · LUNATIC 15 / 怨撃・真 · LUNATIC 0</strong></td>
-          <td>무인은 노트 처리와 회피가 겹쳐요. 真은 길게 HOLD하며 탄막을 상대하는 형태입니다. 여기서 0은 회피 난이도의 척도로 보기 어려워요.</td>
-          </tr>
-          </tbody></table>
+          <h2 id="songs-title">내 베스트에 들어갈 곡 찾기</h2>
+          <p><strong>한 곡만 고른다면 luna blu</strong>를 권해요. 정수 14.6에서 트플플(SSS+)에 FC·풀벨만 붙어도 곡별 16.800이고, 별 네 개가 약 0.853입니다. 버튼보다 레버에 자신 있으면 MEGALOVANIA, 키가 강하고 벨을 꼼꼼하게 챙길 수 있다면 macrocosmos부터 보세요.</p>
+          <p>일곱 곡 모두 <strong>Re:Fresh Act.2의 베스트·플래티넘 대상</strong>입니다. 기본 예시는 1,007,500점에 AB·풀벨, P ★4예요. 곡을 누르면 그 채보의 공략으로 이동합니다.</p>
+          <div class="chapter-tool comparison" id="comparison" hidden>
+            <h3>같은 리절트로 일곱 곡 비교하기</h3>
+            <div class="tool-fields">
+              <label>베스트 50위<input type="number" name="tsCut" min="0" max="20" step="0.001" value="16.800" required></label>
+              <label>P 50위<input type="number" name="pCut" min="0" max="2" step="0.00001" value="0.840" required></label>
+              <label>목표 TS<select name="score">
+                <option value="1000000">1,000,000</option><option value="1006000">1,006,000</option><option value="1007500" selected>1,007,500</option><option value="1009000">1,009,000</option><option value="1009500">1,009,500</option>
+              </select></label>
+              <label>보유 마크<select name="mark">
+                <option value="0.35">AB + 풀벨</option><option value="0.30">AB</option><option value="0.15">FC + 풀벨</option><option value="0.10">FC</option><option value="0.05">풀벨</option><option value="0">없음</option>
+              </select></label>
+              <label>P 별<select name="stars">
+                <option value="5">★5</option><option value="4" selected>★4</option><option value="3">★3</option><option value="2">★2</option><option value="1">★1</option><option value="0">★0</option>
+              </select></label>
+            </div>
+            <p>온게키-NET에서 베스트와 P의 50위 값을 입력하세요. 빈자리가 있으면 0을 넣습니다. 표시되는 값은 순위 밖 후보를 <strong>한 곡씩 따로</strong> 넣었을 때의 전체 상승량이에요. 이미 순위에 든 곡은 해당 항목에 그 곡의 기존 값을 넣고 그 행만 확인하세요.</p>
+            <div class="comparison-actions"><output aria-live="polite" id="summary"></output><button type="button" id="restore">예시로 복원</button></div>
+          </div>
+          <div class="song-list">
+            <a class="song-row" href="#luna" data-constant="14.6">
+              <img src="./images/luna.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>luna blu</strong><small>14.6 · 키와 P를 함께</small></span>
+              <span class="song-values"><span>TS <b>17.000</b></span><span>P <b>0.853</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#mega" data-constant="14.7">
+              <img src="./images/mega.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>MEGALOVANIA</strong><small>14.7 · 동선 암기와 AB</small></span>
+              <span class="song-values"><span>TS <b>17.100</b></span><span>P <b>0.864</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#macro" data-constant="14.9">
+              <img src="./images/macro.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>macrocosmos</strong><small>14.9 · 키에 자신 있다면</small></span>
+              <span class="song-values"><span>TS <b>17.300</b></span><span>P <b>0.888</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#fly" data-constant="14.0">
+              <img src="./images/fly.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>Fly to the Leaden Sky -O.N.G.E.K.I. MIX-</strong><small>14.0 · 전반 키 · 후반 HOLD</small></span>
+              <span class="song-values"><span>TS <b>16.400</b></span><span>P <b>0.784</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#magic" data-constant="14.0">
+              <img src="./images/magic.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>わたしたち魔法乙女です☆</strong><small>14.0 · 가사 탄막과 ★5</small></span>
+              <span class="song-values"><span>TS <b>16.400</b></span><span>P <b>0.784</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#calamity" data-constant="14.1">
+              <img src="./images/calamity.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>Calamity Fortune</strong><small>14.1 · 저속과 풀벨</small></span>
+              <span class="song-values"><span>TS <b>16.500</b></span><span>P <b>0.795</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+            <a class="song-row" href="#voices" data-constant="14.2">
+              <img src="./images/voices.png" width="64" height="64" alt="">
+              <span class="song-name"><strong>最終鬼畜全部声</strong><small>14.2 · 레이저와 AB</small></span>
+              <span class="song-values"><span>TS <b>16.600</b></span><span>P <b>0.807</b></span></span>
+              <span class="song-gain" hidden></span>
+            </a>
+          </div>
+          <p>예를 들어 베스트 16.800, P 0.840에서 luna blu를 위 예시대로 치면 TS 차이 0.200과 P 차이 0.01264가 생겨요. 더해서 50으로 나누면 <strong>전체 약 +0.00425</strong>입니다. 반대로 정수 14.0 두 곡은 ★5를 따면 P 0.980으로 전체 약 +0.00280을 벌어요. TS가 이미 높아도 두 곡을 고를 이유가 여기에 있습니다.</p>
+          <p>아래의 <strong>일반 BREAK 허용량</strong>은 풀벨·무피격에 나머지 노트를 모두 CRITICAL 이상으로 쳐서 1,007,500점을 지킬 수 있는 최대 개수예요. P ★5는 이론치의 98%가 기준입니다. 가드는 <a href="#guard-deck">상대별 추천 덱</a>에서 골라 두세요.</p>
         </section>
 
-        <section class="guide-section" id="cases" aria-labelledby="cases-title" tabindex="-1">
-          <h2 id="cases-title">같은 정지 구간에서도 움직여야 할 때가 달라요</h2>
-          <h3>ナイト・オブ・ナイツ LUNATIC 13+ · 기다리는 쪽</h3>
-          <p>중반에 화면이 멈추면 필드가 갈라진 자리로 벨이 연달아 보입니다. 여기서 벨의 진행 방향을 예상하고 레버를 먼저 보내기보다 <strong>스크롤이 다시 움직이는 순간까지 기다려 보세요.</strong> 후반에는 한 손 세 버튼의 16비트와 두 색으로 치는 16비트 5연타가 남아 있어요. 탄만 보다가 손이 버튼으로 늦게 돌아오기 쉽습니다.</p>
-          <p>이 채보는 526노트와 벨 66개예요. 일반 BREAK 하나에 약 181점, 벨 하나에 약 909점입니다. 다른 손실이 없을 때 트플플에 허용되는 일반 BREAK는 13개, 벨 하나를 놓치면 8개로 줄어요. 완주가 안정됐는데 점수가 낮다면 마지막 연타에서 HIT가 몇 개 나오는지 보세요.</p>
-          <h3>YO-KAI Disco LUNATIC 13+ · 계속 비켜 주는 쪽</h3>
-          <p>여기서는 정지 구간에도 캐릭터 위치를 노리는 탄이 이어집니다. 앞 곡처럼 한자리에 멈춰 있으면 같은 자리에 다음 탄이 들어와요. 한 번에 필드 끝까지 밀면 다음 탄을 유도할 공간이 없으니 조금씩 한 방향으로 비켜 줍니다. 고정탄 사이를 건넌 뒤에도 계속 맞는다면 <strong>건너기 직전에 유도탄을 어디로 끌고 왔는지</strong>부터 바꿔 보세요. MASTER와 같은 13+지만 이 사례는 흰색 LUNATIC입니다.</p>
-          <h3>最終鬼畜全部声 LUNATIC 14 · 돌아올 공간 남기기</h3>
-          <p>초반 HOLD 중에는 녹색을 따라가며 빈 길을 읽어요. 후반 위험탄과 레이저가 겹치는 부분은 왼쪽 가까이에서 오른쪽까지 레이저를 피하고 곧바로 왼쪽으로 돌아와 유도탄을 빼는 동선이 알려져 있습니다. 오른쪽 끝에 도착하는 순간보다 <strong>되돌아가는 시점</strong>을 기억하세요. 너무 멀리 밀면 돌아올 때 다음 탄에 따라잡힐 수 있어요.</p>
-          <h3>MEGALOVANIA · 난이도에 따라 준비가 다른 곡</h3>
-          <p><strong>MASTER</strong>의 첫 위험 구간은 곡이 시작되기도 전입니다. 메트로놈이 세 박 만에 끊기고 위험탄이 섞여 들어오므로 시작 전부터 레버를 한쪽 끝으로 옮겨 두세요.</p>
-          <p><strong>LUNATIC 14+</strong>에서는 날아오는 탄을 보고 나서 반응하기 어려운 부분에 뼈 모양의 레인이 먼저 보입니다. 흰 뼈는 뼈 위로 탄이 지나가고 파란 뼈는 바깥으로 지나가요. <strong>흰 뼈는 밖, 파란 뼈는 안</strong>으로 읽으면 됩니다. 상대가 아오냥이라 이지스 아카리와 AQUA 가드 두 장을 먼저 시험하기 좋아요. 보스 등장 이후에는 피해를 주는 탄이 끝나서 전반 가드도 후보입니다. 마지막 빨강 TAP과 왼쪽 FLICK까지 처리해야 연주가 끝나요.</p>
+        <section class="guide-section" id="luna" aria-labelledby="luna-title" tabindex="-1">
+          <h2 id="luna-title">luna blu</h2>
+          <div class="chart-profile">
+            <img src="./images/luna.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14 · 정수 14.6</strong><span>2,600노트 · 벨 303개</span><a href="#guard-deck">아리스 · AQUA 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>68개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 198점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>104점</dd></div>
+            </dl>
+          </div>
+          <h3>AB 없이 16.800을 만드는 두 가지 방법</h3>
+          <p>정수 14.6에 트플플·FC를 더하면 16.750이에요. 나머지 0.050은 풀벨을 따거나 최고점을 1,008,000점까지 올리면 됩니다. 일반 BREAK 하나가 약 37점이라 키에서 조금씩 새는 판도 충분히 노려볼 만해요. 벨을 하나 놓치면 약 198점과 풀벨 기회를 함께 잃으니, 처음엔 중반 HOLD를 잡고 벨을 따라가는 데 집중하세요.</p>
+          <h3>중반 HOLD에서 유도탄을 모으는 법</h3>
+          <p>먼저 평소 키를 치는 배속으로 시작해 보세요. 중반의 긴 HOLD는 점수를 쌓을 구간입니다. HOLD를 잡은 손의 힘은 그대로 두고, 레버를 잡은 손으로 유도탄을 한쪽에 모으세요. 양쪽으로 크게 흔들면 다음에 돌아갈 자리에도 탄이 깔려요. 반대쪽에 길이 열릴 때 한 번에 건너갑니다.</p>
+          <p>화면이 멈칫거리기 시작하면 직전 이동의 관성으로 레버를 끝까지 밀기 쉬워요. 움직임이 끊기는 곳에서 한 번 멈추고, 이어지는 레이저 예고가 보일 때 갈 방향을 다시 정하세요. 레이저를 넘긴 뒤에는 시선을 키로 돌립니다. 후반 트릴은 눈에 보이는 밀도에 맞춰 서두르다가 FAST가 쌓이기 쉬워요. 마지막 복합 배치까지 양손이 버튼으로 돌아올 박자를 미리 잡아 두세요.</p>
+          <h3>1,008,000점인데도 한 번 더 할 만할까</h3>
+          <p>예를 들어 풀벨·FC에 HIT 하나가 남았다면 그 판의 곡별 값은 16.850이에요. 최고점을 유지한 채 별도 판에서 AB를 따면 <strong>17.050</strong>이 됩니다. 이미 베스트에 들어 있다면 전체 +0.004예요. 한편 P가 ★4라면 ★5 갱신도 약 +0.00426입니다. AB가 매번 같은 트릴에서 끊기고 P 실점이 105&#126;110이라면, ★5 기준인 104점까지 피격이나 일반 CRITICAL을 줄이는 쪽을 먼저 시도해 보세요.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="mega" aria-labelledby="mega-title" tabindex="-1">
+          <h2 id="mega-title">MEGALOVANIA</h2>
+          <div class="chart-profile">
+            <img src="./images/mega.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14+ · 정수 14.7</strong><span>1,103노트 · 벨 322개</span><a href="#guard-deck">아오냥 · AQUA 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>29개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 186점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>44점</dd></div>
+            </dl>
+          </div>
+          <h3>MEGALOVANIA는 풀벨을 미뤄도 17.050</h3>
+          <p>키보다 동선을 외우는 게 편하다면 이 곡부터 보세요. 긴 HOLD가 많고 <strong>트플플·AB에 풀벨이 없어도 17.050</strong>입니다. 베스트 50위가 16.800이라면 TS만으로 전체 +0.005예요. 다만 첫 완주까지 시행착오가 길어질 수 있습니다. 아래는 흰색 LUNATIC 기준입니다.</p>
+          <h3>뼈 색을 보고 도착할 자리를 정해요</h3>
+          <ol>
+          <li><strong>선곡할 때</strong> 이지스 아카리와 AQUA 가드 두 장을 준비하세요. 아오냥이 나온 뒤에는 피해를 주는 탄이 없어 전반에만 적용되는 제3장 치나츠도 유효합니다. 키가 빽빽한 곡보다 배속을 많이 낮춰도 부담이 작아요. 뼈가 보였을 때 이동할 곳을 정하기 어렵다면 5.0을 출발점으로 한 번 비교해 보세요.</li>
+          <li><strong>뼈가 보이는 구간</strong>에서는 흰 뼈 위로 탄이 지나가고, 파란 뼈는 바깥쪽에 탄이 지나가요. 움직이기 전에 <strong>흰색은 밖, 파란색은 안</strong>으로 읽으세요. 탄 자체가 판정선에 도착할 때까지 기다리면 늦습니다. 연달아 나올 때는 지금 안전한 쪽에서 다음 뼈도 처리되는지 먼저 확인하세요.</li>
+          <li><strong>보스가 보이면</strong> 마지막 빨강 TAP과 왼쪽 FLICK을 준비합니다. 왼쪽으로 움직일 여유를 남겨 두세요. 여기서 하나라도 놓치면 긴 탄막을 넘기고도 AB와 FC를 함께 잃습니다.</li>
+          </ol>
+          <h3>벨을 몇 개까지 흘려도 될까</h3>
+          <p>벨 하나는 약 186점입니다. 일반 BREAK 5개, 피격 10회에 나머지 노트가 전부 CRITICAL 이상이면 <strong>벨 10개 누락까지</strong> 트플플이에요. 11개를 놓치면 약 1,007,420점으로 떨어집니다. 벨을 따라가다 매번 죽는다면 우선 그 구간만 포기하고 끝까지 가 보세요.</p>
+          <p>같은 예에서 벨 10개를 놓치면 P 실점은 일반 CRITICAL을 세기 전부터 50점입니다. ★5 허용량은 44점이라 이미 넘겼지만 ★4는 66점까지 남아요. 첫 판에 AB를 확보했다면 다음 판에는 피격과 벨 누락이 함께 나는 뼈 구간 하나를 골라 동선을 바꿔 보세요.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="macro" aria-labelledby="macro-title" tabindex="-1">
+          <h2 id="macro-title">macrocosmos</h2>
+          <div class="chart-profile">
+            <img src="./images/macro.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14+ · 정수 14.9</strong><span>2,870노트 · 벨 57개</span><a href="#guard-deck">리쿠 · FIRE 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>75개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 1,053점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>114점</dd></div>
+            </dl>
+          </div>
+          <h3>macrocosmos는 벨 하나가 일반 BREAK 약 32개와 같아요</h3>
+          <p>2,870노트에 정수 14.9입니다. 트플플·FC·풀벨로 17.100, AB까지 붙이면 17.300이에요. 키 구간을 처리할 수 있는 사람에게는 일곱 곡 중 가장 높은 값이 나옵니다. 반대로 <strong>벨 하나가 약 1,053점</strong>이라 키에서 번 점수를 초반에 통째로 잃기 쉬워요.</p>
+          <h3>초반 네 묶음 중 세 번째와 네 번째를 구분하세요</h3>
+          <p>처음 두 묶음은 벨을 따라 부드럽게 이동합니다. 헷갈리는 건 그다음이에요. 두 묶음 모두 가운데 벨로 시작하지만, 첫 벨을 먹고 그대로 기다려도 되는 쪽은 네 번째입니다.</p>
+          <ul>
+          <li><strong>세 번째</strong>는 가운데 벨을 먹은 직후 그 자리로 탄이 와요. 바로 옆으로 빠지세요. 바깥 벨 자리에도 탄이 뒤따르니 벨이 있는 위치를 조금 넘기거나, 먹자마자 중앙으로 돌아오는 식으로 멈추는 시간을 줄여요.</li>
+          <li><strong>네 번째</strong>는 첫 가운데 벨에서 잠깐 기다릴 수 있어요. 바깥 벨만 찍고 바로 정중앙으로 복귀합니다. 벨을 먹은 이펙트가 남아 있을 때 이미 가운데에 돌아와 있는 정도예요. 중앙보다 살짝 오른쪽에 멈추면 탄에 닿을 수 있습니다.</li>
+          </ul>
+          <h3>마지막 레이저는 왼쪽 → 중앙 → 왼쪽</h3>
+          <p>보라색 탄이 끝나기 직전에 레이저 예고가 겹칩니다. 가운데에서 왼쪽으로 한 줄 옮길 자리를 먼저 보고, 보라색 탄이 끝나면 그곳에 서세요. 그 자리에 다음 예고가 뜨자마자 출발하면 중앙이 아직 막혀 있을 수 있어요. <strong>레이저가 한 묶음씩 끊어질 때</strong> 중앙이 비면 들어가고, 왼쪽이 다시 비면 그 틈의 왼쪽 절반으로 돌아옵니다. 순서는 외워도 이동 시점은 예고선으로 확인하세요.</p>
+          <h3>키를 더 깎기 전에 볼 숫자</h3>
+          <p>벨 두 개를 놓치면 남은 트플플 여유가 약 395점이에요. 무피격이어도 일반 BREAK 허용량이 75개에서 <strong>11개</strong>로 줄어듭니다. 초반에 하나만 더 챙겨도 43개까지 돌아와요. 반면 P에서는 벨 두 개가 4점 손실에 그쳐요. TS 갱신이 막혀도 ★4만으로 P가 약 0.888이니, P 50위가 그보다 낮다면 끝까지 칠 가치가 있습니다.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="fly" aria-labelledby="fly-title" tabindex="-1">
+          <h2 id="fly-title">Fly to the Leaden Sky -O.N.G.E.K.I. MIX-</h2>
+          <div class="chart-profile">
+            <img src="./images/fly.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14 · 정수 14.0</strong><span>2,211노트 · 벨 126개</span><a href="#guard-deck">아카냥 · FIRE 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>58개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 476점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>88점</dd></div>
+            </dl>
+          </div>
+          <h3>Fly to the Leaden Sky는 앞에서 벌고 뒤에서 지켜요</h3>
+          <p>전반에 키를 치고 후반에는 HOLD를 누른 채 탄막에 집중하는 곡입니다. 키와 레버가 동시에 바빠지는 곡에서 자주 손이 꼬인다면 좋은 후보예요. 정수는 14.0이라 <strong>트플플·AB·풀벨이 16.400</strong>입니다. 베스트 컷이 이미 16.800이면 이 곡에서는 P ★5를 노려 보세요. TS 이론치도 16.700입니다.</p>
+          <h3>곡이 바뀌는 순간을 경계로 나눠 보세요</h3>
+          <p>전반의 ‘Fly to the Leaden Sky’에서는 평소 키 배속을 유지해 중반 버튼 구간의 HIT를 줄입니다. 여기서 FC가 AB로 바뀌면 곡별 +0.200이에요. 뒤의 탄을 피하기 위해 배속을 확 낮췄다가 이 구간에서 판정이 무너지면 손해가 큽니다.</p>
+          <p>후반 ‘Stab and stomp!’로 넘어가면 삼각형 탄이 캐릭터를 따라와 벽을 만듭니다. <strong>틈을 통과한 직후 반대편 가장자리 쪽으로 더 이동</strong>해서 다음 탄을 바깥으로 끌어내세요. 가운데에 그대로 서 있으면 돌아갈 통로가 좁아져요. 가장자리로 유도한 뒤 탄 줄이 벌어질 때 건너고, 건넌 쪽에서 같은 준비를 반복합니다. 끝으로 갈수록 고정탄이 섞이니 건너갈 쪽에 빈자리가 있는지까지 확인하세요.</p>
+          <h3>★5까지 피격을 몇 번 더 허용할까</h3>
+          <p>★5는 총 4,422점에서 88점까지 잃어도 됩니다. 일반 CRITICAL 40개와 BREAK 15개가 나왔다면 70점을 썼어요. 남은 18점으로 피격과 벨 누락을 합쳐 9회까지 견딜 수 있습니다. <strong>★4는 0.784, ★5는 0.980</strong>이라 P 컷이 0.840이라면 다섯 번째 별을 따야 비로소 들어갑니다.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="magic" aria-labelledby="magic-title" tabindex="-1">
+          <h2 id="magic-title">わたしたち魔法乙女です☆</h2>
+          <div class="chart-profile">
+            <img src="./images/magic.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14 · 정수 14.0</strong><span>1,891노트 · 벨 405개</span><a href="#guard-deck">로잘리 · AQUA 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>49개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 148점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>75점</dd></div>
+            </dl>
+          </div>
+          <h3>わたしたち魔法乙女です☆는 가사 직전의 회복이 핵심</h3>
+          <p>정수와 ★5 값은 Fly to the Leaden Sky와 같습니다. 벨이 405개라 하나를 흘려도 약 148점이에요. 대신 후반 가사 탄막 안에는 회복할 벨이 없어요. <strong>보스가 나오기 직전 LIFE를 얼마나 채웠는지</strong>가 다음 판의 과제를 정해 줍니다.</p>
+          <h3>첫 후렴에서 보스까지</h3>
+          <ol>
+          <li><strong>LOVE와 LOVE MAX</strong>에서 좌우 끝의 벨이 새기 쉽습니다. 첫 후렴에서 반대편 벽을 치러 가기 직전 첫 벨이 빠진다면, 이동 거리를 늘리기 전에 출발 박자를 점검하세요.</li>
+          <li><strong>첫 후렴이 끝나면</strong> 예전 탄막곡의 패턴이 차례로 나와요. 좌우로 이어진 벨을 놓친다면 4박째에 맞춰 왼쪽에서 오른쪽으로 한 번에 이동하는 방법을 시험해 보세요. 회전하는 탄막 끝의 벨 무리가 LIFE를 크게 채울 기회입니다.</li>
+          <li><strong>보스 이후</strong> 가사 글자와 유도탄이 겹쳐요. 「駆けてくの」의 첫 글자 <strong>駆가 내려올 때 왼쪽 끝</strong>을 기준으로 잡으세요. 뒤로 갈수록 유도탄이 촘촘해지니 짧게 피하다가 크게 건너갈 때 탄 줄 사이를 벌립니다. 「守るから」 한 마디 전은 탄 위치가 달라질 수 있어 마지막부터 끝까지 같은 위치에 고정하면 위험해요.</li>
+          </ol>
+          <h3>완주했는데 별이 낮다면</h3>
+          <p>평소 배속에서 마지막 글자가 안 읽히면 6.0&#126;9.0 사이에서 낮춰 보세요. 반대로 가사 구간은 버티는데 P가 안 나온다면 첫 후렴까지의 일반 CRITICAL이 얼마나 늘었는지 보세요. ★5 허용 실점은 <strong>75점</strong>이에요. 가사에 진입할 때 60점을 썼다면 남은 15점으로는 피격 일곱 번까지입니다. 드문 마지막 피격 한 번보다 전반에 계속 나는 일반 CRITICAL을 줄이는 쪽이 효과적일 수 있어요.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="calamity" aria-labelledby="calamity-title" tabindex="-1">
+          <h2 id="calamity-title">Calamity Fortune</h2>
+          <div class="chart-profile">
+            <img src="./images/calamity.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14 · 정수 14.1</strong><span>997노트 · 벨 96개</span><a href="#guard-deck">미도냥 · LEAF 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>26개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 625점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>39점</dd></div>
+            </dl>
+          </div>
+          <h3>Calamity Fortune은 저속 구간에서 벨을 남기세요</h3>
+          <p>정수 14.1, 997노트에 벨 96개예요. 벨 하나가 정확히 625점이라 <strong>네 개를 놓치면 다른 실점 없이도 트플플 턱걸이</strong>입니다. 일반탄을 몇 번 맞아도 버틸 덱이 있다면 피격을 전부 없애려다 벨을 흘리지 않도록 동선을 짜세요.</p>
+          <h3>85&#126;96마디를 세 동작으로 기억하기</h3>
+          <p>저속에서 별 모양으로 퍼지는 탄을 지날 때 쓸 수 있는 한 가지 경로입니다. 좌우를 뒤집어서 시작해도 돼요.</p>
+          <ul>
+          <li><strong>85&#126;88마디</strong>는 왼쪽 → 오른쪽 → 왼쪽으로 번갈아 갑니다. 다음 이동을 위해 한쪽을 비워 두세요.</li>
+          <li><strong>90&#126;92마디</strong>는 좌우 왕복을 멈추고 중앙 근처에서 짧게 비킵니다. 앞 구간의 이동 폭을 유지하면 이곳에서 옆 탄에 닿기 쉬워요.</li>
+          <li><strong>93&#126;96마디</strong>는 왼쪽 → 중앙 → 오른쪽으로, 이번에는 중앙에 한 번 머물렀다가 건너갑니다.</li>
+          </ul>
+          <p>후렴과 마지막에 한꺼번에 몰려오는 탄은 내 위치를 따라옵니다. 맞은 직후 급하게 방향을 여러 번 틀면 다음 탄 줄이 꼬여요. 잠시 자리를 유지해 탄이 곡선을 그리게 한 뒤 그 사이를 빠져나오는 방법이 있습니다.</p>
+          <h3>베스트 컷이 16.500이라면</h3>
+          <p>트플플·AB·풀벨이 정확히 16.500이라 같은 값으로 교체해도 상승량은 0이에요. <strong>1,008,000점·AB·풀벨</strong>이면 16.550으로 TS에서 +0.001이 납니다. 이 점수를 노릴 때 벨 하나를 놓치면 풀벨 가산과 점수를 함께 잃을 수 있으니, 이미 풀벨 마크가 있는지와 이번 판의 누락 수를 따로 보세요.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
+        </section>
+
+        <section class="guide-section" id="voices" aria-labelledby="voices-title" tabindex="-1">
+          <h2 id="voices-title">最終鬼畜全部声</h2>
+          <div class="chart-profile">
+            <img src="./images/voices.png" width="96" height="96" alt="" loading="lazy">
+            <div><strong>LUNATIC 14 · 정수 14.2</strong><span>1,120노트 · 벨 210개</span><a href="#guard-deck">플랑드르 · FIRE 가드</a></div>
+            <dl>
+              <div><dt>일반 BREAK 허용</dt><dd>29개</dd></div>
+              <div><dt>벨 1개 실점</dt><dd>약 286점</dd></div>
+              <div><dt>★5 허용 실점</dt><dd>44점</dd></div>
+            </dl>
+          </div>
+          <h3>最終鬼畜全部声는 레이저 사이에서 키 판정을 지켜요</h3>
+          <p>키 구간도 만만치 않지만 정수 14.2라 트플플·AB·풀벨에 <strong>16.600</strong>을 줍니다. 베스트 컷이 16.500이면 같은 점수에서 FC·풀벨은 16.400이라 못 들어가고 AB·풀벨이면 들어가요. 완주가 되는 순간부터는 키 구간의 HIT 하나가 중요해집니다.</p>
+          <h3>초록색 HOLD부터 마지막 왕복까지</h3>
+          <p>초반 HOLD 탄막은 녹색을 따라갑니다. LIFE가 충분한데 일반탄과 강화탄 사이를 무리하게 오가다 둘 다 맞는다면, 일반탄 쪽으로 먼저 통과해 짧은 피격 무적을 쓰는 방법도 있어요. 이미 맞았다면 그사이에 다음 빈자리로 복귀하세요.</p>
+          <p>중반에는 좌우로 가로지르는 탄 사이에서 레이저가 연달아 켜집니다. 옆에서 접근하는 탄에 반응해 먼저 움직이면 다음 레이저가 켜질 곳에 들어가기 쉬워요. <strong>예고선 밖에 남을 자리 하나를 먼저 정한 뒤</strong> 그 안에서 일반탄을 얼마나 피할지 결정합니다. 강화탄 전용 경감은 레이저에 붙지 않아 이 구간에는 상시 FIRE 가드가 유리해요.</p>
+          <p>후반 위험탄과 레이저가 겹치면 왼쪽 가장자리 근처에서 오른쪽까지 이동한 뒤 <strong>곧바로 왼쪽으로 복귀</strong>해 유도탄을 빼세요. 돌아오는 길이 계속 막히면 오른쪽 끝에 머문 시간을 줄여 보세요.</p>
+          <h3>이번 판에서 무엇을 고칠까</h3>
+          <p>벨 두 개를 놓치고 10회 피격되면 트플플까지 일반 BREAK가 <strong>21개</strong> 남습니다. 여기에 HIT 한 개가 있었다면 일반 BREAK 허용량은 17개로 줄어요. 반대로 키는 잘 쳤는데 피격 때문에 ★5가 안 나온다면, 피격 10회만으로 P 허용 실점 44점 중 20점을 썼다는 뜻입니다. 그때부터는 중반 레이저에서 반복해서 맞는 줄을 하나씩 줄이는 편이 좋아요.</p>
+          <a class="back-compare" href="#songs">↑ 일곱 곡 비교로 돌아가기</a>
         </section>
 
         <section class="guide-section" id="guard-deck" aria-labelledby="guard-deck-title" tabindex="-1">
-          <h2 id="guard-deck-title">가드는 위험한 탄과 상대 속성에 맞추기</h2>
-          <p><strong>［O.N.G.E.K.I. bright］호시자키 아카리</strong>를 Winter Memory 9에서 열어 이지스 배리어를 써 보세요. 모든 상대 속성에 가드 40%, 강화탄·위험탄에는 추가 25%가 적용되고 초해화 시 추가 효과는 30%예요. 일반탄이 주력이라면 해당 상대 속성을 막는 가드를 한두 장 더 붙이는 쪽이 바로 도움이 돼요.</p>
+          <h2 id="guard-deck-title">세 덱을 저장해 두고 상대에 맞춰 고르세요</h2>
+          <p>세 편성 모두 <strong>Winter Memory 9에서 열리는 ［O.N.G.E.K.I. bright］호시자키 아카리</strong>를 한 장 넣습니다. 나머지 두 칸은 아래처럼 상대의 속성을 막는 카드로 채워요. 가드 스킬 이름의 색은 상대 기준이에요.</p>
           <table class="guide-table">
-          <thead>
-          <tr>
-          <th scope="col">상대</th>
-          <th scope="col">제1장 가드 후보</th>
-          <th scope="col">조합</th>
-          </tr>
-          </thead>
-          <tbody><tr>
-          <td><strong>FIRE</strong></td>
-          <td>［ハルちゃん印のお弁当］사오토메 아야카</td>
-          <td>이지스 아카리 + FIRE 가드 + 추가 가드 또는 AQUA 어택</td>
-          </tr>
-          <tr>
-          <td><strong>LEAF</strong></td>
-          <td>［ハルちゃん印のお弁当］사쿠라이 하루나</td>
-          <td>이지스 아카리 + LEAF 가드 + 추가 가드 또는 FIRE 어택</td>
-          </tr>
-          <tr>
-          <td><strong>AQUA</strong></td>
-          <td>［波乱！副会長の通告！］쿠죠 카에데</td>
-          <td>이지스 아카리 + AQUA 가드 + 추가 가드 또는 LEAF 어택</td>
-          </tr>
-          </tbody></table>
-          <p>가드 40%와 해당 속성 가드 30%가 둘 다 적용되면 피해는 <strong>원래의 0.60 × 0.70 = 42%</strong>로 줄어요. 기본 18%p 일반탄이라면 <strong>7.56%p</strong>예요. 위험탄은 가드가 있어도 한 번에 더 많이 잃으므로 동선부터 고쳐 보세요. 반대로 충분히 완주하는데 상대를 못 잡으면 가드 한 장을 유리 속성 어택으로 바꾸거나 카드 레벨을 올려보면 됩니다.</p>
-          <h3>가드 한 장을 더 넣을지 계산해 보기</h3>
-          <p>아래는 초해화 전 이지스와 상대에게 맞는 30% 가드가 처음부터 끝까지 적용된다고 가정한 LIFE 손실입니다. 게임 내 반올림 전의 계산값을 소수 둘째 자리까지 적었어요.</p>
-          <table class="guide-table">
-          <thead>
-          <tr>
-          <th scope="col">피격</th>
-          <th scope="col">이지스만</th>
-          <th scope="col">+ 속성 가드 1장</th>
-          <th scope="col">+ 속성 가드 2장</th>
-          </tr>
-          </thead>
-          <tbody><tr>
-          <td>일반탄</td>
-          <td>10.80</td>
-          <td>7.56</td>
-          <td>5.29</td>
-          </tr>
-          <tr>
-          <td>강화탄</td>
-          <td>16.20</td>
-          <td>11.34</td>
-          <td>7.94</td>
-          </tr>
-          <tr>
-          <td>위험탄</td>
-          <td>24.30</td>
-          <td>17.01</td>
-          <td>11.91</td>
-          </tr>
-          <tr>
-          <td>레이저</td>
-          <td>21.60</td>
-          <td>15.12</td>
-          <td>10.58</td>
-          </tr>
-          </tbody></table>
-          <p>강화탄과 레이저는 원래 같은 36%p지만 이지스의 추가 25% 경감은 강화탄에만 붙어요. 레이저에 반복해서 맞는다면 강화탄 전용 배리어를 더 넣어도 해결되지 않습니다. 반대로 보스 등장 전에는 안정적인데 후반에만 무너진다면 <strong>전반에만 발동하는 퍼스트 가드</strong>가 꺼진 건 아닌지 보세요.</p>
-          <p>예를 들어 회복할 벨이 없는 구간에 LIFE 40%로 들어가 위험탄을 시간차로 세 번 맞는다고 합시다. 이지스와 속성 가드 한 장이면 51.03%p가 빠져 완주하지 못해요. 두 장이면 약 35.72%p를 잃고 4% 남짓 남습니다. 피격 직후 잠시 무적이므로 실제로는 화면의 탄 개수 대신 <strong>DAMAGE가 몇 번 증가했는지</strong>를 세야 합니다.</p>
-          <p>강화 절차와 공격 카드 후보는 <a href="../card-deck/#upgrades">카드와 덱 구성</a>에서 볼 수 있어요.</p>
+            <thead><tr><th scope="col">상대 속성</th><th scope="col">대상 곡</th><th scope="col">아카리와 함께 쓸 두 장</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">AQUA</th><td>luna blu, MEGALOVANIA, わたしたち魔法乙女です☆</td><td>제1장 ［波乱！副会長の通告！］카에데 + 동방 ［守矢神社の神様］모리야 스와코</td></tr>
+              <tr><th scope="row">FIRE</th><td>macrocosmos, Fly to the Leaden Sky, 最終鬼畜全部声</td><td>제1장 ［ハルちゃん印のお弁当］아야카 + 동방 ［表情豊かなポーカーフェイス］하타노 코코로</td></tr>
+              <tr><th scope="row">LEAF</th><td>Calamity Fortune</td><td>제1장 ［ハルちゃん印のお弁当］하루나 + 동방 ［運命「ミゼラブルフェイト」］레밀리아</td></tr>
+            </tbody>
+          </table>
+          <p>표의 두 장은 각각 해당 속성 가드 30%예요. 동방 카드를 아직 교환하지 않았다면 제1장 ［シューター・ドレス］의 <strong>유즈(AQUA 가드), 아오이(FIRE 가드), 아카리(LEAF 가드)</strong> 중 필요한 20% 가드로 시작할 수 있어요. FIRE 상대에게는 메달 숍의 ［アイシング・ドリーム］아리스가 35% 가드라 코코로 자리에 넣기 좋습니다.</p>
+          <p><strong>MEGALOVANIA와 마법소녀는 둘 다 AQUA지만 보스 전후가 정반대</strong>예요. MEGALOVANIA에서는 스와코 대신 제3장 ［シューター・ドレス］치나츠의 전반 AQUA 가드 30%가 통합니다. 가사 탄막이 보스 이후에 오는 마법소녀에서는 이 치나츠를 그대로 쓰면 정작 어려운 곳에서 효과가 꺼집니다. 후반에만 LIFE가 떨어진다면 제1장 ［シューター・ドレス］사키의 보스 구간 모든 속성 가드 35%도 후보예요.</p>
+          <p>피격 한 번에 TS는 10점, P는 2점이 빠집니다. 이지스와 속성 가드로 줄어드는 건 LIFE 손실이에요. <strong>피격해도 AB와 풀벨은 남습니다.</strong> 덱을 바꾼 뒤에는 배틀 스코어보다 끝까지 연주할 수 있었는지, 남은 실점이 벨과 키 중 어디에서 나왔는지 확인하세요.</p>
+          <p><a href="../card-deck/#guard">가드 입수와 중첩 계산</a> · <a href="../rating/#compare">개별 최고점과 마크로 레이팅 계산하기</a></p>
         </section>
 
         <section class="guide-section" id="references" aria-labelledby="references-title" tabindex="-1">
           <h2 id="references-title">참고 자료</h2>
+          <p>난이도는 세가 수록곡 목록, 정수와 계산식은 Re:Fresh Act.2의 공개 검증 자료를 기준으로 했습니다. 구간 동선은 플레이 사례를 바탕으로 한 예시이며, 표의 상승량은 내부 소수 처리에 따라 표시값과 조금 다를 수 있어요.</p>
           <ul>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0">적탄과 레이저 판정·피해량</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E8%AD%9C%E9%9D%A2%E5%82%BE%E5%90%91%E5%88%A5%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E7%B7%B4%E7%BF%92%E6%9B%B2">탄막 배치별 연습곡</a></li>
-          <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&no=8722">탄막곡의 완주와 가드 운용 사례</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83">怨撃 채보</a> · <a href="https://wikiwiki.jp/gameongeki/%E6%80%A8%E6%92%83%E3%83%BB%E7%9C%9F">怨撃・真 채보</a> · <a href="https://ongeki.sega.jp/music/">세가 수록곡 목록</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%B9%E3%82%AD%E3%83%AB%E8%A9%95%E4%BE%A1">가드 덱과 이지스 배리어</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E3%83%8A%E3%82%A4%E3%83%88%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%8A%E3%82%A4%E3%83%84">ナイト・オブ・ナイツ 채보와 플레이 사례</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/YO-KAI%20Disco">YO-KAI Disco 채보와 플레이 사례</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/%E6%9C%80%E7%B5%82%E9%AC%BC%E7%95%9C%E5%85%A8%E9%83%A8%E5%A3%B0">最終鬼畜全部声 채보와 플레이 사례</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/MEGALOVANIA">MEGALOVANIA 채보와 플레이 사례</a></li>
-          <li><a href="https://wikiwiki.jp/gameongeki/Sakura%20Fubuki">Sakura Fubuki 채보와 플레이 사례</a></li>
+          <li><a href="https://ongeki.sega.jp/music/">세가 수록곡 목록과 재킷</a> · 재킷 권리는 각 권리자에게 있습니다.</li>
+          <li><a href="https://wikiwiki.jp/gameongeki/オンゲキ%20楽曲一覧（Lv順）高難易度/14">14 채보별 노트·벨·정수</a> · <a href="https://wikiwiki.jp/gameongeki/オンゲキ%20楽曲一覧（Lv順）高難易度/14+">14+ 채보별 노트·벨·정수</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/レーティングシステム">레이팅 집계와 마크</a> · <a href="https://wikiwiki.jp/gameongeki/ゲームシステム">TS·P 배점</a> · <a href="https://wikiwiki.jp/gameongeki/スキル一覧">카드별 가드 효과</a> · <a href="https://wikiwiki.jp/gameongeki/スキル評価">상설 가드 조합과 적용 시점</a></li>
+          <li><a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=8722">곡별 배속과 완주 사례</a> · <a href="https://gall.dcinside.com/mgallery/board/view/?id=ongeki&amp;no=8693">macrocosmos 초반 벨과 마지막 레이저 동선</a> · <a href="https://wikiwiki.jp/gameongeki/譜面傾向別オススメ練習曲">구간별 탄막 배치</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/luna%20blu">luna blu · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/MEGALOVANIA">MEGALOVANIA · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/macrocosmos">macrocosmos · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Fly%20to%20the%20Leaden%20Sky%20-O.N.G.E.K.I.%20MIX-">Fly to the Leaden Sky -O.N.G.E.K.I. MIX- · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%9F%E3%81%A1%E9%AD%94%E6%B3%95%E4%B9%99%E5%A5%B3%E3%81%A7%E3%81%99%E2%98%86">わたしたち魔法乙女です☆ · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/Calamity%20Fortune">Calamity Fortune · 채보 정보와 플레이 기록</a></li>
+          <li><a href="https://wikiwiki.jp/gameongeki/%E6%9C%80%E7%B5%82%E9%AC%BC%E7%95%9C%E5%85%A8%E9%83%A8%E5%A3%B0">最終鬼畜全部声 · 채보 정보와 플레이 기록</a></li>
           </ul>
         </section>
       </article>
